@@ -130,6 +130,7 @@ export function Footer() {
             <FooterHeading>Company</FooterHeading>
             <FooterLinks links={[
               { label: "Home", to: "/" },
+              { label: "AI for Teams", to: "/ai-for-teams" },
               { label: "AI Readiness", to: "/ai-readiness" },
               { label: "Blog", to: "/blog" },
               { label: "Compare Tools", to: "/compare" },

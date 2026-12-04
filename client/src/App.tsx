@@ -87,6 +87,7 @@ const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const BlogCategory = lazy(() => import("./pages/BlogCategory"));
 const AIReadinessAssessment = lazy(() => import("./pages/AIReadinessAssessment"));
+const AiForTeams = lazy(() => import("./pages/AiForTeams"));
 
 function ScrollToTop() {
   const [location] = useLocation();
@@ -196,6 +197,12 @@ function Router() {
         <Route path="/blog/category/:slug">{(params) => <BlogCategory slug={params.slug} />}</Route>
         <Route path="/blog/:slug" component={BlogPost} />
         <Route path="/ai-readiness" component={AIReadinessAssessment} />
+        {/* AI for Teams directory (data exported from the UTSHO catalog). One
+            component serves the hub, need and category pages; tools open in a
+            panel on the page, so there is no indexable per-tool URL. */}
+        <Route path="/ai-for-teams" component={AiForTeams} />
+        <Route path="/ai-for-teams/need/:slug" component={AiForTeams} />
+        <Route path="/ai-for-teams/category/:slug" component={AiForTeams} />
         <Route component={NotFound} />
       </Switch>
       </Suspense>
