@@ -1,5 +1,7 @@
 // e2e/verify-all.spec.ts — governance-aware end-to-end coverage for legacy aliases and canonical catalog pages
 import { test, expect } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 
 const BASE = "http://localhost:5000";
 
@@ -52,8 +54,14 @@ const CANONICAL_PRODUCT_EXPECTATIONS = [
 
 // Representative purchasable catalog entries across the governed pricing
 // categories. Pricing assertions follow catalog truth, not legacy editorial copy.
+// The plan count is read from the shipped catalog so adding products does not
+// require editing this test; the page must state the real number.
+const CATALOG_COUNT = (
+  JSON.parse(readFileSync(resolve(process.cwd(), "client/src/data/products-catalog.json"), "utf-8")) as unknown[]
+).length;
+
 const PRICING_CATALOG_EXPECTATIONS = [
-  "129 AI subscription plans",
+  `${CATALOG_COUNT} AI subscription plans`,
   "ChatGPT Plus",
   "Adobe Creative Cloud",
   "Runway Standard",
