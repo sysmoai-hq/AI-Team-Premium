@@ -14,7 +14,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-assistant",
         "label": "AI Assistants",
         "href": "/category/ai-assistant",
-        "count": 11,
+        "count": 19,
         "priceFrom": 1196,
         "top": [
           {
@@ -48,7 +48,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-image",
         "label": "Image Generation",
         "href": "/category/ai-image",
-        "count": 8,
+        "count": 16,
         "priceFrom": 1296,
         "top": [
           {
@@ -77,7 +77,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-video",
         "label": "Video Generation",
         "href": "/category/ai-video",
-        "count": 13,
+        "count": 29,
         "priceFrom": 1008,
         "top": [
           {
@@ -106,7 +106,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-voice-music",
         "label": "Voice & Music",
         "href": "/category/ai-voice-music",
-        "count": 7,
+        "count": 18,
         "priceFrom": 748,
         "top": [
           {
@@ -135,7 +135,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-design",
         "label": "Design",
         "href": "/category/ai-design",
-        "count": 4,
+        "count": 14,
         "priceFrom": 1728,
         "top": [
           {
@@ -154,8 +154,8 @@ export const NAV_COLUMNS = [
             "priceFrom": 2064
           },
           {
-            "name": "Adobe Creative Cloud",
-            "href": "/tools/adobe-creative-cloud-bangladesh",
+            "name": "AdCreative.ai",
+            "href": "/tools/adcreative-bangladesh",
             "priceFrom": null
           }
         ]
@@ -169,7 +169,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-workspace",
         "label": "Workspace",
         "href": "/category/ai-workspace",
-        "count": 14,
+        "count": 33,
         "priceFrom": 1216,
         "top": [
           {
@@ -198,7 +198,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-code",
         "label": "Coding",
         "href": "/category/ai-code",
-        "count": 7,
+        "count": 17,
         "priceFrom": 1495,
         "top": [
           {
@@ -227,7 +227,7 @@ export const NAV_COLUMNS = [
         "slug": "ai-writing",
         "label": "Writing",
         "href": "/category/ai-writing",
-        "count": 4,
+        "count": 13,
         "priceFrom": 1490,
         "top": [
           {
@@ -246,8 +246,8 @@ export const NAV_COLUMNS = [
             "priceFrom": 5830
           },
           {
-            "name": "Writesonic",
-            "href": "/tools/writesonic-bangladesh",
+            "name": "Anyword",
+            "href": "/tools/anyword-bangladesh",
             "priceFrom": null
           }
         ]
@@ -261,7 +261,7 @@ export const NAV_COLUMNS = [
         "slug": "automation",
         "label": "Automation",
         "href": "/category/automation",
-        "count": 2,
+        "count": 10,
         "priceFrom": 1552,
         "top": [
           {
@@ -273,6 +273,16 @@ export const NAV_COLUMNS = [
             "name": "Zapier",
             "href": "/tools/zapier-bangladesh",
             "priceFrom": 3440
+          },
+          {
+            "name": "AutoGPT",
+            "href": "/tools/autogpt-bangladesh",
+            "priceFrom": null
+          },
+          {
+            "name": "Bardeen",
+            "href": "/tools/bardeen-bangladesh",
+            "priceFrom": null
           }
         ]
       },
@@ -280,7 +290,7 @@ export const NAV_COLUMNS = [
         "slug": "seo",
         "label": "SEO & Marketing",
         "href": "/category/seo",
-        "count": 3,
+        "count": 8,
         "priceFrom": 4992,
         "top": [
           {
@@ -297,6 +307,11 @@ export const NAV_COLUMNS = [
             "name": "Semrush",
             "href": "/tools/semrush-bangladesh",
             "priceFrom": 20176
+          },
+          {
+            "name": "AnswerThePublic",
+            "href": "/tools/answerthepublic-bangladesh",
+            "priceFrom": null
           }
         ]
       },
@@ -304,13 +319,28 @@ export const NAV_COLUMNS = [
         "slug": "ai-learning",
         "label": "Learning",
         "href": "/category/ai-learning",
-        "count": 1,
+        "count": 4,
         "priceFrom": 2304,
         "top": [
           {
             "name": "Coursera",
             "href": "/tools/coursera-plus-bangladesh",
             "priceFrom": 2304
+          },
+          {
+            "name": "Quizlet",
+            "href": "/tools/quizlet-bangladesh",
+            "priceFrom": null
+          },
+          {
+            "name": "Wolfram|Alpha",
+            "href": "/tools/wolfram-alpha-bangladesh",
+            "priceFrom": null
+          },
+          {
+            "name": "Yoodli",
+            "href": "/tools/yoodli-bangladesh",
+            "priceFrom": null
           }
         ]
       },
@@ -351,7 +381,7 @@ export const NAV_COLUMNS = [
 export const NAV_CATEGORIES = NAV_COLUMNS.flatMap((c) => c.categories);
 
 export const CATALOG_TOTALS = {
-  families: 78,
-  tiers: 129,
+  families: 185,
+  tiers: 308,
   priceFrom: 449,
 };
