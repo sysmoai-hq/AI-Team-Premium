@@ -12,6 +12,24 @@ export const ERASE_PATH = "/api/chat/erase";
 
 const MAX_MESSAGE_CHARS = 1000;
 const MAX_BODY_CHARS = 8000;
+const BUSINESS_ID = "aitp";
+const ENGINE_TIMEOUT_MS = 30000;
+
+// Visitor limit: 12 requests a minute per IP, kept in this isolate's memory
+// only. Cloudflare runs many isolates, so add a WAF rate-limiting rule on
+// /api/chat* before go-live. The engine has its own session and daily limits.
+const WINDOW_MS = 60000;
+const MAX_PER_WINDOW = 12;
+const recent = new Map();
+
+function retryAfter(ip, now = Date.now()) {
+  if (recent.size > 5000) recent.clear();
+  const hits = (recent.get(ip) || []).filter((at) => now - at < WINDOW_MS);
+  if (hits.length >= MAX_PER_WINDOW) return Math.ceil((hits[0] + WINDOW_MS - now) / 1000);
+  hits.push(now);
+  recent.set(ip, hits);
+  return 0;
+}
 const UUID_V4 = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 function reply(status, data, extra = {}) {
@@ -47,11 +65,40 @@ async function readJson(request) {
 
 /** The cleaned message, or null when anything required is missing or wrong. */
 function readMessage(body) {
-  const text = typeof body.message === "string" ? body.message.trim() : "";
+  const text = typeof body.text === "string" ? body.text.trim() : "";
+  if (typeof body.message_id !== "string" || !UUID_V4.test(body.message_id)) return null;
   if (!text || text.length > MAX_MESSAGE_CHARS) return null;
   // Path only: query strings can carry personal details.
   const page = typeof body.page === "string" && body.page.startsWith("/") ? body.page.split(/[?#]/)[0].slice(0, 200) : "/";
-  return { message: text, lang: body.lang === "en" ? "en" : "bn", page };
+  return { message_id: body.message_id, text, lang: body.lang === "en" ? "en" : "bn", page };
+}
+
+/** Only a status is logged: never message text or a session id. */
+function engineFailed(path, why) {
+  console.error(JSON.stringify({ aitp_chat: path, engine: why }));
+  return reply(503, { error: "unavailable" });
+}
+
+/** Web chat API v1 of the engine. */
+async function forward(engine, path, body) {
+  try {
+    const res = await fetch(`${engine.url}/web/v1/${path}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Web-Chat-Key": engine.key },
+      body: JSON.stringify({ business_id: BUSINESS_ID, ...body }),
+      redirect: "manual", // never carry the key to another address
+      signal: AbortSignal.timeout(ENGINE_TIMEOUT_MS),
+    });
+    if (res.status === 429) return reply(429, { error: "rate_limited" }, { "Retry-After": res.headers.get("retry-after") || "60" });
+    if (!res.ok) return engineFailed(path, res.status);
+    const data = await res.json();
+    if (path === "erase") return data?.ok === true ? reply(200, { ok: true }) : engineFailed(path, "not_confirmed");
+    if (!Array.isArray(data?.replies) || data.replies.some((r) => typeof r !== "string")) return engineFailed(path, "bad_reply");
+    // Only what the widget shows; the hand-over reason is internal.
+    return reply(200, { replies: data.replies, handoff: data.handoff === true });
+  } catch (error) {
+    return engineFailed(path, error?.name || "error");
+  }
 }
 
 export async function handleChat(request, env) {
@@ -60,12 +107,14 @@ export async function handleChat(request, env) {
   const engine = engineSettings(env);
   if (!engine) return reply(503, { error: "agent_disabled" });
   if (request.headers.get("origin") !== url.origin) return reply(403, { error: "origin_not_allowed" });
+  const wait = retryAfter(request.headers.get("cf-connecting-ip") || "unknown");
+  if (wait > 0) return reply(429, { error: "rate_limited" }, { "Retry-After": String(wait) });
 
   const body = await readJson(request);
   if (!body || typeof body.session_id !== "string" || !UUID_V4.test(body.session_id)) return reply(400, { error: "bad_request" });
-  if (url.pathname === CHAT_PATH && !readMessage(body)) return reply(400, { error: "bad_request" });
+  const session_id = body.session_id;
+  if (url.pathname === ERASE_PATH) return forward(engine, "erase", { session_id });
 
-  // The call to the chat engine is added here once its API is agreed. Until then
-  // a valid request gets the same honest answer as a switched-off chat.
-  return reply(503, { error: "agent_disabled" });
+  const message = readMessage(body);
+  return message ? forward(engine, "chat", { session_id, ...message }) : reply(400, { error: "bad_request" });
 }

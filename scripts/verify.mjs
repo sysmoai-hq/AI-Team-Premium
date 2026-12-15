@@ -1166,10 +1166,13 @@ if (worker && existsSync(indexPath)) {
   // Web chat (worker/chat.js): off without its settings, strict when on.
   {
     const on = { ...env, CHAT_ENABLED: "true", CHAT_ENGINE_URL: "https://engine.example", CHAT_ENGINE_KEY: "test-value" };
-    const good = { session_id: "3f2b8c1e-5a4d-4e6f-8a9b-0c1d2e3f4a5b", message: "hello", lang: "en", page: "/" };
+    const id = "3f2b8c1e-5a4d-4e6f-8a9b-0c1d2e3f4a5b";
+    const good = { session_id: id, message_id: id, text: "hello", lang: "en", page: "/" };
     const site = "https://www.aiteampremium.com";
-    const chat = async (e, body, { path = "/api/chat", origin = site } = {}) =>
-      (await worker.fetch(new Request(site + path, { method: "POST", headers: { "Content-Type": "application/json", Origin: origin }, body: JSON.stringify(body) }), e)).status;
+    let visitor = 0;
+    const send = (e, body, { path = "/api/chat", origin = site, ip = `visitor-${++visitor}` } = {}) =>
+      worker.fetch(new Request(site + path, { method: "POST", headers: { "Content-Type": "application/json", Origin: origin, "CF-Connecting-IP": ip }, body: JSON.stringify(body) }), e);
+    const chat = async (...args) => (await send(...args)).status;
     const checks = [
       ["off by default", await chat(env, good), 503],
       ["erase off by default", await chat(env, good, { path: "/api/chat/erase" }), 503],
@@ -1177,12 +1180,42 @@ if (worker && existsSync(indexPath)) {
       ["off with a plain-http engine", await chat({ ...on, CHAT_ENGINE_URL: "http://engine.example" }, good), 503],
       ["other origin", await chat(on, good, { origin: "https://evil.example" }), 403],
       ["bad session id", await chat(on, { ...good, session_id: "1" }), 400],
-      ["empty message", await chat(on, { ...good, message: " " }), 400],
-      ["message too long", await chat(on, { ...good, message: "x".repeat(1001) }), 400],
+      ["empty message", await chat(on, { ...good, text: " " }), 400],
+      ["message too long", await chat(on, { ...good, text: "x".repeat(1001) }), 400],
       ["GET", (await hit("/api/chat")).status, 405],
     ].filter(([, got, want]) => got !== want);
     if (checks.length === 0) ok("worker: web chat is off by default and rejects bad requests");
     else fail("worker: web chat guard wrong", checks.map(([name, got, want]) => `${name}: ${got}, expected ${want}`).join("\n"));
+
+    // With a stub engine: right address, id and key; nothing internal comes back.
+    const realFetch = globalThis.fetch, realError = console.error;
+    const calls = [];
+    let engineSays = [200, { replies: ["hi"], handoff: true, handoff_reason: "quote_needed", lang: "en" }];
+    globalThis.fetch = async (u, init) => { calls.push([String(u), init]); return new Response(JSON.stringify(engineSays[1]), { status: engineSays[0] }); };
+    console.error = () => {};
+    const wrong = [];
+    const expect = (name, got, want) => { if (JSON.stringify(got) !== JSON.stringify(want)) wrong.push(`${name}: ${JSON.stringify(got)}`); };
+    try {
+      expect("reply", await (await send(on, good, { ip: "203.0.113.9" })).json(), { replies: ["hi"], handoff: true });
+      expect("address", calls[0][0], "https://engine.example/web/v1/chat");
+      expect("body", JSON.parse(calls[0][1].body), { business_id: "aitp", ...good });
+      expect("key", new Headers(calls[0][1].headers).get("x-web-chat-key"), "test-value");
+      expect("no visitor IP", JSON.stringify(calls[0][1]).includes("203.0.113.9"), false);
+      engineSays = [200, { ok: false }];
+      expect("unconfirmed erase", await chat(on, good, { path: "/api/chat/erase" }), 503);
+      engineSays = [200, { ok: true }];
+      expect("confirmed erase", await (await send(on, good, { path: "/api/chat/erase" })).json(), { ok: true });
+      engineSays = [401, { error: "bad_key" }];
+      expect("engine error", await chat(on, good), 503);
+      const burst = [];
+      for (let i = 0; i < 13; i++) burst.push(await chat(on, good, { ip: "198.51.100.1" }));
+      expect("13th request in a minute", burst[12], 429);
+    } finally {
+      globalThis.fetch = realFetch;
+      console.error = realError;
+    }
+    if (wrong.length === 0) ok("worker: web chat forwards to the engine correctly and fails closed");
+    else fail("worker: web chat forwarding wrong", wrong.join("\n"));
   }
 
   // Security headers must match between Worker responses and static files.

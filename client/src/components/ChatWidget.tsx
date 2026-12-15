@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from "react";
 import { useLocation } from "wouter";
 import { SendHorizontal, X } from "lucide-react";
 import { config } from "@/lib/config";
-import { MAX_MESSAGE_CHARS, askChat, deleteChat, type ChatLang, type ChatLink } from "@/lib/webChat";
+import { MAX_MESSAGE_CHARS, askChat, deleteChat, type ChatLang } from "@/lib/webChat";
 
-interface Entry { who: "visitor" | "assistant" | "notice"; text: string; links?: ChatLink[] }
+interface Entry { who: "visitor" | "assistant" | "notice"; text: string }
 
 const COPY = {
   bn: {
@@ -24,6 +24,7 @@ const COPY = {
     typing: "লিখছে…",
     busy: "একসাথে অনেক মেসেজ এসেছে। একটু পরে আবার লিখুন, অথবা WhatsApp-এ টিমকে জানান।",
     unavailable: "এখন উত্তর দিতে পারছি না। WhatsApp-এ টিমকে লিখুন।",
+    handoff: "টিম এই চ্যাটে উত্তর দিতে পারে না। নিচের WhatsApp লিংকে লিখুন, সেখানে একজন মানুষ কথা বলবেন।",
     person: "WhatsApp-এ মানুষের সাথে কথা বলুন",
     you: "আপনি",
   },
@@ -44,6 +45,7 @@ const COPY = {
     typing: "Typing…",
     busy: "Too many messages at once. Try again in a moment, or message the team on WhatsApp.",
     unavailable: "I can't answer right now. Please message the team on WhatsApp.",
+    handoff: "The team cannot reply in this chat. Use the WhatsApp link below and a person will talk to you there.",
     person: "Talk to a person on WhatsApp",
     you: "You",
   },
@@ -80,12 +82,9 @@ export default function ChatWidget() {
     setWorking(true);
     setEntries((prev) => [...prev, { who: "visitor", text: message }]);
     const result = await askChat(message, lang, path);
-    setEntries((prev) => [
-      ...prev,
-      result.kind === "reply"
-        ? { who: "assistant", text: result.text, links: result.links }
-        : { who: "notice", text: c[result.kind] },
-    ]);
+    const added: Entry[] = result.kind === "reply" ? result.texts.map((t) => ({ who: "assistant", text: t })) : [{ who: "notice", text: c[result.kind] }];
+    if (result.kind === "reply" && result.handoff) added.push({ who: "notice", text: c.handoff });
+    setEntries((prev) => [...prev, ...added]);
     setWorking(false);
   }
 
@@ -141,16 +140,6 @@ export default function ChatWidget() {
           <div key={i} className={entry.who === "visitor" ? "ml-10 rounded-lg bg-primary px-3 py-2 text-primary-foreground" : "border-l-2 border-primary pl-3"}>
             {entry.who === "visitor" && <span className="sr-only">{c.you}: </span>}
             <p className="whitespace-pre-wrap break-words">{entry.text}</p>
-            {entry.links?.map((link) => (
-              <a
-                key={link.url}
-                href={link.url}
-                className="mt-1 block font-semibold underline"
-                {...(link.url.startsWith("/") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
-              >
-                {link.label}
-              </a>
-            ))}
           </div>
         ))}
         {working && <p className="text-xs text-gray-500 dark:text-gray-400">{c.typing}</p>}
