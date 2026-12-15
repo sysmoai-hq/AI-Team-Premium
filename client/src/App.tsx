@@ -8,8 +8,11 @@ import NotFound from "@/pages/not-found";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import AnalyticsProvider from "@/components/AnalyticsProvider";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
+import { CHAT_WIDGET_ON } from "@/lib/webChat";
 
 import Home from "./pages/Home";
+// Off unless the build sets VITE_CHAT_WIDGET=on (see worker/chat.js).
+const ChatWidget = lazy(() => import("./components/ChatWidget"));
 const ChatGPTPlans = lazy(() => import("./pages/ChatGPTPlans"));
 const AISubscriptions = lazy(() => import("./pages/AISubscriptions"));
 const Services = lazy(() => import("./pages/Services"));
@@ -212,6 +215,7 @@ function App() {
             <AnalyticsProvider />
             <Toaster />
             <Router />
+            {CHAT_WIDGET_ON && <Suspense fallback={null}><ChatWidget /></Suspense>}
           </TooltipProvider>
         </QueryClientProvider>
       </ThemeProvider>

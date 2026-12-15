@@ -1163,6 +1163,28 @@ if (worker && existsSync(indexPath)) {
     else fail("worker: /api/e event logging wrong", `POST ${good.status}, junk ${junk.status}, GET ${get.status}, logged ${JSON.stringify(logged)}`);
   }
 
+  // Web chat (worker/chat.js): off without its settings, strict when on.
+  {
+    const on = { ...env, CHAT_ENABLED: "true", CHAT_ENGINE_URL: "https://engine.example", CHAT_ENGINE_KEY: "test-value" };
+    const good = { session_id: "3f2b8c1e-5a4d-4e6f-8a9b-0c1d2e3f4a5b", message: "hello", lang: "en", page: "/" };
+    const site = "https://www.aiteampremium.com";
+    const chat = async (e, body, { path = "/api/chat", origin = site } = {}) =>
+      (await worker.fetch(new Request(site + path, { method: "POST", headers: { "Content-Type": "application/json", Origin: origin }, body: JSON.stringify(body) }), e)).status;
+    const checks = [
+      ["off by default", await chat(env, good), 503],
+      ["erase off by default", await chat(env, good, { path: "/api/chat/erase" }), 503],
+      ["off without a key", await chat({ ...on, CHAT_ENGINE_KEY: "" }, good), 503],
+      ["off with a plain-http engine", await chat({ ...on, CHAT_ENGINE_URL: "http://engine.example" }, good), 503],
+      ["other origin", await chat(on, good, { origin: "https://evil.example" }), 403],
+      ["bad session id", await chat(on, { ...good, session_id: "1" }), 400],
+      ["empty message", await chat(on, { ...good, message: " " }), 400],
+      ["message too long", await chat(on, { ...good, message: "x".repeat(1001) }), 400],
+      ["GET", (await hit("/api/chat")).status, 405],
+    ].filter(([, got, want]) => got !== want);
+    if (checks.length === 0) ok("worker: web chat is off by default and rejects bad requests");
+    else fail("worker: web chat guard wrong", checks.map(([name, got, want]) => `${name}: ${got}, expected ${want}`).join("\n"));
+  }
+
   // Security headers must match between Worker responses and static files.
   const { SECURITY_HEADERS } = await import(pathToFileURL(resolve(ROOT, "lib/render-page.js")).href);
   const page = await hit("/all-products");
