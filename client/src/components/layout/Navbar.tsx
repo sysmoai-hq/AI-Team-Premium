@@ -23,6 +23,10 @@ import { NAV_COLUMNS, NAV_CATEGORIES, CATALOG_TOTALS } from "@shared/nav-menu.js
 // describes 78 families in four scannable columns instead of naming 17.
 const bdt = (n: number) => `৳${n.toLocaleString("en-US")}`;
 
+// The AI for Teams directory sits in the Categories menu on desktop (another
+// top-level link pushed the header past 1024px) and first in the mobile menu.
+const DIRECTORY_LINK = { name: "AI for Teams", href: "/ai-for-teams" };
+
 // Each item opens the contact form with the service preselected. The /services/*
 // and /support pages are under evidence review (see lib/service-links.ts), and
 // the prices that used to sit here were for those unpublished offers — shown on
@@ -187,6 +191,9 @@ export function Navbar() {
                   </Link>
                   <Link href="/compare" data-testid="link-nav-compare" style={{ textDecoration: "none", color: isDark ? "rgba(255,255,255,0.7)" : BRAND.navy, fontSize: "0.78rem" }}>
                     Compare tools
+                  </Link>
+                  <Link href={DIRECTORY_LINK.href} data-testid="link-nav-ai-for-teams" style={{ textDecoration: "none", color: BRAND.blue, fontSize: "0.78rem", fontWeight: 600 }}>
+                    {DIRECTORY_LINK.name}: directory by need →
                   </Link>
                   <span style={{ color: isDark ? "rgba(255,255,255,0.4)" : "rgba(15,23,42,0.62)", fontSize: "0.74rem" }}>
                     {CATALOG_TOTALS.tiers} plans from {bdt(CATALOG_TOTALS.priceFrom)}/mo
@@ -360,7 +367,7 @@ export function Navbar() {
               ))}
             </MobileExpandable>
 
-            {PLAIN_LINKS.map((link) => {
+            {[DIRECTORY_LINK, ...PLAIN_LINKS].map((link) => {
               const isActive = location === link.href;
               return (
                 <Link
