@@ -7,6 +7,7 @@
 // metadata, or a real 404, via lib/render-page.js.
 
 import { renderPage, SECURITY_HEADERS } from "../lib/render-page.js";
+import { handleChat, CHAT_PATH, ERASE_PATH } from "./chat.js";
 
 const CANONICAL_HOST = "www.aiteampremium.com";
 const APEX_HOST = "aiteampremium.com";
@@ -80,6 +81,7 @@ export default {
     }
 
     if (url.pathname === EVENT_PATH) return handleEvent(request);
+    if (url.pathname === CHAT_PATH || url.pathname === ERASE_PATH) return handleChat(request, env);
 
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Method not allowed", {
