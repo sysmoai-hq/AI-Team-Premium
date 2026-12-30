@@ -14,3 +14,5 @@ export type { CompetitorRow, CompetitorTableProps } from "./CompetitorTable";
 export { SearchableFAQ } from "./SearchableFAQ";
 export type { FAQItem } from "./SearchableFAQ";
 export { TrustAndBuySection } from "./TrustAndBuySection";
+export { PlanGuide } from "./PlanGuide";
+export type { PlanGuideData } from "./PlanGuide";

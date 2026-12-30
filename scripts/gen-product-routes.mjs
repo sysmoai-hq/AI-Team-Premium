@@ -15,6 +15,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { PLAN_GUIDES } from "../shared/plan-guides.js";
+
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.aiteampremium.com";
 
@@ -78,8 +80,11 @@ function buildMeta(slug, variants) {
     ? `${brand} Price in Bangladesh — from ${bdt(from)}/mo | AI Team Premium`
     : `${brand} in Bangladesh — Pricing & Plans | AI Team Premium`;
 
-  const planPhrase =
-    variants.length > 1 ? `${variants.length} plans. ` : "";
+  // Withdrawn variants (shared seats, plans pending evidence) are not shown on
+  // the page, so counting them told searchers "3 plans" for a page with one.
+  const shown = variants.filter((v) => !NO_PUBLIC_PURCHASE.has(governance[v.id]?.commercial_status));
+  const count = (shown.length ? shown : variants).length;
+  const planPhrase = count > 1 ? `${count} plans. ` : "";
   const pricePhrase = from ? `From ${bdt(from)}/month. ` : "";
 
   // `from === null` means every variant on this slug is price-on-request, i.e.
@@ -99,10 +104,14 @@ function buildMeta(slug, variants) {
     ? `${brand} in Bangladesh. ${pricePhrase}${planPhrase}Current access model, availability, fulfillment timing and support terms are confirmed before purchase. Ask on WhatsApp for the current order instructions.`
     : `${brand} in Bangladesh. ${planPhrase}Pricing, access model and availability are confirmed after plan verification — ask on WhatsApp before payment.`;
 
+  // Plans with a buyer guide carry the guide's own title and description.
+  // ProductDetail.tsx reads the same two fields.
+  const guide = Object.hasOwn(PLAN_GUIDES, slug) ? PLAN_GUIDES[slug] : {};
+
   return {
     path: `/tools/${slug}`,
-    title,
-    description,
+    title: guide.title ? `${guide.title} | AI Team Premium` : title,
+    description: guide.description ?? description,
     canonical: `${SITE}/tools/${slug}`,
   };
 }

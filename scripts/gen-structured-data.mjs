@@ -30,6 +30,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { PLAN_GUIDES } from "../shared/plan-guides.js";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.aiteampremium.com";
@@ -93,7 +94,7 @@ for (const [slug, tiers] of families) {
   const product = {
     "@type": "Product",
     "@id": `${SITE}${path}#product`,
-    name: head.brand,
+    name: PLAN_GUIDES[slug]?.name ?? head.brand,
     description: meta.description,
     url: `${SITE}${path}`,
     category: head.category,

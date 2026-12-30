@@ -94,11 +94,11 @@ export const PRICING_SECTIONS = [
       },
       {
         "name": "SuperGrok Lite — Personal",
-        "price": "৳1,495/mo",
-        "priceBdt": 1495,
+        "price": "Price on request",
+        "priceBdt": null,
         "delivery": "2-4 hours",
         "href": "/tools/supergrok-bangladesh",
-        "waText": "Hi, I want SuperGrok Lite — Personal (৳1,495/mo) — please share payment details."
+        "waText": "Hi, I want SuperGrok Lite — Personal — please quote a price."
       },
       {
         "name": "Abacus.AI ChatLLM — ChatLLM",
@@ -230,11 +230,11 @@ export const PRICING_SECTIONS = [
       },
       {
         "name": "SuperGrok — Personal",
-        "price": "৳4,990/mo",
-        "priceBdt": 4990,
+        "price": "Price on request",
+        "priceBdt": null,
         "delivery": "2-4 hours",
         "href": "/tools/supergrok-bangladesh",
-        "waText": "Hi, I want SuperGrok — Personal (৳4,990/mo) — please share payment details."
+        "waText": "Hi, I want SuperGrok — Personal — please quote a price."
       },
       {
         "name": "Claude Max 5x — Personal",

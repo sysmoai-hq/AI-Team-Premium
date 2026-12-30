@@ -70,7 +70,7 @@ const POPULAR_TOOLS = [
   { name: "Claude Pro", desc: "লম্বা ডকুমেন্ট ও কোডিং", href: "/tools/claude-pro-bangladesh", emoji: "🧠" },
   { name: "Gemini Advanced", desc: "Google Workspace-এর সাথে", href: "/tools/gemini-advanced-bangladesh", emoji: "✨" },
   { name: "Google AI Pro", desc: "Gemini + NotebookLM + 2TB", href: "/tools/gemini-advanced-bangladesh", emoji: "🔷" },
-  { name: "SuperGrok", desc: "লাইভ X ডেটা + ছবি", href: "/tools/supergrok-bangladesh", emoji: "⚡" },
+  { name: "Grok", desc: "লাইভ X ডেটা + ছবি", href: "/tools/supergrok-bangladesh", emoji: "⚡" },
   { name: "Perplexity Pro", desc: "সোর্সসহ AI সার্চ", href: "/tools/perplexity-pro-bangladesh", emoji: "🔍" },
   { name: "Midjourney", desc: "AI image generation", href: "/tools/midjourney-bangladesh", emoji: "🎨" },
   { name: "Leonardo AI", desc: "AI image generation & editing", href: "/tools/leonardo-ai-bangladesh", emoji: "🖼️" },
