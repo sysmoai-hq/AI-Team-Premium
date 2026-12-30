@@ -398,19 +398,17 @@
       "credential_sharing_required": false,
       "resale_or_seat_evidence": null,
       "official_terms_url": null,
-      "commercial_status": "approved",
-      "price_on_request": false,
-      "approved_bdt_price": 1495,
-      "price_approval_id": "CEO-DECISION-2026-08-02-LEGACY-supergrok-lite-personal",
-      "approval_valid_until": "2027-08-02",
-      "verification_status": "verified",
-      "verified_at": "2026-08-02",
-      "next_review_at": "2027-02-02",
-      "evidence_ids": [
-        "ceo-decision-2026-08-02-bulk"
-      ],
+      "commercial_status": "pending_evidence",
+      "price_on_request": true,
+      "approved_bdt_price": null,
+      "price_approval_id": null,
+      "approval_valid_until": null,
+      "verification_status": "unverified",
+      "verified_at": null,
+      "next_review_at": null,
+      "evidence_ids": [],
       "risk_flags": [],
-      "notes": "Non-shared record carried over unreviewed. Not quarantined — the eligibility protocol was never applied, so its status is unknown rather than approved. Bulk CEO approval 2026-08-02."
+      "notes": "Provider no longer sells this plan to new customers under this name. Quote the current plan per order. Reviewed 2026-12-30."
     },
     "supergrok-personal": {
       "id": "supergrok-personal",
@@ -423,19 +421,17 @@
       "credential_sharing_required": false,
       "resale_or_seat_evidence": null,
       "official_terms_url": null,
-      "commercial_status": "approved",
-      "price_on_request": false,
-      "approved_bdt_price": 4990,
-      "price_approval_id": "CEO-DECISION-2026-08-02-LEGACY-supergrok-personal",
-      "approval_valid_until": "2027-08-02",
-      "verification_status": "verified",
-      "verified_at": "2026-08-02",
-      "next_review_at": "2027-02-02",
-      "evidence_ids": [
-        "ceo-decision-2026-08-02-bulk"
-      ],
+      "commercial_status": "pending_evidence",
+      "price_on_request": true,
+      "approved_bdt_price": null,
+      "price_approval_id": null,
+      "approval_valid_until": null,
+      "verification_status": "unverified",
+      "verified_at": null,
+      "next_review_at": null,
+      "evidence_ids": [],
       "risk_flags": [],
-      "notes": "Non-shared record carried over unreviewed. Not quarantined — the eligibility protocol was never applied, so its status is unknown rather than approved. Bulk CEO approval 2026-08-02."
+      "notes": "Provider no longer sells this plan to new customers under this name. Quote the current plan per order. Reviewed 2026-12-30."
     },
     "perplexity-pro-shared": {
       "id": "perplexity-pro-shared",

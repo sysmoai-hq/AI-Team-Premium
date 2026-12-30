@@ -39,7 +39,7 @@ const SERVICE_OPTIONS = [
   "ChatGPT Plus Subscription",
   "Claude Pro Subscription",
   "Gemini Advanced Subscription",
-  "SuperGrok (xAI) Subscription",
+  "Grok (xAI) Subscription",
   "Google AI Pro Subscription",
   "Midjourney Subscription",
   "Leonardo AI Subscription",

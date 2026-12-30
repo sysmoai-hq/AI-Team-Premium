@@ -1340,7 +1340,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 6,
     heroEmoji: "🤖",
     faqs: [
-      { q: "Is Grok available in Bangladesh?", a: "Grok (xAI) is not directly available in Bangladesh — it requires an X Premium+ subscription which cannot be purchased with Bangladeshi payment methods. AI Team Premium provides SuperGrok access starting at ৳1,495/mo via bKash/Nagad." },
+      { q: "Is Grok available in Bangladesh?", a: "Grok has a free plan. SuperGrok and SuperGrok Lite are closed to new customers since October 2026, and Grok now sells Plus, Premium, Super and Ultra. Ask on WhatsApp which plan your account can get and today's price before you pay with bKash or Nagad." },
       { q: "Which AI is most 'up-to-date' with current events?", a: "Grok has real-time access to X (Twitter) data, making it potentially strongest for current events and trending topics. ChatGPT and Claude both have web browsing capabilities but may not match Grok's real-time social media awareness." },
     ],
     sections: [
@@ -1352,7 +1352,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { heading: "Pricing comparison in Bangladesh", body: [
         "ChatGPT Go Personal: ৳1,196/mo. ChatGPT Plus Personal: ৳2,990/mo.",
         "Claude Pro Personal: ৳2,990/mo.",
-        "SuperGrok Lite Personal: ৳1,495/mo. SuperGrok Personal: ৳4,990/mo.",
+        "SuperGrok and SuperGrok Lite: closed to new customers since October 2026. Grok now sells Plus, Premium, Super and Ultra. Price on request.",
         "Many users start with ChatGPT Go at ৳1,196/mo. As needs become clearer, they add Claude for document-heavy work or Grok for real-time awareness.",
       ]},
     ],
@@ -2246,7 +2246,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "ChatGPT Team: from ৳4,990/mo personal. Team workspace with admin controls.",
         "Claude Pro: ৳2,990/mo personal. Best for long-form writing and document analysis. 200K context window.",
         "Google AI Pro (Gemini Advanced): ৳3,390/mo personal. Google integration + 2TB storage.",
-        "SuperGrok: from ৳1,495/mo. xAI's Grok with real-time X/Twitter data.",
+        "Grok: price on request. SuperGrok is closed to new customers since October 2026, and Grok now sells Plus, Premium, Super and Ultra.",
         "Perplexity Pro: ৳2,990/mo personal. Best for research with source citations.",
         "Mistral Le Chat: from ৳2,592/mo. European AI, strong privacy focus.",
         "Poe: ৳3,440/mo personal. Access multiple AI models through one interface.",

@@ -339,7 +339,16 @@ test.describe("Plan guides", () => {
 
         const guide = page.getByTestId("plan-guide");
         await expect(guide).toBeVisible();
-        await expect(guide.locator("table tbody tr").first()).toContainText("৳");
+        if (path === "/tools/supergrok-bangladesh") {
+          // Closed to new customers: no taka price anywhere near the order buttons.
+          await expect(guide.locator("table tbody tr").first()).toContainText("দাম জেনে নিন");
+          await expect(guide).not.toContainText("৳");
+          await expect(page.locator("#plans")).not.toContainText("৳");
+          await expect(guide).toContainText("Premium");
+          expect(decodeURIComponent((await page.getByTestId("button-wa-supergrok-personal").getAttribute("href")) ?? "")).not.toContain("৳");
+        } else {
+          await expect(guide.locator("table tbody tr").first()).toContainText("৳");
+        }
         await expect(guide.locator("ol li")).toHaveCount(4);
         await expect(page.getByTestId("guide-faq-1").locator("p")).toBeHidden();
         await page.getByTestId("guide-faq-1").locator("summary").click();

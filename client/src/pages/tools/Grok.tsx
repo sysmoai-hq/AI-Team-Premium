@@ -95,8 +95,8 @@ const GROK_FAQS = [
 export const TOOL_META = {
   "slug": "grok",
   "category": "chat",
-  "priceBdt": 1495,
-  "priceLabel": "from ৳1,495/mo",
+  "priceBdt": 0,
+  "priceLabel": "Price on request",
   "model": "Grok 4 + Grok 4 Heavy",
   "contextWindow": "256K tokens",
   "multimodal": "Text, image, voice",
@@ -105,19 +105,18 @@ export const TOOL_META = {
   "accuracy": "⭐⭐⭐⭐",
   "pricingTier": "Premium",
   "brand": "xAI",
-  "tagline": "Grok 4 — uncensored & X-native",
+  "tagline": "New plans since October 2026: Plus, Premium, Super and Ultra",
   "toolPath": "/tools/supergrok",
   "iconName": "Sparkles",
   "accent": "#1DA1F2",
-  "bestUseCase": "Power users wanting fewer guardrails",
+  "bestUseCase": "Following live topics on X",
   "bestFor": [
-    "Less restrictive answers on edgy topics",
     "Real-time X (Twitter) data and trends",
     "Grok 4 Heavy multi-agent reasoning",
     "DeepSearch live web research"
   ],
   "weaknesses": [
-    "Most expensive of the chat AIs",
+    "SuperGrok and SuperGrok Lite are closed to new customers",
     "Smaller ecosystem of apps & plugins"
   ]
 } as const;

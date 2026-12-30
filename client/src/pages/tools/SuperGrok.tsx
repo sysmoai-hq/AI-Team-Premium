@@ -5,8 +5,8 @@ import { Cpu } from "lucide-react";
 export const TOOL_META = {
   "slug": "supergrok",
   "category": "chat",
-  "priceBdt": 1495,
-  "priceLabel": "from ৳1,495/mo",
+  "priceBdt": 0,
+  "priceLabel": "Price on request",
   "model": "Grok 3 + Big Brain mode",
   "contextWindow": "1M tokens",
   "multimodal": "Text, image, voice, video",
@@ -15,19 +15,19 @@ export const TOOL_META = {
   "accuracy": "⭐⭐⭐⭐",
   "pricingTier": "Premium",
   "brand": "xAI",
-  "tagline": "Grok 3 — unlimited Aurora + X data",
+  "tagline": "Closed to new customers since October 2026. Look at Plus or Premium",
   "toolPath": "/tools/supergrok",
   "iconName": "Cpu",
   "accent": "#7C3AED",
-  "bestUseCase": "Power users wanting unlimited image gen + real-time X data",
+  "bestUseCase": "People whose SuperGrok plan is already running",
   "bestFor": [
-    "Unlimited Aurora photorealistic AI images",
+    "Keeping a SuperGrok plan you already have",
     "Real-time X/Twitter intelligence with DeepSearch",
     "Big Brain extended reasoning for complex tasks",
     "Video generation from text prompts"
   ],
   "weaknesses": [
-    "Personal seat requires your own X account (2-4 hr setup)",
+    "New customers can no longer buy it: Grok now sells Plus, Premium, Super and Ultra",
     "Smaller ecosystem of apps & plugins vs ChatGPT"
   ]
 } as const;

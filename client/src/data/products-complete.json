@@ -2881,10 +2881,9 @@
       "brandColor": "#000000",
       "category": "ai-assistant",
       "price": 1495,
-      "officialUSD": 10,
       "tier": "Lite",
       "accessType": "personal",
-      "description": "SuperGrok Lite. Grok 4, AI image & video gen, 2x longer chat, AI agent.",
+      "description": "SuperGrok Lite is closed to new customers since October 2026. Existing plans continue. The nearest current Grok plan by price is Plus.",
       "capabilities": [
         "text",
         "code",
@@ -2896,18 +2895,17 @@
       ],
       "deliverySLA": "2-4 hours",
       "featured": false,
-      "whatsappMsg": "Hi, I want SuperGrok Lite (৳1,495/mo)",
+      "whatsappMsg": "Hi, I was looking at SuperGrok Lite. Which Grok plan can my account get now? Please quote the price.",
       "status": "Active",
-      "descriptionBN": "SuperGrok — Grok 4.0 সম্পূর্ণ মডেল সহ রিয়ল-টাইম X/Twitter ডেটা। আধুনিক ট্লিংড এনালাসিস এবং ডীপ রিসার্চ সহ পান। bKash দিয়ে পে করুন।",
+      "descriptionBN": "SuperGrok Lite নতুন গ্রাহকের জন্য বন্ধ। যাঁদের আগে থেকে চালু, তাঁদেরটা চলবে। এখনকার প্ল্যানের মধ্যে দামে কাছাকাছি Plus।",
       "useCases": [
-        "X/Twitter তথ্য এনালাসিস এবং ট্রেন্ড এলার্ট",
-        "রিয়ল-টাইম নিউস সামারি এবং সিংথেসিস",
-        "বিদ্যুত প্রেসারেশন এবং সোশ্যাল মেডিয়া",
-        "সিভিলার নাকামুলার এবং পালিটিক্যাল এনালাসিস",
-        "ভারত এবং বাংলাদেশ নিউস এবং সার্বে"
+        "X-এ চলতি ঘটনা আর আলোচনা অনুসরণ",
+        "খবরের দ্রুত সারাংশ",
+        "ছবি আর ছোট ভিডিও তৈরি"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পে করুন। তাত্ক্ষণিক সময়ে ডেলিভারি এবং সাপোর্ট।",
-      "sourceUrl": "https://x.com/i/grok"
+      "whyBuyFromAIPS": "কোন প্ল্যান চালু করা যাবে আর আজকের দাম কত, পেমেন্টের আগে WhatsApp-এ জেনে নিন।",
+      "sourceUrl": "https://x.com/i/grok",
+      "priceOnRequest": true
     },
     {
       "id": "supergrok-personal",
@@ -2919,10 +2917,9 @@
       "brandColor": "#000000",
       "category": "ai-assistant",
       "price": 4990,
-      "officialUSD": 30,
       "tier": "Standard",
       "accessType": "personal",
-      "description": "Full SuperGrok. Grok 4.1 unlimited, DeepSearch, HD images & 30s video, 4x AI agents, real-time X data.",
+      "description": "SuperGrok is closed to new customers since October 2026. Existing plans continue. The current Grok plan that carries its benefits is Premium.",
       "capabilities": [
         "text",
         "code",
@@ -2933,19 +2930,18 @@
         "agents"
       ],
       "deliverySLA": "2-4 hours",
-      "featured": true,
-      "whatsappMsg": "Hi, I want SuperGrok (৳3,990/mo)",
+      "featured": false,
+      "whatsappMsg": "Hi, I was looking at SuperGrok. Which Grok plan can my account get now? Please quote the price.",
       "status": "Active",
-      "descriptionBN": "SuperGrok — Grok 4.0 সম্পূর্ণ মডেল সহ রিয়ল-টাইম X/Twitter ডেটা। আধুনিক ট্লিংড এনালাসিস এবং ডীপ রিসার্চ সহ পান। bKash দিয়ে পে করুন।",
+      "descriptionBN": "SuperGrok নতুন গ্রাহকের জন্য বন্ধ। যাঁদের আগে থেকে চালু, তাঁদেরটা চলবে। এর সুবিধাগুলো এখন Premium প্ল্যানে।",
       "useCases": [
-        "X/Twitter তথ্য এনালাসিস এবং ট্রেন্ড এলার্ট",
-        "রিয়ল-টাইম নিউস সামারি এবং সিংথেসিস",
-        "বিদ্যুত প্রেসারেশন এবং সোশ্যাল মেডিয়া",
-        "সিভিলার নাকামুলার এবং পালিটিক্যাল এনালাসিস",
-        "ভারত এবং বাংলাদেশ নিউস এবং সার্বে"
+        "X-এ চলতি ঘটনা আর আলোচনা অনুসরণ",
+        "খবরের দ্রুত সারাংশ",
+        "ছবি আর ছোট ভিডিও তৈরি"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পে করুন। তাত্ক্ষণিক সময়ে ডেলিভারি এবং সাপোর্ট।",
-      "sourceUrl": "https://x.com/i/grok"
+      "whyBuyFromAIPS": "কোন প্ল্যান চালু করা যাবে আর আজকের দাম কত, পেমেন্টের আগে WhatsApp-এ জেনে নিন।",
+      "sourceUrl": "https://x.com/i/grok",
+      "priceOnRequest": true
     },
     {
       "id": "perplexity-pro-shared",
