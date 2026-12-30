@@ -27,6 +27,7 @@
     "validate": "npm run validate:catalog && npm run validate:policies",
     "gen:index-meta": "node scripts/sync-index-meta.mjs",
     "gen:tool-prices": "node scripts/sync-tool-meta-prices.mjs",
+    "gen:tool-bodies": "node scripts/gen-tool-bodies.mjs",
     "gen:schema": "node scripts/gen-structured-data.mjs",
     "gen:nav": "node scripts/gen-nav.mjs",
     "gen:pricing": "node scripts/gen-pricing-table.mjs",

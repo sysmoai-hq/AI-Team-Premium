@@ -26,7 +26,7 @@
     "featured": true,
     "whatsappMsg": "Hi, I want ChatGPT Plus Starter Shared",
     "status": "Active",
-    "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+    "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
     "useCases": [
       "অ্যাসাইনমেন্ট ও থিসিস রিসার্চ (ঢাবি/বুয়েট শিক্ষার্থীদের জন্য)",
       "Upwork/Fiverr প্রপোজাল ও ক্লায়েন্ট কমিউনিকেশন",
@@ -34,7 +34,7 @@
       "কোড ডিবাগিং ও ইন্টারভিউ প্রস্তুতি",
       "ইংরেজি ইমেইল ও CV পলিশ করা"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
     "plans": [
       {
         "planName": "Starter Shared",
@@ -151,34 +151,10 @@
     },
     "faq": [
       {
-        "q": "Is ChatGPT Plus worth it in Bangladesh?",
-        "a": "Yes — for ৳350/month you get GPT-5.4, web search, DALL-E image generation, and AI agents. Most students and freelancers see 3-5x productivity gains.",
-        "qBN": "বাংলাদেশে ChatGPT Plus কি মূল্যবান?",
-        "aBN": "হ্যাঁ — ৳350/মাসে GPT-5.4, ওয়েব সার্চ, DALL-E ছবি তৈরি এবং AI এজেন্ট পান। অধিকাংশ শিক্ষার্থী ও ফ্রিল্যান্সার ৩-৫ গুণ উৎপাদনশীলতা বৃদ্ধি পান।"
-      },
-      {
         "q": "Do I need an international card?",
         "a": "No. accepts bKash, Nagad, Rocket, and bank transfer. You never need a credit card.",
         "qBN": "আন্তর্জাতিক কার্ড প্রয়োজন কি?",
         "aBN": "না। bKash, Nagad, Rocket এবং ব্যাংক ট্রান্সফার গ্রহণ করে। আপনার কখনো ক্রেডিট কার্ডের প্রয়োজন হবে না।"
-      },
-      {
-        "q": "Is the shared plan safe?",
-        "a": "Yes. manages shared pools carefully. Your conversations are private from other users. For full privacy, choose the Personal plan.",
-        "qBN": "শেয়ার্ড প্ল্যান নিরাপদ কি?",
-        "aBN": "হ্যাঁ। কেয়ারফুলি শেয়ার্ড পুল ম্যানেজ করে। অন্য ব্যবহারকারীদের কাছে আপনার কথোপকথন গোপনীয়। সম্পূর্ণ গোপনীয়তার জন্য Personal প্ল্যান বেছে নিন।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
-      },
-      {
-        "q": "What if the account stops working?",
-        "a": "offers a 30-day warranty. Report any issue via WhatsApp and we replace or refund promptly.",
-        "qBN": "অ্যাকাউন্ট কাজ করা বন্ধ করলে কী হবে?",
-        "aBN": "৩০ দিনের ওয়ারেন্টি দেয়। WhatsApp-এ যেকোনো সমস্যা জানান এবং আমরা প্রতিস্থাপন বা রিফান্ড দ্রুত দেব।"
       }
     ],
     "relatedProducts": [
@@ -276,7 +252,7 @@
     "featured": true,
     "whatsappMsg": "Hi, I want ChatGPT Plus Premium Shared",
     "status": "Active",
-    "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+    "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
     "useCases": [
       "অ্যাসাইনমেন্ট ও থিসিস রিসার্চ (ঢাবি/বুয়েট শিক্ষার্থীদের জন্য)",
       "Upwork/Fiverr প্রপোজাল ও ক্লায়েন্ট কমিউনিকেশন",
@@ -284,7 +260,7 @@
       "কোড ডিবাগিং ও ইন্টারভিউ প্রস্তুতি",
       "ইংরেজি ইমেইল ও CV পলিশ করা"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
     "plans": [
       {
         "planName": "Starter Shared",
@@ -401,34 +377,10 @@
     },
     "faq": [
       {
-        "q": "Is ChatGPT Plus worth it in Bangladesh?",
-        "a": "Yes — for ৳350/month you get GPT-5.4, web search, DALL-E image generation, and AI agents. Most students and freelancers see 3-5x productivity gains.",
-        "qBN": "বাংলাদেশে ChatGPT Plus কি মূল্যবান?",
-        "aBN": "হ্যাঁ — ৳350/মাসে GPT-5.4, ওয়েব সার্চ, DALL-E ছবি তৈরি এবং AI এজেন্ট পান। অধিকাংশ শিক্ষার্থী ও ফ্রিল্যান্সার ৩-৫ গুণ উৎপাদনশীলতা বৃদ্ধি পান।"
-      },
-      {
         "q": "Do I need an international card?",
         "a": "No. accepts bKash, Nagad, Rocket, and bank transfer. You never need a credit card.",
         "qBN": "আন্তর্জাতিক কার্ড প্রয়োজন কি?",
         "aBN": "না। bKash, Nagad, Rocket এবং ব্যাংক ট্রান্সফার গ্রহণ করে। আপনার কখনো ক্রেডিট কার্ডের প্রয়োজন হবে না।"
-      },
-      {
-        "q": "Is the shared plan safe?",
-        "a": "Yes. manages shared pools carefully. Your conversations are private from other users. For full privacy, choose the Personal plan.",
-        "qBN": "শেয়ার্ড প্ল্যান নিরাপদ কি?",
-        "aBN": "হ্যাঁ। কেয়ারফুলি শেয়ার্ড পুল ম্যানেজ করে। অন্য ব্যবহারকারীদের কাছে আপনার কথোপকথন গোপনীয়। সম্পূর্ণ গোপনীয়তার জন্য Personal প্ল্যান বেছে নিন।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
-      },
-      {
-        "q": "What if the account stops working?",
-        "a": "offers a 30-day warranty. Report any issue via WhatsApp and we replace or refund promptly.",
-        "qBN": "অ্যাকাউন্ট কাজ করা বন্ধ করলে কী হবে?",
-        "aBN": "৩০ দিনের ওয়ারেন্টি দেয়। WhatsApp-এ যেকোনো সমস্যা জানান এবং আমরা প্রতিস্থাপন বা রিফান্ড দ্রুত দেব।"
       }
     ],
     "relatedProducts": [
@@ -526,7 +478,7 @@
     "featured": true,
     "whatsappMsg": "Hi, I want ChatGPT Plus Personal (৳2,990/mo)",
     "status": "Active",
-    "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+    "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
     "useCases": [
       "অ্যাসাইনমেন্ট ও থিসিস রিসার্চ (ঢাবি/বুয়েট শিক্ষার্থীদের জন্য)",
       "Upwork/Fiverr প্রপোজাল ও ক্লায়েন্ট কমিউনিকেশন",
@@ -534,74 +486,8 @@
       "কোড ডিবাগিং ও ইন্টারভিউ প্রস্তুতি",
       "ইংরেজি ইমেইল ও CV পলিশ করা"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
     "plans": [
-      {
-        "planName": "Starter Shared",
-        "tierLevel": 1,
-        "priceBDT": 350,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "GPT-5.4 text & code",
-          "Vision & image understanding",
-          "Web search & DALL-E",
-          "AI agents & tools",
-          "8-seat shared pool"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "search",
-          "image-gen",
-          "agents"
-        ],
-        "limitations": [
-          "Shared with 8 users max",
-          "No Sora video",
-          "Slower during peak hours",
-          "No deep research"
-        ],
-        "bestFor": "Students & freelancers on a budget",
-        "seats": 8,
-        "badge": "Best Seller",
-        "inStock": true
-      },
-      {
-        "planName": "Premium Shared",
-        "tierLevel": 2,
-        "priceBDT": 950,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "GPT-5.4 Pro thinking",
-          "Vision, code, images",
-          "Web search & DALL-E",
-          "AI agents",
-          "2-3 user shared pool",
-          "Higher uptime"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "search",
-          "image-gen",
-          "agents"
-        ],
-        "limitations": [
-          "Shared with 2-3 users",
-          "No Sora video",
-          "No Codex agent mode"
-        ],
-        "bestFor": "Freelancers & small agencies",
-        "seats": 3,
-        "badge": "Popular",
-        "inStock": true
-      },
       {
         "planName": "Personal",
         "tierLevel": 3,
@@ -651,34 +537,10 @@
     },
     "faq": [
       {
-        "q": "Is ChatGPT Plus worth it in Bangladesh?",
-        "a": "Yes — for ৳350/month you get GPT-5.4, web search, DALL-E image generation, and AI agents. Most students and freelancers see 3-5x productivity gains.",
-        "qBN": "বাংলাদেশে ChatGPT Plus কি মূল্যবান?",
-        "aBN": "হ্যাঁ — ৳350/মাসে GPT-5.4, ওয়েব সার্চ, DALL-E ছবি তৈরি এবং AI এজেন্ট পান। অধিকাংশ শিক্ষার্থী ও ফ্রিল্যান্সার ৩-৫ গুণ উৎপাদনশীলতা বৃদ্ধি পান।"
-      },
-      {
         "q": "Do I need an international card?",
         "a": "No. accepts bKash, Nagad, Rocket, and bank transfer. You never need a credit card.",
         "qBN": "আন্তর্জাতিক কার্ড প্রয়োজন কি?",
         "aBN": "না। bKash, Nagad, Rocket এবং ব্যাংক ট্রান্সফার গ্রহণ করে। আপনার কখনো ক্রেডিট কার্ডের প্রয়োজন হবে না।"
-      },
-      {
-        "q": "Is the shared plan safe?",
-        "a": "Yes. manages shared pools carefully. Your conversations are private from other users. For full privacy, choose the Personal plan.",
-        "qBN": "শেয়ার্ড প্ল্যান নিরাপদ কি?",
-        "aBN": "হ্যাঁ। কেয়ারফুলি শেয়ার্ড পুল ম্যানেজ করে। অন্য ব্যবহারকারীদের কাছে আপনার কথোপকথন গোপনীয়। সম্পূর্ণ গোপনীয়তার জন্য Personal প্ল্যান বেছে নিন।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
-      },
-      {
-        "q": "What if the account stops working?",
-        "a": "offers a 30-day warranty. Report any issue via WhatsApp and we replace or refund promptly.",
-        "qBN": "অ্যাকাউন্ট কাজ করা বন্ধ করলে কী হবে?",
-        "aBN": "৩০ দিনের ওয়ারেন্টি দেয়। WhatsApp-এ যেকোনো সমস্যা জানান এবং আমরা প্রতিস্থাপন বা রিফান্ড দ্রুত দেব।"
       }
     ],
     "relatedProducts": [
@@ -893,7 +755,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want ChatGPT Business Personal (৳3,990/mo)",
+    "whatsappMsg": "Hi, I want ChatGPT Business Personal (৳4,990/mo)",
     "status": "Active",
     "descriptionBN": "ChatGPT Business — টীম এবং কম্পানির জন্য পারিবারিক-ভারত AI । Admin controls, Codex, unlimited GPT-5.3 এবং team workspace সহ পান। bKash দিয়ে পে করুন।",
     "useCases": [
@@ -1023,7 +885,7 @@
       "একাডেমিক রাইটিং ও গবেষণাপত্র রিভিউ",
       "আইনি/ব্যবসায়িক ডকুমেন্ট ড্রাফটিং"
     ],
-    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro। ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি।",
+    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro।",
     "plans": [
       {
         "planName": "Shared",
@@ -1235,12 +1097,6 @@
         "a": "Claude Code is an autonomous AI coding agent included in Claude Pro and above. It can write, review, test, and fix entire codebases — not just complete lines.",
         "qBN": "Claude Code কী?",
         "aBN": "Claude Code হল Claude Pro এবং তার উপরে অন্তর্ভুক্ত একটি স্বায়ত্তশাসিত AI কোডিং এজেন্ট। এটি পুরো কোডবেস লেখা, পর্যালোচনা, পরীক্ষা এবং ঠিক করতে পারে — শুধু লাইন সম্পূর্ণ করা নয়।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
       }
     ],
     "relatedProducts": [
@@ -1341,70 +1197,8 @@
       "একাডেমিক রাইটিং ও গবেষণাপত্র রিভিউ",
       "আইনি/ব্যবসায়িক ডকুমেন্ট ড্রাফটিং"
     ],
-    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro। ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি।",
+    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro।",
     "plans": [
-      {
-        "planName": "Shared",
-        "tierLevel": 1,
-        "priceBDT": 350,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Sonnet 4.6",
-          "8-seat shared pool",
-          "Text, code, vision, documents",
-          "200K token context",
-          "Basic Claude Code"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents"
-        ],
-        "limitations": [
-          "Shared with 8 users",
-          "Limited Claude Code hours",
-          "No Opus access"
-        ],
-        "bestFor": "Students & freelancers on a budget",
-        "seats": 8,
-        "inStock": true
-      },
-      {
-        "planName": "Premium Shared",
-        "tierLevel": 2,
-        "priceBDT": 1495,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Opus 4.6",
-          "2-3 user shared pool",
-          "200K context",
-          "Full Claude Code",
-          "MCP integrations",
-          "Priority uptime"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents",
-          "mcp"
-        ],
-        "limitations": [
-          "Shared with 2-3 users",
-          "No persistent memory",
-          "No team admin"
-        ],
-        "bestFor": "Freelancers & agencies",
-        "seats": 3,
-        "inStock": true
-      },
       {
         "planName": "Personal",
         "tierLevel": 3,
@@ -1553,12 +1347,6 @@
         "a": "Claude Code is an autonomous AI coding agent included in Claude Pro and above. It can write, review, test, and fix entire codebases — not just complete lines.",
         "qBN": "Claude Code কী?",
         "aBN": "Claude Code হল Claude Pro এবং তার উপরে অন্তর্ভুক্ত একটি স্বায়ত্তশাসিত AI কোডিং এজেন্ট। এটি পুরো কোডবেস লেখা, পর্যালোচনা, পরীক্ষা এবং ঠিক করতে পারে — শুধু লাইন সম্পূর্ণ করা নয়।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
       }
     ],
     "relatedProducts": [
@@ -1657,70 +1445,8 @@
       "একাডেমিক রাইটিং ও গবেষণাপত্র রিভিউ",
       "আইনি/ব্যবসায়িক ডকুমেন্ট ড্রাফটিং"
     ],
-    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro। ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি।",
+    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro।",
     "plans": [
-      {
-        "planName": "Shared",
-        "tierLevel": 1,
-        "priceBDT": 350,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Sonnet 4.6",
-          "8-seat shared pool",
-          "Text, code, vision, documents",
-          "200K token context",
-          "Basic Claude Code"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents"
-        ],
-        "limitations": [
-          "Shared with 8 users",
-          "Limited Claude Code hours",
-          "No Opus access"
-        ],
-        "bestFor": "Students & freelancers on a budget",
-        "seats": 8,
-        "inStock": true
-      },
-      {
-        "planName": "Premium Shared",
-        "tierLevel": 2,
-        "priceBDT": 1495,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Opus 4.6",
-          "2-3 user shared pool",
-          "200K context",
-          "Full Claude Code",
-          "MCP integrations",
-          "Priority uptime"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents",
-          "mcp"
-        ],
-        "limitations": [
-          "Shared with 2-3 users",
-          "No persistent memory",
-          "No team admin"
-        ],
-        "bestFor": "Freelancers & agencies",
-        "seats": 3,
-        "inStock": true
-      },
       {
         "planName": "Personal",
         "tierLevel": 3,
@@ -1869,12 +1595,6 @@
         "a": "Claude Code is an autonomous AI coding agent included in Claude Pro and above. It can write, review, test, and fix entire codebases — not just complete lines.",
         "qBN": "Claude Code কী?",
         "aBN": "Claude Code হল Claude Pro এবং তার উপরে অন্তর্ভুক্ত একটি স্বায়ত্তশাসিত AI কোডিং এজেন্ট। এটি পুরো কোডবেস লেখা, পর্যালোচনা, পরীক্ষা এবং ঠিক করতে পারে — শুধু লাইন সম্পূর্ণ করা নয়।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
       }
     ],
     "relatedProducts": [
@@ -1973,70 +1693,8 @@
       "একাডেমিক রাইটিং ও গবেষণাপত্র রিভিউ",
       "আইনি/ব্যবসায়িক ডকুমেন্ট ড্রাফটিং"
     ],
-    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro। ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি।",
+    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro।",
     "plans": [
-      {
-        "planName": "Shared",
-        "tierLevel": 1,
-        "priceBDT": 350,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Sonnet 4.6",
-          "8-seat shared pool",
-          "Text, code, vision, documents",
-          "200K token context",
-          "Basic Claude Code"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents"
-        ],
-        "limitations": [
-          "Shared with 8 users",
-          "Limited Claude Code hours",
-          "No Opus access"
-        ],
-        "bestFor": "Students & freelancers on a budget",
-        "seats": 8,
-        "inStock": true
-      },
-      {
-        "planName": "Premium Shared",
-        "tierLevel": 2,
-        "priceBDT": 1495,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Opus 4.6",
-          "2-3 user shared pool",
-          "200K context",
-          "Full Claude Code",
-          "MCP integrations",
-          "Priority uptime"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents",
-          "mcp"
-        ],
-        "limitations": [
-          "Shared with 2-3 users",
-          "No persistent memory",
-          "No team admin"
-        ],
-        "bestFor": "Freelancers & agencies",
-        "seats": 3,
-        "inStock": true
-      },
       {
         "planName": "Personal",
         "tierLevel": 3,
@@ -2185,12 +1843,6 @@
         "a": "Claude Code is an autonomous AI coding agent included in Claude Pro and above. It can write, review, test, and fix entire codebases — not just complete lines.",
         "qBN": "Claude Code কী?",
         "aBN": "Claude Code হল Claude Pro এবং তার উপরে অন্তর্ভুক্ত একটি স্বায়ত্তশাসিত AI কোডিং এজেন্ট। এটি পুরো কোডবেস লেখা, পর্যালোচনা, পরীক্ষা এবং ঠিক করতে পারে — শুধু লাইন সম্পূর্ণ করা নয়।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
       }
     ],
     "relatedProducts": [
@@ -2280,7 +1932,7 @@
     ],
     "deliverySLA": "2-12 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Claude Team (৳3,990/seat/mo)",
+    "whatsappMsg": "Hi, I want Claude Team (৳4,990/seat/mo)",
     "status": "Active",
     "descriptionBN": "Claude Pro — Opus 4.6 সহ সেরা রাইটিং ও কোডিং AI। Claude Code, ২০০K কনটেক্সট, MCP ইন্টিগ্রেশন।",
     "useCases": [
@@ -2289,70 +1941,8 @@
       "একাডেমিক রাইটিং ও গবেষণাপত্র রিভিউ",
       "আইনি/ব্যবসায়িক ডকুমেন্ট ড্রাফটিং"
     ],
-    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro। ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি।",
+    "whyBuyBN": "Anthropic সরাসরি বাংলাদেশি কার্ড নেয় না — -এ bKash/Nagad দিয়েই Claude Pro।",
     "plans": [
-      {
-        "planName": "Shared",
-        "tierLevel": 1,
-        "priceBDT": 350,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Sonnet 4.6",
-          "8-seat shared pool",
-          "Text, code, vision, documents",
-          "200K token context",
-          "Basic Claude Code"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents"
-        ],
-        "limitations": [
-          "Shared with 8 users",
-          "Limited Claude Code hours",
-          "No Opus access"
-        ],
-        "bestFor": "Students & freelancers on a budget",
-        "seats": 8,
-        "inStock": true
-      },
-      {
-        "planName": "Premium Shared",
-        "tierLevel": 2,
-        "priceBDT": 1495,
-        "officialUSD": 20,
-        "billingCycle": "monthly",
-        "deliveryType": "shared",
-        "whatsIncluded": [
-          "Claude Opus 4.6",
-          "2-3 user shared pool",
-          "200K context",
-          "Full Claude Code",
-          "MCP integrations",
-          "Priority uptime"
-        ],
-        "features": [
-          "text",
-          "code",
-          "vision",
-          "document",
-          "agents",
-          "mcp"
-        ],
-        "limitations": [
-          "Shared with 2-3 users",
-          "No persistent memory",
-          "No team admin"
-        ],
-        "bestFor": "Freelancers & agencies",
-        "seats": 3,
-        "inStock": true
-      },
       {
         "planName": "Personal",
         "tierLevel": 3,
@@ -2501,12 +2091,6 @@
         "a": "Claude Code is an autonomous AI coding agent included in Claude Pro and above. It can write, review, test, and fix entire codebases — not just complete lines.",
         "qBN": "Claude Code কী?",
         "aBN": "Claude Code হল Claude Pro এবং তার উপরে অন্তর্ভুক্ত একটি স্বায়ত্তশাসিত AI কোডিং এজেন্ট। এটি পুরো কোডবেস লেখা, পর্যালোচনা, পরীক্ষা এবং ঠিক করতে পারে — শুধু লাইন সম্পূর্ণ করা নয়।"
-      },
-      {
-        "q": "How fast is delivery?",
-        "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
-        "qBN": "ডেলিভারি কত দ্রুত?",
-        "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
       }
     ],
     "relatedProducts": [
@@ -2599,9 +2183,9 @@
       "agents",
       "workspace"
     ],
-    "deliverySLA": "5-15 min",
+    "deliverySLA": "2-4 hours",
     "featured": true,
-    "whatsappMsg": "Hi, I want Google AI Pro (৳3390/mo)",
+    "whatsappMsg": "Hi, I want Google AI Pro (৳3,390/mo)",
     "status": "Active",
     "descriptionBN": "Google AI Pro (Gemini) আপনার নিজের Gmail-এ — Gemini 3.1 Pro, Deep Research, ভিডিও জেনারেশন, 2TB স্টোরেজ।",
     "useCases": [
@@ -2611,7 +2195,7 @@
       "Gmail/Docs/Sheets-এ বিল্ট-ইন AI",
       "2TB Google Drive স্টোরেজ"
     ],
-    "whyBuyBN": "অফিসিয়াল ৳2,990-এর জায়গায় মাত্র ৳500 — নিজের Gmail-এই অ্যাক্টিভেশন। bKash/Nagad পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+    "whyBuyBN": "bKash/Nagad পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -2679,7 +2263,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": true,
-    "whatsappMsg": "Hi, I want SuperGrok (৳3,990/mo)",
+    "whatsappMsg": "Hi, I want SuperGrok (৳4,990/mo)",
     "status": "Active",
     "descriptionBN": "SuperGrok — Grok 4.0 সম্পূর্ণ মডেল সহ রিয়ল-টাইম X/Twitter ডেটা। আধুনিক ট্লিংড এনালাসিস এবং ডীপ রিসার্চ সহ পান। bKash দিয়ে পে করুন।",
     "useCases": [
@@ -2891,7 +2475,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Midjourney Standard Personal (৳3,990/mo)",
+    "whatsappMsg": "Hi, I want Midjourney Standard Personal (৳4,990/mo)",
     "status": "Active",
     "descriptionBN": "Midjourney — বিশ্বের সেরা AI ইমেজ ও ভিডিও জেনারেটর। ফাস্ট GPU, আনলিমিটেড রিল্যাক্স মোড, কমার্শিয়াল রাইটস।",
     "useCases": [
@@ -3126,7 +2710,7 @@
     "tier": "Starter Shared",
     "accessType": "shared",
     "badge": "P0 Hot Add",
-    "description": "CapCut Pro — the #1 video editing app for TikTok, Reels & Shorts. AI effects, auto-captions, keyframe animation, 4K export, no watermark. Shared access.",
+    "description": "CapCut Pro — a video editing app for TikTok, Reels & Shorts. AI effects, auto-captions, keyframe animation, 4K export, no watermark. Shared access.",
     "capabilities": [
       "video-edit",
       "auto-captions",
@@ -3138,7 +2722,7 @@
     "featured": true,
     "whatsappMsg": "Hi, I want CapCut Pro Starter Shared",
     "status": "Active",
-    "descriptionBN": "CapCut Pro — টিকটক, রিলস ও শর্টসের জন্য সেরা ভিডিও এডিটর। AI ইফেক্ট, অটো ক্যাপশন, কিফ্রেম অ্যানিমেশন, 4K এক্সপোর্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+    "descriptionBN": "CapCut Pro — টিকটক, রিলস ও শর্টসের জন্য সেরা ভিডিও এডিটর। AI ইফেক্ট, অটো ক্যাপশন, কিফ্রেম অ্যানিমেশন, 4K এক্সপোর্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
     "useCases": [
       "টিকটক/ইনস্টাগ্রাম রিলস এডিটিং",
       "যুটিউব শর্টস তৈরি",
@@ -3146,7 +2730,7 @@
       "ফ্রিল্যান্স ভিডিও এডিটিং (Fiverr/Upwork)",
       "ব্যবসায়িক প্রোডাক্ট ভিডিও তৈরি"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, Bangla WhatsApp সাপোর্ট। Competitors sell shared credentials — gives you safe access.",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, Bangla WhatsApp সাপোর্ট। Competitors sell shared credentials — gives you safe access.",
     "plans": [
       {
         "planName": "Starter Shared",
@@ -3215,10 +2799,6 @@
       {
         "q": "What can I do with CapCut Pro?",
         "a": "CapCut Pro gives you professional video editing for TikTok, Instagram Reels, and YouTube Shorts. Features include AI effects, auto-captions, keyframe animation, 4K export, no watermark, advanced transitions, and background removal."
-      },
-      {
-        "q": "Is CapCut Pro safe to buy through ?",
-        "a": "Yes. provides working CapCut Pro access — shared plans split a legitimate subscription, personal plans are dedicated accounts. All plans include a 30-day replacement warranty. We have served since 2024."
       },
       {
         "q": "How do I buy CapCut Pro in Bangladesh without a credit card?",
@@ -3548,7 +3128,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Suno AI Premier (৳3,990/mo)",
+    "whatsappMsg": "Hi, I want Suno AI Premier (৳4,990/mo)",
     "status": "Active",
     "descriptionBN": "Suno AI — ছবি তৈরি AI গান এবং গীত জেনারেশন টুল। সূদু লেখা সহ AI গান তৈরি করতে পারে। রিয়েল রিঘ, মেসীক ভিডিও সাম্ন্দারি ও সাউন্ডট্রাকে আপনার AI তৈরি করুন। bKash/Nagad দিয়ে পে করুন।",
     "useCases": [
@@ -3626,7 +3206,7 @@
       "বোরিং বয়লারপ্লেট কোড অটো-জেনারেশন",
       "কোড রিভিউ ও রিফ্যাক্টরিং সাজেশন"
     ],
-    "whyBuyBN": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন, ৩০ দিনের ওয়ারেন্টি।",
+    "whyBuyBN": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -3658,7 +3238,7 @@
       "বোরিং বয়লারপ্লেট কোড অটো-জেনারেশন",
       "কোড রিভিউ ও রিফ্যাক্টরিং সাজেশন"
     ],
-    "whyBuyBN": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন, ৩০ দিনের ওয়ারেন্টি।",
+    "whyBuyBN": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -3788,7 +3368,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Replit Core (৳3390/mo)",
+    "whatsappMsg": "Hi, I want Replit Core (৳3,390/mo)",
     "status": "Active",
     "descriptionBN": "Replit Core — AI কোডিং এডার সহ ক্লাউড ডেভেলপমেন্ট এনভাইরমেন্ট। দেশের কুন থেকে ব্রাউজার দিয়ে ব্যধিত হয়ে AI এটি কোড লিখুন, debug করুন এবং deploy করুন। bKash/Nagad দিয়ে পে করুন।",
     "useCases": [
@@ -3853,7 +3433,7 @@
     "officialUSD": 120,
     "tier": "6-Month",
     "accessType": "personal",
-    "description": "Notion Business 6-month plan. ৳4,800 one-time (৳800/mo). No monthly renewal hassle.",
+    "description": "Notion Business 6-month plan. No monthly renewal hassle.",
     "capabilities": [
       "workspace",
       "text",
@@ -4051,7 +3631,7 @@
       "সোশ্যাল মেডিয়া কন্টেন্ট",
       "বানানী গার্দ এবং সাদানু কাজ"
     ],
-    "whyBuyBN": "৳9 টুল একসাথে সারে পান। ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য সেয়ে ভালে।",
+    "whyBuyBN": "ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য সেয়ে ভালে।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -4068,7 +3648,7 @@
     "officialUSD": null,
     "tier": "Pro",
     "accessType": "bundle",
-    "description": "Advanced AI bundle for university students. ChatGPT Premium + Perplexity. Save ৳650.",
+    "description": "Advanced AI bundle for university students. ChatGPT Premium + Perplexity.",
     "capabilities": [
       "text",
       "code",
@@ -4086,7 +3666,7 @@
       "সোশ্যাল মেডিয়া কন্টেন্ট",
       "বানানী গার্দ এবং সাদানু কাজ"
     ],
-    "whyBuyBN": "৳9 টুল একসাথে সারে পান। ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য সেয়ে ভালে।",
+    "whyBuyBN": "ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য সেয়ে ভালে।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -4103,7 +3683,7 @@
     "officialUSD": null,
     "tier": "Bundle",
     "accessType": "bundle",
-    "description": "AI toolkit for freelancers. ChatGPT Personal + Midjourney + Perplexity. Save ৳789.",
+    "description": "AI toolkit for freelancers. ChatGPT Personal + Midjourney + Perplexity.",
     "capabilities": [
       "text",
       "code",
@@ -4121,7 +3701,7 @@
       "লরনিং এবং ডেলিভারি সার্ভিস",
       "প্রেজেন্ট লিনুক এবং ওয়ার্কস্পেস সার্ভিস"
     ],
-    "whyBuyBN": "৳9 টুল একসাথে সারে পান। ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য় সেয়ে ভালে।",
+    "whyBuyBN": "ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য় সেয়ে ভালে।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -4157,7 +3737,7 @@
       "সাতেস রিপোর্ট এবং সাতেস সার্স",
       "জদি টেস্ট এবং রিলিজ"
     ],
-    "whyBuyBN": "৳9 টুল একসাথে সারে পান। ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য় সেয়ে ভালে।",
+    "whyBuyBN": "ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য় সেয়ে ভালে।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -4174,7 +3754,7 @@
     "officialUSD": null,
     "tier": "Enterprise",
     "accessType": "bundle",
-    "description": "Full AI implementation for B2B. Custom setup, 5hr training, workflow automation, 30-day support.",
+    "description": "Full AI implementation for B2B.",
     "capabilities": [
       "text",
       "code",
@@ -4193,7 +3773,7 @@
       "ট্রেনিং এবং অন্বর্দ সারে",
       "এই থিংকিং কাস্টমাইজেশন এবং AI পরামরস"
     ],
-    "whyBuyBN": "৳9 টুল একসাথে সারে পান। ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য় সেয়ে ভালে।",
+    "whyBuyBN": "ফালা মুক্ত সে সেয়ে প্রিয়। bKash/Nagad খরলে সরল ওয়ার্সার এবং সাধারণ জন্য় সেয়ে ভালে।",
     "commercialStatus": "approved",
     "accessModel": "customer_owned_activation"
   },
@@ -4271,16 +3851,8 @@
         "a": "AI-powered writing assistant for grammar, spelling, tone, and clarity. Essential for students, professionals, and content creators in Bangladesh."
       },
       {
-        "q": "Is Grammarly Premium safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -4314,7 +3886,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Grammarly Premium (৳2090/mo)",
+    "whatsappMsg": "Hi, I want Grammarly Premium (৳2,090/mo)",
     "status": "Active",
     "descriptionBN": "Grammarly Premium — ব্যাকরণ, বানান, টোন ও পরিষ্কারতার জন্য AI পাওয়ারড রাইটিং অ্যাসিস্ট্যান্ট। শিক্ষার্থী, পেশাদার ও কনটেন্ট ক্রিয়েটরদের জন্য অপরিহার্য।",
     "useCases": [
@@ -4362,16 +3934,8 @@
         "a": "AI-powered writing assistant for grammar, spelling, tone, and clarity. Essential for students, professionals, and content creators in Bangladesh."
       },
       {
-        "q": "Is Grammarly Premium safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -4456,16 +4020,8 @@
         "a": "AI paraphrasing, summarizing, grammar checking, and plagiarism detection. Perfect for Bangladeshi students writing thesis and assignments in English."
       },
       {
-        "q": "Is QuillBot Premium safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -4500,7 +4056,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want QuillBot Premium (৳1490/mo)",
+    "whatsappMsg": "Hi, I want QuillBot Premium (৳1,490/mo)",
     "status": "Active",
     "descriptionBN": "QuillBot Premium — AI প্যারাফ্রেজিং, সারাংশ, ব্যাকরণ পরীক্ষা এবং প্লাগিয়ারিজম ডিটেকশন। ইংরেজিতে থিসিস ও অ্যাসাইনমেন্ট লেখার জন্য পারফেক্ট।",
     "useCases": [
@@ -4550,16 +4106,8 @@
         "a": "AI paraphrasing, summarizing, grammar checking, and plagiarism detection. Perfect for Bangladeshi students writing thesis and assignments in English."
       },
       {
-        "q": "Is QuillBot Premium safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -4581,7 +4129,7 @@
     "tier": "Starter Shared",
     "accessType": "shared",
     "badge": "New",
-    "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs. Shared access.",
+    "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs. Shared access.",
     "capabilities": [
       "ai-design",
       "magic-studio",
@@ -4641,19 +4189,11 @@
     "faq": [
       {
         "q": "What is Canva Pro?",
-        "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs."
-      },
-      {
-        "q": "Is Canva Pro safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
+        "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs."
       },
       {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -4677,7 +4217,7 @@
     "tier": "Personal",
     "accessType": "personal",
     "badge": "Own Account",
-    "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs. Your own dedicated account.",
+    "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs. Your own dedicated account.",
     "capabilities": [
       "ai-design",
       "magic-studio",
@@ -4688,7 +4228,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Canva Pro (৳2190/mo)",
+    "whatsappMsg": "Hi, I want Canva Pro (৳2,190/mo)",
     "status": "Active",
     "descriptionBN": "Canva Pro — AI Magic Studio, ১০ কোটির বেশি স্টক অ্যাসেট, ব্র্যান্ড কিট ও ব্যাকগ্রাউন্ড রিমুভার সহ অল-ইন-ওয়ান ডিজাইন টুল। বাংলাদেশি ক্রিয়েটর ও SME-দের জন্য #1।",
     "useCases": [
@@ -4735,19 +4275,11 @@
     "faq": [
       {
         "q": "What is Canva Pro?",
-        "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs."
-      },
-      {
-        "q": "Is Canva Pro safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
+        "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs."
       },
       {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -4832,16 +4364,8 @@
         "a": "AI assistant integrated into Word, Excel, PowerPoint, Outlook, and Teams. GPT-4 powered productivity for professionals and students using Microsoft 365."
       },
       {
-        "q": "Is Microsoft Copilot Pro safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -4876,7 +4400,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Microsoft Copilot Pro (৳2990/mo)",
+    "whatsappMsg": "Hi, I want Microsoft Copilot Pro (৳2,990/mo)",
     "status": "Active",
     "descriptionBN": "Microsoft Copilot Pro — Word, Excel, PowerPoint, Outlook ও Teams-এ ইন্টিগ্রেটেড AI অ্যাসিস্ট্যান্ট। GPT-4 পাওয়ারড প্রোডাক্টিভিটি।",
     "useCases": [
@@ -4926,16 +4450,8 @@
         "a": "AI assistant integrated into Word, Excel, PowerPoint, Outlook, and Teams. GPT-4 powered productivity for professionals and students using Microsoft 365."
       },
       {
-        "q": "Is Microsoft Copilot Pro safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5020,16 +4536,8 @@
         "a": "AI marketing copywriter for blogs, ads, emails, and social media. Built for teams and agencies creating content at scale."
       },
       {
-        "q": "Is Jasper AI Creator safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5064,7 +4572,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Jasper AI Creator (৳5830/mo)",
+    "whatsappMsg": "Hi, I want Jasper AI Creator (৳5,830/mo)",
     "status": "Active",
     "descriptionBN": "Jasper AI — ব্লগ, অ্যাড, ইমেইল ও সোশ্যাল মিডিয়ার জন্য AI মার্কেটিং কপিরাইটার। টিম ও এজেন্সির জন্য তৈরি।",
     "useCases": [
@@ -5114,16 +4622,8 @@
         "a": "AI marketing copywriter for blogs, ads, emails, and social media. Built for teams and agencies creating content at scale."
       },
       {
-        "q": "Is Jasper AI Creator safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5205,16 +4705,8 @@
         "a": "AI image generation, generative fill, and text effects from Adobe. Integrates with Photoshop and Express. Safe for commercial use."
       },
       {
-        "q": "Is Adobe Firefly safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5295,16 +4787,8 @@
         "a": "Text-to-video AI generation. Create cinematic videos from prompts. Fast, creative video tool for Bangladeshi creators making Shorts and Reels."
       },
       {
-        "q": "Is Pika Labs safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5337,7 +4821,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Pika Labs (৳1200/mo)",
+    "whatsappMsg": "Hi, I want Pika Labs (৳1,200/mo)",
     "status": "Active",
     "descriptionBN": "Pika Labs — টেক্সট-টু-ভিডিও AI জেনারেশন। প্রম্পট থেকে সিনেমাটিক ভিডিও তৈরি করুন। বাংলাদেশি ক্রিয়েটরদের জন্য দ্রুত ও সৃজনশীল।",
     "useCases": [
@@ -5383,16 +4867,8 @@
         "a": "Text-to-video AI generation. Create cinematic videos from prompts. Fast, creative video tool for Bangladeshi creators making Shorts and Reels."
       },
       {
-        "q": "Is Pika Labs safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5474,16 +4950,8 @@
         "a": "AI-powered video repurposing. Automatically turns long videos into viral Shorts, Reels, and TikTok clips with captions and hooks."
       },
       {
-        "q": "Is Opus Clip safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5517,7 +4985,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Opus Clip (৳2590/mo)",
+    "whatsappMsg": "Hi, I want Opus Clip (৳2,590/mo)",
     "status": "Active",
     "descriptionBN": "Opus Clip — AI ভিডিও রিপারপোজিং। লম্বা ভিডিও থেকে অটোমেটিক্যালি ভাইরাল শর্টস, রিলস ও টিকটক ক্লিপ তৈরি করে ক্যাপশন ও হুক সহ।",
     "useCases": [
@@ -5565,16 +5033,8 @@
         "a": "AI-powered video repurposing. Automatically turns long videos into viral Shorts, Reels, and TikTok clips with captions and hooks."
       },
       {
-        "q": "Is Opus Clip safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5656,16 +5116,8 @@
         "a": "AI video and podcast editing. Edit video by editing text. Auto-transcription, overdub voice cloning, and screen recording. Perfect for Bangladeshi podcasters."
       },
       {
-        "q": "Is Descript Pro safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5699,7 +5151,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Descript Pro (৳2090/mo)",
+    "whatsappMsg": "Hi, I want Descript Pro (৳2,090/mo)",
     "status": "Active",
     "descriptionBN": "Descript Pro — AI ভিডিও ও পডকাস্ট এডিটিং। টেক্সট এডিট করে ভিডিও এডিট করুন। অটো ট্রান্সক্রিপশন, ওভারডাব ভয়েস ক্লোনিং।",
     "useCases": [
@@ -5747,16 +5199,8 @@
         "a": "AI video and podcast editing. Edit video by editing text. Auto-transcription, overdub voice cloning, and screen recording. Perfect for Bangladeshi podcasters."
       },
       {
-        "q": "Is Descript Pro safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5838,16 +5282,8 @@
         "a": "AI text-to-speech with 120+ voices in 20+ languages. Studio-quality voiceovers for videos, ads, e-learning, and presentations in Bangla-accented English."
       },
       {
-        "q": "Is Murf AI safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5881,7 +5317,7 @@
     ],
     "deliverySLA": "2-4 hours",
     "featured": false,
-    "whatsappMsg": "Hi, I want Murf AI (৳2840/mo)",
+    "whatsappMsg": "Hi, I want Murf AI (৳2,840/mo)",
     "status": "Active",
     "descriptionBN": "Murf AI — ১২০+ ভয়েস, ২০+ ভাষায় AI টেক্সট-টু-স্পিচ। ভিডিও, অ্যাড, ই-লার্নিং ও প্রেজেন্টেশনের জন্য স্টুডিও-কোয়ালিটি ভয়েসওভার।",
     "useCases": [
@@ -5929,16 +5365,8 @@
         "a": "AI text-to-speech with 120+ voices in 20+ languages. Studio-quality voiceovers for videos, ads, e-learning, and presentations in Bangla-accented English."
       },
       {
-        "q": "Is Murf AI safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 2–4 hours."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -5981,7 +5409,7 @@
       "মার্কেটিং ম্যাটেরিয়াল ও ব্যানার ডিজাইন",
       "প্রেজেন্টেশন ও রিপোর্ট ভিজ্যুয়াল"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
     "plans": [
       {
         "planName": "Premium Shared",
@@ -6083,16 +5511,8 @@
         "a": "Freepik Premium gives you unlimited downloads of millions of premium vectors, photos, PSD files, and icons — plus AI-powered image generation, reimagine, and upscaling tools."
       },
       {
-        "q": "Is Freepik Premium safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
-      },
-      {
-        "q": "What's the difference between shared and personal?",
-        "a": "Shared: Access through a shared pool — budget-friendly. Personal: Your own dedicated Freepik account — full control and privacy."
       }
     ],
     "relatedProducts": [],
@@ -6136,7 +5556,7 @@
       "অ্যানিমেশন ও স্টোরিটেলিং",
       "ব্যবসায়িক মার্কেটিং ভিডিও"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
     "plans": [
       {
         "planName": "Starter Shared",
@@ -6240,10 +5660,6 @@
         "a": "Different strengths. Kling AI excels at cinematic quality and character consistency — great for storytelling. Runway offers more advanced editing and effects. Many creators use both."
       },
       {
-        "q": "Is Kling AI safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
       }
@@ -6289,7 +5705,7 @@
       "মাল্টিলিঙ্গুয়াল কনটেন্ট ক্রিয়েশন",
       "সোশ্যাল মিডিয়া ও অ্যাড ক্যাম্পেইন"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
     "plans": [
       {
         "planName": "Starter Shared",
@@ -6388,15 +5804,11 @@
     "faq": [
       {
         "q": "What is Synthesia?",
-        "a": "Synthesia is the world's #1 AI video generation platform for business. Create professional videos with AI avatars in 120+ languages — no camera, no studio, no actors needed."
+        "a": "Synthesia is an AI video generation platform for business. Create professional videos with AI avatars in 120+ languages — no camera, no studio, no actors needed."
       },
       {
         "q": "Is Synthesia better than HeyGen?",
         "a": "Synthesia is stronger for corporate and educational content with 140+ avatars. HeyGen focuses more on social media and personal branding. Choose based on your use case."
-      },
-      {
-        "q": "Is Synthesia safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
       },
       {
         "q": "How do I buy without a credit card?",
@@ -6444,7 +5856,7 @@
       "ফ্রিল্যান্স ক্লায়েন্ট প্রজেক্ট",
       "স্টার্টআপ MVP ও প্রোটোটাইপিং"
     ],
-    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+    "whyBuyBN": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
     "plans": [
       {
         "planName": "Pro Shared",
@@ -6517,10 +5929,6 @@
         "a": "Windsurf's Cascade agent is more autonomous — it can plan multi-step tasks and execute them. Cursor is more interactive with composer mode. Both are excellent; many developers use both for different workflows."
       },
       {
-        "q": "Is Windsurf safe to buy through ?",
-        "a": "Yes. provides working access with a 30-day replacement warranty. We have served since 2024."
-      },
-      {
         "q": "How do I buy without a credit card?",
         "a": "Message on WhatsApp (+880 1865-385348). Pay with bKash, Nagad, or Rocket. Receive your login in 5–30 minutes."
       }
@@ -6567,7 +5975,7 @@
     "status": "Active",
     "brandSlug": "adobe-creative-cloud-bangladesh",
     "whatsappMsg": "Hi! I want Adobe Creative Cloud — Personal — please confirm the current price and payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6605,7 +6013,7 @@
     "status": "Active",
     "brandSlug": "poe-bangladesh",
     "whatsappMsg": "Hi! I want Poe — Personal (৳3,440/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6643,7 +6051,7 @@
     "status": "Active",
     "brandSlug": "luma-dream-machine-bangladesh",
     "whatsappMsg": "Hi! I want Luma Dream Machine — Personal (৳1,728/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6679,7 +6087,7 @@
     "status": "Active",
     "brandSlug": "hailuo-ai-bangladesh",
     "whatsappMsg": "Hi! I want Hailuo AI (MiniMax) — Personal (৳2,592/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6717,7 +6125,7 @@
     "status": "Active",
     "brandSlug": "veed-bangladesh",
     "whatsappMsg": "Hi! I want VEED — Personal (৳1,728/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6754,7 +6162,7 @@
     "status": "Active",
     "brandSlug": "filmora-bangladesh",
     "whatsappMsg": "Hi! I want Filmora — Annual Licence (৳1,008/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6790,7 +6198,7 @@
     "status": "Active",
     "brandSlug": "captions-app-bangladesh",
     "whatsappMsg": "Hi! I want Captions — Personal (৳1,728/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6826,7 +6234,7 @@
     "status": "Active",
     "brandSlug": "speechify-bangladesh",
     "whatsappMsg": "Hi! I want Speechify Reader — Personal (৳2,000/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6863,7 +6271,7 @@
     "status": "Active",
     "brandSlug": "playht-bangladesh",
     "whatsappMsg": "Hi! I want PlayHT — Personal (৳5,376/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6899,7 +6307,7 @@
     "status": "Active",
     "brandSlug": "krisp-bangladesh",
     "whatsappMsg": "Hi! I want Krisp — Personal (৳1,376/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6935,7 +6343,7 @@
     "status": "Active",
     "brandSlug": "lovable-bangladesh",
     "whatsappMsg": "Hi! I want Lovable — Personal (৳4,304/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -6971,7 +6379,7 @@
     "status": "Active",
     "brandSlug": "bolt-new-bangladesh",
     "whatsappMsg": "Hi! I want Bolt.new — Personal (৳4,304/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7007,7 +6415,7 @@
     "status": "Active",
     "brandSlug": "figma-bangladesh",
     "whatsappMsg": "Hi! I want Figma Professional — Personal Seat (৳2,064/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7043,7 +6451,7 @@
     "status": "Active",
     "brandSlug": "photoroom-bangladesh",
     "whatsappMsg": "Hi! I want Photoroom — Personal (৳1,296/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7080,7 +6488,7 @@
     "status": "Active",
     "brandSlug": "recraft-bangladesh",
     "whatsappMsg": "Hi! I want Recraft — Personal (৳1,728/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7118,7 +6526,7 @@
     "status": "Active",
     "brandSlug": "krea-ai-bangladesh",
     "whatsappMsg": "Hi! I want Krea AI — Personal (৳1,552/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7154,7 +6562,7 @@
     "status": "Active",
     "brandSlug": "beautiful-ai-bangladesh",
     "whatsappMsg": "Hi! I want Beautiful.ai — Personal (৳2,064/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7189,7 +6597,7 @@
     "status": "Active",
     "brandSlug": "plus-ai-bangladesh",
     "whatsappMsg": "Hi! I want Plus AI — Personal (৳1,728/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7225,7 +6633,7 @@
     "status": "Active",
     "brandSlug": "fireflies-ai-bangladesh",
     "whatsappMsg": "Hi! I want Fireflies.ai — Personal (৳1,728/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7261,7 +6669,7 @@
     "status": "Active",
     "brandSlug": "fathom-bangladesh",
     "whatsappMsg": "Hi! I want Fathom — Personal (৳2,752/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7301,7 +6709,7 @@
     "status": "Active",
     "brandSlug": "microsoft-365-copilot-bangladesh",
     "whatsappMsg": "Hi! I want Microsoft 365 Copilot — Business Seat — please confirm the current price and payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7339,7 +6747,7 @@
     "status": "Active",
     "brandSlug": "google-workspace-ai-bangladesh",
     "whatsappMsg": "Hi! I want Google Workspace with Gemini — Business Seat (৳2,416/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7376,7 +6784,7 @@
     "status": "Active",
     "brandSlug": "luma-dream-machine-bangladesh",
     "whatsappMsg": "Hi! I want Luma Dream Machine — Plus (৳5,168/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7413,7 +6821,7 @@
     "status": "Active",
     "brandSlug": "captions-app-bangladesh",
     "whatsappMsg": "Hi! I want Captions — Max (৳4,304/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7451,7 +6859,7 @@
     "status": "Active",
     "brandSlug": "veed-bangladesh",
     "whatsappMsg": "Hi! I want VEED — Pro (৳4,128/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7489,7 +6897,7 @@
     "status": "Active",
     "brandSlug": "krea-ai-bangladesh",
     "whatsappMsg": "Hi! I want Krea AI — Pro (৳3,616/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7528,7 +6936,7 @@
     "status": "Active",
     "brandSlug": "zapier-bangladesh",
     "whatsappMsg": "Hi! I want Zapier — Professional (৳3,440/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7566,7 +6974,7 @@
     "status": "Active",
     "brandSlug": "zapier-bangladesh",
     "whatsappMsg": "Hi! I want Zapier — Team (৳11,872/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7604,7 +7012,7 @@
     "status": "Active",
     "brandSlug": "make-bangladesh",
     "whatsappMsg": "Hi! I want Make — Core (৳1,552/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7641,7 +7049,7 @@
     "status": "Active",
     "brandSlug": "make-bangladesh",
     "whatsappMsg": "Hi! I want Make — Pro (৳2,752/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7678,7 +7086,7 @@
     "status": "Active",
     "brandSlug": "make-bangladesh",
     "whatsappMsg": "Hi! I want Make — Teams (৳4,992/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7717,7 +7125,7 @@
     "status": "Active",
     "brandSlug": "semrush-bangladesh",
     "whatsappMsg": "Hi! I want Semrush — SEO (৳20,176/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7754,7 +7162,7 @@
     "status": "Active",
     "brandSlug": "ahrefs-bangladesh",
     "whatsappMsg": "Hi! I want Ahrefs — Starter (৳4,992/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7792,7 +7200,7 @@
     "status": "Active",
     "brandSlug": "ahrefs-bangladesh",
     "whatsappMsg": "Hi! I want Ahrefs — Lite (৳22,192/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7829,7 +7237,7 @@
     "status": "Active",
     "brandSlug": "surfer-seo-bangladesh",
     "whatsappMsg": "Hi! I want Surfer SEO — Discovery (৳8,432/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7866,7 +7274,7 @@
     "status": "Active",
     "brandSlug": "surfer-seo-bangladesh",
     "whatsappMsg": "Hi! I want Surfer SEO — Standard (৳17,024/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7904,7 +7312,7 @@
     "status": "Active",
     "brandSlug": "coursera-plus-bangladesh",
     "whatsappMsg": "Hi! I want Coursera Plus — Personal (৳2,304/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7942,7 +7350,7 @@
     "status": "Active",
     "brandSlug": "mistral-le-chat-bangladesh",
     "whatsappMsg": "Hi! I want Mistral Le Chat — Pro (৳2,592/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -7980,7 +7388,7 @@
     "status": "Active",
     "brandSlug": "mistral-le-chat-bangladesh",
     "whatsappMsg": "Hi! I want Mistral Le Chat — Team (৳4,304/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8018,7 +7426,7 @@
     "status": "Active",
     "brandSlug": "loom-bangladesh",
     "whatsappMsg": "Hi! I want Loom — Business (৳3,104/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8055,7 +7463,7 @@
     "status": "Active",
     "brandSlug": "loom-bangladesh",
     "whatsappMsg": "Hi! I want Loom — Business + AI (৳4,128/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8093,7 +7501,7 @@
     "status": "Active",
     "brandSlug": "framer-bangladesh",
     "whatsappMsg": "Hi! I want Framer — Basic (৳1,728/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8131,7 +7539,7 @@
     "status": "Active",
     "brandSlug": "framer-bangladesh",
     "whatsappMsg": "Hi! I want Framer — Pro (৳5,168/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8168,7 +7576,7 @@
     "status": "Active",
     "brandSlug": "miro-bangladesh",
     "whatsappMsg": "Hi! I want Miro — Starter (৳1,376/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8206,7 +7614,7 @@
     "status": "Active",
     "brandSlug": "miro-bangladesh",
     "whatsappMsg": "Hi! I want Miro — Business (৳3,440/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8244,7 +7652,7 @@
     "status": "Active",
     "brandSlug": "airtable-bangladesh",
     "whatsappMsg": "Hi! I want Airtable — Team (৳3,440/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8282,7 +7690,7 @@
     "status": "Active",
     "brandSlug": "airtable-bangladesh",
     "whatsappMsg": "Hi! I want Airtable — Business (৳7,744/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8320,7 +7728,7 @@
     "status": "Active",
     "brandSlug": "clickup-bangladesh",
     "whatsappMsg": "Hi! I want ClickUp — Unlimited (৳1,216/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",
@@ -8358,7 +7766,7 @@
     "status": "Active",
     "brandSlug": "clickup-bangladesh",
     "whatsappMsg": "Hi! I want ClickUp — Business (৳2,064/mo) — please share payment details.",
-    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না। সেটআপ আমরা করে দিই, ৩০ দিনের রিপ্লেসমেন্ট গ্যারান্টি, আর WhatsApp-এ বাংলা সাপোর্ট।",
+    "whyBuyBN": "bKash, Nagad বা ব্যাংক ট্রান্সফারে পেমেন্ট — ইন্টারন্যাশনাল কার্ড লাগে না।",
     "deliveryMethod": "WhatsApp activation on your own account",
     "lastVerifiedDate": "2026-07-31",
     "commercialStatus": "approved",

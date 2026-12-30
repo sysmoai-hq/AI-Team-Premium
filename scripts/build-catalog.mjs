@@ -97,6 +97,25 @@ function clean(value) {
   return value;
 }
 
+// Copy imported with the source quotes prices typed by hand years of repricing
+// ago (ChatGPT Plus Personal carried "for ৳350/month you get..."), promises a
+// 30-day warranty and describes shared pools. The page already prints the live
+// price from the catalog, so any answer making one of these claims is dropped
+// rather than corrected: a second typed price would only go stale again.
+const STALE_COPY = /৳\s?[\d,০-৯]+|30-day|৩০ দিনের|shared (?:pool|plan)|শেয়ার্ড (?:পুল|প্ল্যান)|refund promptly/i;
+function dropStaleCopy(p) {
+  const out = { ...p };
+  if (Array.isArray(out.faq)) out.faq = out.faq.filter((f) => !STALE_COPY.test(JSON.stringify(f)));
+  for (const k of ["whyBuyFromAIPS", "descriptionBN", "description"]) {
+    if (typeof out[k] !== "string") continue;
+    out[k] = out[k].split(/(?<=[।.])\s+/).filter((x) => !STALE_COPY.test(x)).join(" ");
+    if (!out[k]) delete out[k];
+  }
+  // Nested tiers of a personal plan still list the retired shared seats.
+  if (Array.isArray(out.plans)) out.plans = out.plans.filter((x) => !/shared/i.test(`${x?.planName} ${x?.deliveryType}`) || out.accessType === "shared");
+  return out;
+}
+
 const source = JSON.parse(readFileSync(SRC, "utf-8"));
 const products = Array.isArray(source) ? source : source.products;
 if (!Array.isArray(products)) {
@@ -166,11 +185,16 @@ function applyGovernance(p) {
     // Discount/scarcity badges are savings claims against a price we are no
     // longer standing behind.
     if (out.badge && /%\s*off|save|discount/i.test(out.badge)) delete out.badge;
+  } else if (typeof out.whatsappMsg === "string") {
+    // The order message must quote the price on the card. Five plans went out
+    // with an older, lower figure in the message than on the page.
+    out.whatsappMsg = out.whatsappMsg.replace(/৳\s?[\d,]+/, `৳${out.price.toLocaleString("en-US")}`);
   }
   return out;
 }
 
 const cleaned = products
+  .map(dropStaleCopy)
   .map(clean)
   .map(normalise)
   .map(applyGovernance)

@@ -1,0 +1,77 @@
+# Workers Static Assets redirects. Applied before a static file is served.
+#
+# These legacy static guides existed to sell shared seats or bundles at prices
+# the catalog no longer offers, or quoted
+# results nobody can check. Each goes to the page that replaced it. Listed
+# with and without the trailing slash because the rules match exactly.
+/blog/freelancing/freelancer-ai-bundle /tools/freelancer-bundle-bangladesh 301
+/blog/freelancing/freelancer-ai-bundle/ /tools/freelancer-bundle-bangladesh 301
+/blog/freelancing/premium-ai-tools-freelancers-bkash /blog/category/for-freelancers 301
+/blog/freelancing/premium-ai-tools-freelancers-bkash/ /blog/category/for-freelancers 301
+/blog/image-video/midjourney-bangladesh-bKash /tools/midjourney-bangladesh 301
+/blog/image-video/midjourney-bangladesh-bKash/ /tools/midjourney-bangladesh 301
+/blog/productivity/productivity-bundle /pricing 301
+/blog/productivity/productivity-bundle/ /pricing 301
+/blog/business/business-ai-consultation /contact 301
+/blog/business/business-ai-consultation/ /contact 301
+/blog/business/chatgpt-team-business /tools/chatgpt-business-bangladesh 301
+/blog/business/chatgpt-team-business/ /tools/chatgpt-business-bangladesh 301
+/blog/comparisons/best-ai-small-business /blog/best-ai-tools-small-business-owners-bangladesh 301
+/blog/comparisons/best-ai-small-business/ /blog/best-ai-tools-small-business-owners-bangladesh 301
+/blog/comparisons/ai-bundle-subscription /pricing 301
+/blog/comparisons/ai-bundle-subscription/ /pricing 301
+/blog/comparisons/all-premium-ai-tools-one-payment /all-products 301
+/blog/comparisons/all-premium-ai-tools-one-payment/ /all-products 301
+/blog/chatgpt/chatgpt-plus-bangladesh-bKash /blog/bkash-diye-chatgpt-kena-bangla-guide 301
+/blog/chatgpt/chatgpt-plus-bangladesh-bKash/ /blog/bkash-diye-chatgpt-kena-bangla-guide 301
+/blog/chatgpt/chatgpt-plus-vs-free-pricing-bd /tools/chatgpt-plus-bangladesh 301
+/blog/chatgpt/chatgpt-plus-vs-free-pricing-bd/ /tools/chatgpt-plus-bangladesh 301
+/blog/chatgpt/chatgpt-plus-499-bKash-fast /tools/chatgpt-plus-bangladesh 301
+/blog/chatgpt/chatgpt-plus-499-bKash-fast/ /tools/chatgpt-plus-bangladesh 301
+/blog/chatgpt/chatgpt-pro-vs-plus /tools/chatgpt-pro-bangladesh 301
+/blog/chatgpt/chatgpt-pro-vs-plus/ /tools/chatgpt-pro-bangladesh 301
+/blog/beginner/start-ai-journey-chatgpt-plus /tools/chatgpt-plus-bangladesh 301
+/blog/beginner/start-ai-journey-chatgpt-plus/ /tools/chatgpt-plus-bangladesh 301
+/blog/beginner/chatgpt-plus-vs-free-worth-it /tools/chatgpt-plus-bangladesh 301
+/blog/beginner/chatgpt-plus-vs-free-worth-it/ /tools/chatgpt-plus-bangladesh 301
+/blog/students/chatgpt-students-bkash /blog/bkash-diye-chatgpt-kena-bangla-guide 301
+/blog/students/chatgpt-students-bkash/ /blog/bkash-diye-chatgpt-kena-bangla-guide 301
+/blog/students/student-ai-bundle /tools/student-package-bangladesh 301
+/blog/students/student-ai-bundle/ /tools/student-package-bangladesh 301
+/blog/bonus/ai-subscription-guide /access-types 301
+/blog/bonus/ai-subscription-guide/ /access-types 301
+/blog/bonus/chatgpt-bKash-how-to /blog/bkash-diye-chatgpt-kena-bangla-guide 301
+/blog/bonus/chatgpt-bKash-how-to/ /blog/bkash-diye-chatgpt-kena-bangla-guide 301
+/blog/business/ai-roi-calculator /blog/best-ai-tools-small-business-owners-bangladesh 301
+/blog/business/ai-roi-calculator/ /blog/best-ai-tools-small-business-owners-bangladesh 301
+/blog/freelancing/ai-freelancing-success-stories /blog/category/career-and-income 301
+/blog/freelancing/ai-freelancing-success-stories/ /blog/category/career-and-income 301
+/blog/index.html /blog 301
+/blog/post-template /blog 301
+/blog/post-template/ /blog 301
+
+# Category folders and an FAQ address the old guides linked to. They were 404s.
+/blog/advanced /blog 301
+/blog/advanced/ /blog 301
+/blog/beginner /blog 301
+/blog/beginner/ /blog 301
+/blog/bonus /blog 301
+/blog/bonus/ /blog 301
+/blog/business /blog 301
+/blog/business/ /blog 301
+/blog/chatgpt /blog 301
+/blog/chatgpt/ /blog 301
+/blog/comparisons /blog 301
+/blog/comparisons/ /blog 301
+/blog/freelancing /blog 301
+/blog/freelancing/ /blog 301
+/blog/image-video /blog 301
+/blog/image-video/ /blog 301
+/blog/productivity /blog 301
+/blog/productivity/ /blog 301
+/blog/prompts /blog 301
+/blog/prompts/ /blog 301
+/blog/students /blog 301
+/blog/students/ /blog 301
+/faq /pricing 301
+/faq/ /pricing 301

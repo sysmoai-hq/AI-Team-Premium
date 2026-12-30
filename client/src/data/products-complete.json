@@ -27,7 +27,7 @@
       "featured": true,
       "whatsappMsg": "Hi, I want ChatGPT Plus Starter Shared (৳350/mo)",
       "status": "Active",
-      "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+      "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
       "useCases": [
         "অ্যাসাইনমেন্ট ও থিসিস রিসার্চ (ঢাবি/বুয়েট শিক্ষার্থীদের জন্য)",
         "Upwork/Fiverr প্রপোজাল ও ক্লায়েন্ট কমিউনিকেশন",
@@ -35,7 +35,7 @@
         "কোড ডিবাগিং ও ইন্টারভিউ প্রস্তুতি",
         "ইংরেজি ইমেইল ও CV পলিশ করা"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
       "sourceUrl": "https://openai.com/chatgpt/pricing/",
       "plans": [
         {
@@ -174,7 +174,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         },
         {
           "q": "What if the account stops working?",
@@ -309,7 +309,7 @@
       "featured": true,
       "whatsappMsg": "Hi, I want ChatGPT Plus Premium Shared (৳950/mo)",
       "status": "Active",
-      "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+      "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
       "useCases": [
         "অ্যাসাইনমেন্ট ও থিসিস রিসার্চ (ঢাবি/বুয়েট শিক্ষার্থীদের জন্য)",
         "Upwork/Fiverr প্রপোজাল ও ক্লায়েন্ট কমিউনিকেশন",
@@ -317,7 +317,7 @@
         "কোড ডিবাগিং ও ইন্টারভিউ প্রস্তুতি",
         "ইংরেজি ইমেইল ও CV পলিশ করা"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
       "sourceUrl": "https://openai.com/chatgpt/pricing/",
       "plans": [
         {
@@ -456,7 +456,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         },
         {
           "q": "What if the account stops working?",
@@ -591,7 +591,7 @@
       "featured": true,
       "whatsappMsg": "Hi, I want ChatGPT Plus Personal (৳2,990/mo)",
       "status": "Active",
-      "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+      "descriptionBN": "বাজেট-বান্ধব ChatGPT Plus — GPT-5 সিরিজ দিয়ে লেখা, কোডিং, ছবি তৈরি, রিসার্চ ও AI এজেন্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
       "useCases": [
         "অ্যাসাইনমেন্ট ও থিসিস রিসার্চ (ঢাবি/বুয়েট শিক্ষার্থীদের জন্য)",
         "Upwork/Fiverr প্রপোজাল ও ক্লায়েন্ট কমিউনিকেশন",
@@ -599,7 +599,7 @@
         "কোড ডিবাগিং ও ইন্টারভিউ প্রস্তুতি",
         "ইংরেজি ইমেইল ও CV পলিশ করা"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad-এ পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
       "sourceUrl": "https://openai.com/chatgpt/pricing/",
       "plans": [
         {
@@ -738,7 +738,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         },
         {
           "q": "What if the account stops working?",
@@ -1330,7 +1330,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         }
       ],
       "competitorCompare": [
@@ -1680,7 +1680,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         }
       ],
       "competitorCompare": [
@@ -2030,7 +2030,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         }
       ],
       "competitorCompare": [
@@ -2380,7 +2380,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         }
       ],
       "competitorCompare": [
@@ -2730,7 +2730,7 @@
           "q": "How fast is delivery?",
           "a": "Shared plans: 5-30 minutes. Personal plans: 2-4 hours after payment confirmation.",
           "qBN": "ডেলিভারি কত দ্রুত?",
-          "aBN": "শেয়ার্ড প্ল্যান: ৫-৩০ মিনিট। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
+          "aBN": "শেয়ার্ড প্ল্যান: ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়। Personal প্ল্যান: পেমেন্ট নিশ্চিত হওয়ার ২-৪ ঘন্টা।"
         }
       ],
       "competitorCompare": [
@@ -2856,7 +2856,7 @@
         "agents",
         "workspace"
       ],
-      "deliverySLA": "5-15 min",
+      "deliverySLA": "2-4 hours",
       "featured": true,
       "whatsappMsg": "Hi, I want Google AI Pro (৳3390/mo)",
       "status": "Active",
@@ -2868,7 +2868,7 @@
         "Gmail/Docs/Sheets-এ বিল্ট-ইন AI",
         "2TB Google Drive স্টোরেজ"
       ],
-      "whyBuyFromAIPS": "অফিসিয়াল ৳2,990-এর জায়গায় মাত্র ৳500 — নিজের Gmail-এই অ্যাক্টিভেশন। bKash/Nagad পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+      "whyBuyFromAIPS": "অফিসিয়াল ৳2,990-এর জায়গায় মাত্র ৳500 — নিজের Gmail-এই অ্যাক্টিভেশন। bKash/Nagad পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
       "sourceUrl": "https://one.google.com/about/ai-premium/"
     },
     {
@@ -3358,7 +3358,7 @@
       "tier": "Starter Shared",
       "accessType": "shared",
       "badge": "P0 Hot Add",
-      "description": "CapCut Pro — the #1 video editing app for TikTok, Reels & Shorts. AI effects, auto-captions, keyframe animation, 4K export, no watermark. Shared access.",
+      "description": "CapCut Pro — a video editing app for TikTok, Reels & Shorts. AI effects, auto-captions, keyframe animation, 4K export, no watermark. Shared access.",
       "capabilities": [
         "video-edit",
         "auto-captions",
@@ -3370,7 +3370,7 @@
       "featured": true,
       "whatsappMsg": "Hi, I want CapCut Pro Starter Shared (৳399/mo)",
       "status": "Active",
-      "descriptionBN": "CapCut Pro — টিকটক, রিলস ও শর্টসের জন্য সেরা ভিডিও এডিটর। AI ইফেক্ট, অটো ক্যাপশন, কিফ্রেম অ্যানিমেশন, 4K এক্সপোর্ট। bKash/Nagad দিয়ে পেমেন্ট, ৫-১৫ মিনিটে ডেলিভারি।",
+      "descriptionBN": "CapCut Pro — টিকটক, রিলস ও শর্টসের জন্য সেরা ভিডিও এডিটর। AI ইফেক্ট, অটো ক্যাপশন, কিফ্রেম অ্যানিমেশন, 4K এক্সপোর্ট। bKash/Nagad দিয়ে পেমেন্ট, ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়।",
       "useCases": [
         "টিকটক/ইনস্টাগ্রাম রিলস এডিটিং",
         "যুটিউব শর্টস তৈরি",
@@ -3378,7 +3378,7 @@
         "ফ্রিল্যান্স ভিডিও এডিটিং (Fiverr/Upwork)",
         "ব্যবসায়িক প্রোডাক্ট ভিডিও তৈরি"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, Bangla WhatsApp সাপোর্ট। Competitors sell shared credentials — AIPS gives you safe access.",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, Bangla WhatsApp সাপোর্ট। Competitors sell shared credentials — AIPS gives you safe access.",
       "sourceUrl": "https://www.capcut.com/pricing",
       "plans": [
         {
@@ -3875,7 +3875,7 @@
         "বোরিং বয়লারপ্লেট কোড অটো-জেনারেশন",
         "কোড রিভিউ ও রিফ্যাক্টরিং সাজেশন"
       ],
-      "whyBuyFromAIPS": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন, ৩০ দিনের ওয়ারেন্টি।",
+      "whyBuyFromAIPS": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন।",
       "sourceUrl": "https://github.com/features/copilot/plans"
     },
     {
@@ -3906,7 +3906,7 @@
         "বোরিং বয়লারপ্লেট কোড অটো-জেনারেশন",
         "কোড রিভিউ ও রিফ্যাক্টরিং সাজেশন"
       ],
-      "whyBuyFromAIPS": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন, ৩০ দিনের ওয়ারেন্টি।",
+      "whyBuyFromAIPS": "bKash/Nagad দিয়ে পেমেন্ট, নিজের GitHub অ্যাকাউন্টে অ্যাক্টিভেশন।",
       "sourceUrl": "https://github.com/features/copilot/plans"
     },
     {
@@ -4091,7 +4091,7 @@
       "officialUSD": 120,
       "tier": "6-Month",
       "accessType": "personal",
-      "description": "Notion Business 6-month plan. ৳4,800 one-time (৳800/mo). No monthly renewal hassle.",
+      "description": "Notion Business 6-month plan. No monthly renewal hassle.",
       "capabilities": [
         "workspace",
         "text",
@@ -4788,7 +4788,7 @@
       "tier": "Starter Shared",
       "accessType": "shared",
       "badge": "New",
-      "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs. Shared access.",
+      "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs. Shared access.",
       "capabilities": [
         "ai-design",
         "magic-studio",
@@ -4849,7 +4849,7 @@
       "faq": [
         {
           "q": "What is Canva Pro?",
-          "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs."
+          "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs."
         },
         {
           "q": "Is Canva Pro safe to buy through AIPS?",
@@ -4881,7 +4881,7 @@
       "tier": "Personal",
       "accessType": "personal",
       "badge": "Own Account",
-      "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs. Your own dedicated account.",
+      "description": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs. Your own dedicated account.",
       "capabilities": [
         "ai-design",
         "magic-studio",
@@ -4940,7 +4940,7 @@
       "faq": [
         {
           "q": "What is Canva Pro?",
-          "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. The #1 design platform for Bangladeshi creators and SMEs."
+          "a": "All-in-one design tool with AI Magic Studio, 100M+ stock assets, brand kit, and background remover. A popular design platform for Bangladeshi creators and SMEs."
         },
         {
           "q": "Is Canva Pro safe to buy through AIPS?",
@@ -6157,7 +6157,7 @@
         "মার্কেটিং ম্যাটেরিয়াল ও ব্যানার ডিজাইন",
         "প্রেজেন্টেশন ও রিপোর্ট ভিজ্যুয়াল"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
       "sourceUrl": "https://www.freepik.com/pricing",
       "plans": [
         {
@@ -6309,7 +6309,7 @@
         "অ্যানিমেশন ও স্টোরিটেলিং",
         "ব্যবসায়িক মার্কেটিং ভিডিও"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
       "sourceUrl": "https://klingai.com/",
       "plans": [
         {
@@ -6459,7 +6459,7 @@
         "মাল্টিলিঙ্গুয়াল কনটেন্ট ক্রিয়েশন",
         "সোশ্যাল মিডিয়া ও অ্যাড ক্যাম্পেইন"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
       "sourceUrl": "https://www.synthesia.io/pricing",
       "plans": [
         {
@@ -6559,7 +6559,7 @@
       "faq": [
         {
           "q": "What is Synthesia?",
-          "a": "Synthesia is the world's #1 AI video generation platform for business. Create professional videos with AI avatars in 120+ languages — no camera, no studio, no actors needed."
+          "a": "Synthesia is an AI video generation platform for business. Create professional videos with AI avatars in 120+ languages — no camera, no studio, no actors needed."
         },
         {
           "q": "Is Synthesia better than HeyGen?",
@@ -6611,7 +6611,7 @@
         "ফ্রিল্যান্স ক্লায়েন্ট প্রজেক্ট",
         "স্টার্টআপ MVP ও প্রোটোটাইপিং"
       ],
-      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ৫-১৫ মিনিটে ডেলিভারি, ৩০ দিনের ওয়ারেন্টি, WhatsApp সাপোর্ট।",
+      "whyBuyFromAIPS": "International card ছাড়াই bKash/Nagad দিয়ে পেমেন্ট। ডেলিভারির সময় আগে জানিয়ে দেওয়া হয়, WhatsApp সাপোর্ট।",
       "sourceUrl": "https://codeium.com/windsurf",
       "plans": [
         {

@@ -239,7 +239,8 @@ function familyDisplayName(variants: CatalogProduct[]) {
 
 function whatsappHref(p: CatalogProduct) {
   const base = p.whatsappMsg || `Hi! I want ${p.name}${p.priceOnRequest ? "" : ` (${formatBDT(p.price)}/mo)`}`;
-  return `${config.whatsappUrl}?text=${encodeURIComponent(`${base} — please share payment details.`)}`;
+  const message = /please (share|quote)/i.test(base) ? base : `${base} — please share payment details.`;
+  return `${config.whatsappUrl}?text=${encodeURIComponent(message)}`;
 }
 
 // The mobile bottom bar and desktop floating button are the CTAs most visitors

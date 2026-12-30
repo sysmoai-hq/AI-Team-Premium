@@ -69,7 +69,7 @@ export function OrganizationSchema() {
       "image": `${SITE_URL}/favicon.png`,
       "url": SITE_URL,
       "telephone": config.phone,
-      "priceRange": "৳499–৳24,999",
+      "priceRange": "৳449–৳29,900",
       "currenciesAccepted": "BDT",
       "paymentAccepted": "bKash, Nagad, Rocket, Bank Transfer",
       "areaServed": { "@type": "Country", "name": "Bangladesh" },

@@ -168,7 +168,7 @@ export const PRICING_SECTIONS = [
         "name": "Google AI Pro (Gemini Advanced) — Personal",
         "price": "৳3,390/mo",
         "priceBdt": 3390,
-        "delivery": "5-15 min",
+        "delivery": "2-4 hours",
         "href": "/tools/gemini-advanced-bangladesh",
         "waText": "Hi, I want Google AI Pro (Gemini Advanced) — Personal (৳3,390/mo) — please share payment details."
       },

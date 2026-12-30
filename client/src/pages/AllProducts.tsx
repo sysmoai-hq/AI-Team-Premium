@@ -231,7 +231,7 @@ export default function AllProducts() {
             </div>
             <div className="p-5 bg-orange-50 dark:bg-orange-900/20 rounded-lg border border-orange-200 dark:border-orange-800">
               <p className="text-3xl font-bold text-orange-600 dark:text-orange-400">
-                ৳{Math.min(...products.map((p) => p.price)).toLocaleString()}
+                ৳{Math.min(...products.filter((p) => !p.priceOnRequest && p.price > 0).map((p) => p.price)).toLocaleString()}
               </p>
               <p className="text-gray-700 dark:text-gray-300 text-sm font-semibold">Starting from</p>
             </div>
