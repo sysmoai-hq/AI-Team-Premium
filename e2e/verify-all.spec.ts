@@ -318,3 +318,39 @@ test.describe("Layout at phone and desktop width", () => {
     }
   }
 });
+
+const GUIDE_PATHS = [
+  "/tools/chatgpt-plus-bangladesh",
+  "/tools/chatgpt-go-bangladesh",
+  "/tools/claude-pro-bangladesh",
+  "/tools/supergrok-bangladesh",
+  "/tools/perplexity-pro-bangladesh",
+];
+
+test.describe("Plan guides", () => {
+  for (const { label, width, height } of VIEWPORTS) {
+    for (const path of GUIDE_PATHS) {
+      test(`${path} shows its buyer guide on a ${label} screen`, async ({ page }, testInfo) => {
+        const errors: string[] = [];
+        page.on("pageerror", (error) => errors.push(error.message));
+        await page.setViewportSize({ width, height });
+        await page.goto(`${BASE}${path}`);
+        await page.waitForLoadState("networkidle");
+
+        const guide = page.getByTestId("plan-guide");
+        await expect(guide).toBeVisible();
+        await expect(guide.locator("table tbody tr").first()).toContainText("৳");
+        await expect(guide.locator("ol li")).toHaveCount(4);
+        await expect(page.getByTestId("guide-faq-1").locator("p")).toBeHidden();
+        await page.getByTestId("guide-faq-1").locator("summary").click();
+        await expect(page.getByTestId("guide-faq-1").locator("p")).toBeVisible();
+        await expect(page.getByTestId("button-wa-hero")).toHaveAttribute("href", /^https:\/\/wa\.me\/8801533262758\?text=/);
+
+        const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+        expect(overflow).toBeLessThanOrEqual(0);
+        await page.screenshot({ path: testInfo.outputPath("guide.jpg"), type: "jpeg", quality: 60, fullPage: true });
+        expect(errors).toEqual([]);
+      });
+    }
+  }
+});

@@ -293,6 +293,32 @@ try {
   fail("tool-bodies.js does not match the catalog", String(e.stderr || e.message).trim());
 }
 
+// The buyer guides quote catalog prices, so a price change without regenerating
+// would leave the old number in the text of the busiest plan pages.
+try {
+  const { execFileSync } = await import("node:child_process");
+  execFileSync(process.execPath, [resolve(ROOT, "scripts/gen-plan-guides.mjs"), "--check"], { stdio: "pipe" });
+  const { PLAN_GUIDES } = await import("../shared/plan-guides.js");
+  const { fallbackBody } = await import("../lib/render-page.js");
+  const bad = [];
+  for (const [slug, g] of Object.entries(PLAN_GUIDES)) {
+    const path = `/tools/${slug}`;
+    const meta = ROUTE_META[path];
+    if (!meta) { bad.push(`${path}: no such page`); continue; }
+    const served = fallbackBody(meta, path);
+    const words = served.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+    if (words < 350) bad.push(`${path}: served body has only ${words} words`);
+    if (!served.includes("<table>") || !served.includes("<ol>")) bad.push(`${path}: price table or order steps missing`);
+    if (meta.description !== g.description) bad.push(`${path}: meta description is stale, run npm run gen:routes`);
+    for (const href of [...g.related.map(([h]) => h), ...g.plans.map((p) => p.href).filter(Boolean)])
+      if (!ROUTE_META[href]) bad.push(`${path}: links to unknown page ${href}`);
+  }
+  if (bad.length) fail("plan guide problem", bad.join("\n"));
+  else ok(`${Object.keys(PLAN_GUIDES).length} plan guides are in sync with the catalog and served without JavaScript`);
+} catch (e) {
+  fail("plan guides do not match the catalog", String(e.stderr || e.message).trim());
+}
+
 try {
   const { execFileSync } = await import("node:child_process");
   execFileSync(process.execPath, [resolve(ROOT, "scripts/gen-blog-routes.mjs"), "--check"], {

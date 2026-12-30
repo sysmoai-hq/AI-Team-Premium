@@ -13,6 +13,16 @@
 - [About](https://www.aiteampremium.com/about)
 - [Contact](https://www.aiteampremium.com/contact)
 
+## Plan guides (Bangla and English)
+
+Each page has the current BDT price, what the plan includes, its limits, order steps, common questions and links to the provider's own pages.
+
+- [ChatGPT Plus in Bangladesh](https://www.aiteampremium.com/tools/chatgpt-plus-bangladesh)
+- [ChatGPT Go in Bangladesh](https://www.aiteampremium.com/tools/chatgpt-go-bangladesh)
+- [Claude Pro in Bangladesh](https://www.aiteampremium.com/tools/claude-pro-bangladesh)
+- [SuperGrok in Bangladesh, and the plans that followed it](https://www.aiteampremium.com/tools/supergrok-bangladesh)
+- [Perplexity Pro in Bangladesh](https://www.aiteampremium.com/tools/perplexity-pro-bangladesh)
+
 ## Policies
 
 - [Refund policy](https://www.aiteampremium.com/refund-policy)

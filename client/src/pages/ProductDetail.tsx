@@ -14,8 +14,9 @@ import { config } from "@/lib/config";
 import { bestTextOn } from "@/lib/contrast";
 import { categoryLabel } from "@/lib/categories";
 import { trackWhatsAppClick, trackMessengerClick } from "@/lib/analytics";
-import { SearchableFAQ, UseCaseCards, TrustAndBuySection } from "@/components/product";
-import type { UseCase } from "@/components/product";
+import { SearchableFAQ, UseCaseCards, TrustAndBuySection, PlanGuide } from "@/components/product";
+import type { UseCase, PlanGuideData } from "@/components/product";
+import { PLAN_GUIDES } from "@shared/plan-guides.js";
 import { ProductSchema, BreadcrumbSchema } from "@/components/seo/JsonLd";
 import catalog from "../data/products-catalog.json";
 import NotFound from "@/pages/not-found";
@@ -324,7 +325,12 @@ export default function ProductDetail() {
   // Hooks must run before any early return, so the metadata falls back to safe
   // strings when the slug doesn't resolve.
   const anchor = family.length ? family.reduce((a, b) => (a.price <= b.price ? a : b)) : null;
-  const familyName = anchor ? familyDisplayName(family) : "AI Tools";
+  // The plans people ask for most have a hand-written guide. Where there is one it
+  // replaces the catalog's short copy, use cases and generic FAQ on the page.
+  const guide = Object.hasOwn(PLAN_GUIDES, slug)
+    ? (PLAN_GUIDES as unknown as Record<string, PlanGuideData>)[slug]
+    : undefined;
+  const familyName = guide?.name ?? (anchor ? familyDisplayName(family) : "AI Tools");
   const startPrice = family.filter((p) => !p.priceOnRequest);
 
   usePageMeta({
@@ -332,12 +338,16 @@ export default function ProductDetail() {
     // The server ships that title in the HTML and this hook overwrites it on
     // mount; if the two disagree, a crawler can record a different title than
     // the one the page settles on.
-    title: anchor
+    title: guide?.title
+      ? guide.title
+      : anchor
       ? startPrice.length
         ? `${familyName} Price in Bangladesh — from ${formatBDT(Math.min(...startPrice.map((p) => p.price)))}/mo`
         : `${familyName} in Bangladesh — Pricing & Plans`
       : "AI Tools in Bangladesh",
-    description: anchor
+    description: guide
+      ? guide.description
+      : anchor
       ? `${familyName} in Bangladesh. ${startPrice.length ? `Public catalog pricing starts at ${formatBDT(Math.min(...startPrice.map((p) => p.price)))}/month. ` : "Pricing is confirmed on request. "}Current access model, availability, fulfillment timing and support terms are confirmed before purchase.`
       : undefined,
     path: `/tools/${slug}`,
@@ -351,7 +361,7 @@ export default function ProductDetail() {
   const useCaseStrings = Array.from(new Set(family.flatMap((p) => p.useCases ?? [])));
   const capabilities = Array.from(new Set(family.flatMap((p) => p.capabilities ?? [])));
   const usps = Array.from(new Set(family.flatMap((p) => p.uniqueSellingPoints ?? []))).filter((item) => Boolean(safePublicCopy(item)));
-  const bnBlurb = safePublicCopy(family.find((p) => p.descriptionBN)?.descriptionBN);
+  const bnBlurb = guide?.answer ?? safePublicCopy(family.find((p) => p.descriptionBN)?.descriptionBN);
   const whyBN = safePublicCopy(family.find((p) => p.whyBuyBN)?.whyBuyBN);
 
   const related = products
@@ -404,7 +414,7 @@ export default function ProductDetail() {
               </h1>
 
               <p className="mt-4 max-w-xl" style={{ color: BRAND.navy, opacity: 0.6, fontSize: "1rem", lineHeight: 1.7 }}>
-                {safePublicCopy(anchor.description) || `${familyName} plan details are confirmed against the current catalog before purchase.`}
+                {guide?.answerEn || safePublicCopy(anchor.description) || `${familyName} plan details are confirmed against the current catalog before purchase.`}
               </p>
 
               {bnBlurb && (
@@ -486,6 +496,8 @@ export default function ProductDetail() {
         </div>
       </section>
 
+      {guide && <PlanGuide guide={guide} />}
+
       {/* --------------------------------------------------------- plans */}
       <section id="plans" className="py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -527,11 +539,13 @@ export default function ProductDetail() {
                 </p>
 
                 <p className="mt-4" style={{ color: BRAND.navy, opacity: 0.6, fontSize: "0.84rem", lineHeight: 1.65 }}>
-                  {safePublicCopy(p.description) || `${familyName} plan details are confirmed before purchase.`}
+                  {guide
+                    ? <span lang="bn">{guide.plans.find((g) => g.id === p.id)?.suits ?? guide.answer}</span>
+                    : safePublicCopy(p.description) || `${familyName} plan details are confirmed before purchase.`}
                 </p>
 
                 <ul className="mt-5 space-y-2.5 flex-1">
-                  {planHighlights(p)
+                  {(guide ? [] : planHighlights(p))
                     .slice(0, 5)
                     .map((f, i) => (
                       <li key={i} className="flex items-start gap-2" style={{ fontSize: "0.82rem", color: BRAND.navy, opacity: 0.65 }}>
@@ -590,7 +604,7 @@ export default function ProductDetail() {
       )}
 
       {/* ------------------------------------------------------ use cases */}
-      {useCaseStrings.length > 0 && (
+      {!guide && useCaseStrings.length > 0 && (
         <section className="py-16 md:py-20">
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
             <h2 className="mb-9" style={{ color: BRAND.navy, fontSize: "clamp(1.35rem, 3vw, 1.9rem)", fontWeight: 700 }}>
@@ -602,7 +616,7 @@ export default function ProductDetail() {
       )}
 
       {/* ----------------------------------------------------------- why */}
-      {(usps.length > 0 || whyBN) && (
+      {!guide && (usps.length > 0 || whyBN) && (
         <section className="py-16 md:py-20" style={{ background: BRAND.sky }}>
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
             <h2 style={{ color: BRAND.navy, fontSize: "clamp(1.35rem, 3vw, 1.9rem)", fontWeight: 700 }}>
@@ -634,14 +648,14 @@ export default function ProductDetail() {
       )}
 
       {/* ----------------------------------------------------------- FAQ */}
-      <section className="py-16 md:py-20">
+      {!guide && <section className="py-16 md:py-20">
         <div className="mx-auto max-w-4xl px-6 lg:px-10">
           <h2 className="mb-8" style={{ color: BRAND.navy, fontSize: "clamp(1.35rem, 3vw, 1.9rem)", fontWeight: 700 }}>
             {familyName} — frequently asked questions
           </h2>
           <SearchableFAQ faqs={faqs} productName={familyName} />
         </div>
-      </section>
+      </section>}
 
       {/* --------------------------------------------------------- trust */}
       <TrustAndBuySection />
