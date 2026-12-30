@@ -14,7 +14,7 @@ permissions:
 jobs:
   e2e:
     runs-on: ubuntu-22.04
-    timeout-minutes: 15
+    timeout-minutes: 25
 
     steps:
       - name: Checkout
@@ -51,6 +51,9 @@ jobs:
             libxcursor1 \
             libnss3 \
             libnspr4
+
+      - name: Typecheck, build and repository checks
+        run: npm run check && npm run build && npm run validate:commercial && npm run verify
 
       - name: Build client
         run: npx vite build --config vite.config.ts
@@ -90,7 +93,7 @@ jobs:
         run: npx playwright test e2e/verify-all.spec.ts --reporter=list
 
       - name: Upload test results (on failure)
-        if: failure()
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: playwright-test-results
