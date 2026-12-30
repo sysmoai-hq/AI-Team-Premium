@@ -14,10 +14,9 @@
     // unknown URL with an indexable 200.
     "not_found_handling": "none",
     "html_handling": "auto-trailing-slash",
-    // client/public/blog/index.html is a legacy static blog hub. /blog is the
-    // React blog (its metadata lives in lib/route-meta.js and it is the sitemap
-    // URL), so the Worker answers it instead of the stale static file. The
-    // legacy /blog/<category>/<slug>/ pages stay static, as they were on Vercel.
+    // dist/public/blog/ is a real directory (the legacy guides), so ask the
+    // Worker first for /blog: it is the React blog, with metadata in
+    // lib/route-meta.js. The legacy /blog/<category>/<slug>/ pages stay static.
     "run_worker_first": ["/blog", "/blog/"]
   },
   "observability": { "enabled": true },
