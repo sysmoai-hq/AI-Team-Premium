@@ -439,7 +439,7 @@ export default function ProductDetail() {
                   className="inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5"
                   style={{ background: "#25D366", color: "#fff", fontSize: "0.9rem", fontWeight: 600, textDecoration: "none" }}
                 >
-                  <WhatsAppIcon size={16} color="#fff" /> Order on WhatsApp
+                  <WhatsAppIcon size={16} color="#fff" /> {anchor.priceOnRequest ? "Ask on WhatsApp" : "Order on WhatsApp"}
                 </a>
                 <a
                   href={config.messenger}
@@ -476,7 +476,7 @@ export default function ProductDetail() {
               <div className="mt-6 h-px" style={{ background: `${BRAND.navy}12` }} />
 
               <p className="mt-5" style={{ color: BRAND.navy, opacity: 0.55, fontSize: "0.8rem", fontWeight: 600 }}>
-                {sorted.length} plan{sorted.length === 1 ? "" : "s"} available
+                {sorted.length} plan{sorted.length === 1 ? "" : "s"} {startPrice.length ? "available" : "listed"}
               </p>
               <ul className="mt-3 space-y-2">
                 {sorted.slice(0, 5).map((p) => (
@@ -563,7 +563,7 @@ export default function ProductDetail() {
                   className="mt-6 inline-flex items-center justify-center gap-2 rounded-full py-3"
                   style={{ background: "#25D366", color: "#fff", fontSize: "0.85rem", fontWeight: 600, textDecoration: "none" }}
                 >
-                  <WhatsAppIcon size={14} color="#fff" /> Order this plan
+                  <WhatsAppIcon size={14} color="#fff" /> {p.priceOnRequest ? "Ask for a price" : "Order this plan"}
                 </a>
               </div>
             ))}

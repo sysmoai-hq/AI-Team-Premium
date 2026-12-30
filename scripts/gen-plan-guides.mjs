@@ -42,7 +42,7 @@ const guides = {};
 for (const [slug, g] of Object.entries(PLAN_GUIDES)) {
   const out = fill(g);
   out.plans = g.plans.map((p) => ({ ...fill(p), price: priceOf(p.id) }));
-  out.steps = ORDER_STEPS;
+  out.steps = g.steps ?? ORDER_STEPS;
   guides[slug] = out;
 }
 

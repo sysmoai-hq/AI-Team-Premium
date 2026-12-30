@@ -18,11 +18,6 @@ export const NAV_COLUMNS = [
         "priceFrom": 1196,
         "top": [
           {
-            "name": "Grok",
-            "href": "/tools/supergrok-bangladesh",
-            "priceFrom": 1495
-          },
-          {
             "name": "ChatGPT",
             "href": "/tools/chatgpt-plus-bangladesh",
             "priceFrom": 2990
@@ -35,6 +30,11 @@ export const NAV_COLUMNS = [
           {
             "name": "Microsoft",
             "href": "/tools/microsoft-copilot-pro-bangladesh",
+            "priceFrom": 2990
+          },
+          {
+            "name": "Perplexity",
+            "href": "/tools/perplexity-pro-bangladesh",
             "priceFrom": 2990
           }
         ]

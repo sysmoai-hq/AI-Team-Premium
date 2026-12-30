@@ -15,12 +15,12 @@
 
 ## Plan guides (Bangla and English)
 
-Each page has the current BDT price, what the plan includes, its limits, order steps, common questions and links to the provider's own pages.
+Each page has the current BDT price where the plan is on sale, what the plan includes, its limits, order steps, common questions and links to the provider's own pages.
 
 - [ChatGPT Plus in Bangladesh](https://www.aiteampremium.com/tools/chatgpt-plus-bangladesh)
 - [ChatGPT Go in Bangladesh](https://www.aiteampremium.com/tools/chatgpt-go-bangladesh)
 - [Claude Pro in Bangladesh](https://www.aiteampremium.com/tools/claude-pro-bangladesh)
-- [SuperGrok in Bangladesh, and the plans that followed it](https://www.aiteampremium.com/tools/supergrok-bangladesh)
+- [SuperGrok in Bangladesh](https://www.aiteampremium.com/tools/supergrok-bangladesh): closed to new customers since October 2026, the plans that replaced it (Plus, Premium, Super, Ultra), price on request
 - [Perplexity Pro in Bangladesh](https://www.aiteampremium.com/tools/perplexity-pro-bangladesh)
 
 ## Policies

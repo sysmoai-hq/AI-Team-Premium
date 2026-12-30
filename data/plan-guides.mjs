@@ -178,18 +178,21 @@ export const PLAN_GUIDES = {
     ],
   },
 
+  // Both SuperGrok plans are closed to new customers, so this guide says so first
+  // and names the plans Grok sells now. It must not carry a taka price for them.
   "supergrok-bangladesh": {
     name: "SuperGrok",
+    title: "SuperGrok Price in Bangladesh: Closed to New Customers, What to Take Now",
     checked: "2026-12-30",
     description:
-      "SuperGrok price in Bangladesh and what changed: Grok's new plans are Plus, Premium, Super and Ultra. Check which plan your account can get before you pay with bKash or Nagad.",
+      "SuperGrok and SuperGrok Lite are closed to new customers since October 2026. See which Grok plans replaced them, what each one adds, and how to ask for today's price in Bangladesh.",
     answer:
-      "Grok-এর প্ল্যান বদলেছে। অক্টোবর ২০২৬ থেকে নতুন প্ল্যানের নাম The X Subscription, এর মধ্যে আছে Plus, Premium, Super আর Ultra। যাঁদের আগে থেকে SuperGrok চালু, তাঁদেরটা চলবে। নতুন নিতে চাইলে পেমেন্টের আগে WhatsApp-এ জেনে নিন আপনার অ্যাকাউন্টে কোনটা চালু করা যাবে।",
+      "নতুন গ্রাহক এখন আর SuperGrok বা SuperGrok Lite কিনতে পারেন না। ১২ অক্টোবর ২০২৬ থেকে Grok নতুন গ্রাহকের কাছে শুধু The X Subscription বেচে: Plus, Premium, Super আর Ultra। যাঁদের SuperGrok আগে থেকে চালু, তাঁদেরটা চলবে। SuperGrok-এর বদলে দেখুন Premium, আর Lite-এর বদলে Plus।",
     answerEn:
-      "Grok changed its plans in October 2026. New plans are sold as The X Subscription: Plus, Premium, Super and Ultra. Existing SuperGrok plans keep running. If you are new, ask us on WhatsApp which plan your account can get before you pay.",
+      "New customers can no longer buy SuperGrok or SuperGrok Lite. Since 12 October 2026 Grok sells only The X Subscription to new customers: Plus, Premium, Super and Ultra. Existing SuperGrok plans continue. Look at Premium in place of SuperGrok, and at Plus in place of Lite.",
     plans: [
-      { label: "SuperGrok Lite", id: "supergrok-lite-personal", suits: "আগের প্ল্যান। নেওয়ার আগে এখন মেলে কি না জেনে নিন" },
-      { label: "SuperGrok", id: "supergrok-personal", suits: "আগের প্ল্যান। নতুন তালিকায় কাছাকাছি প্ল্যান Premium" },
+      { label: "SuperGrok Lite", id: "supergrok-lite-personal", suits: "নতুন গ্রাহকের জন্য বন্ধ। দামে কাছাকাছি এখনকার প্ল্যান Plus" },
+      { label: "SuperGrok", id: "supergrok-personal", suits: "নতুন গ্রাহকের জন্য বন্ধ। এর সুবিধাগুলো এখন Premium প্ল্যানে" },
     ],
     gets: [
       "Plus: Grok-এ চ্যাট, সাথে X-এর চেকমার্ক। ভিডিও তৈরি নেই",
@@ -197,21 +200,26 @@ export const PLAN_GUIDES = {
       "Super: Plus-এর ১৫ গুণ ব্যবহার, ভিড়ের সময় দ্রুত উত্তর",
       "Ultra: Plus-এর ৫০ গুণ ব্যবহার, নতুন ফিচার সবার আগে",
     ],
-    getsTitle: "Grok-এর এখনকার প্ল্যানে কী আছে",
+    getsTitle: "SuperGrok-এর বদলে এখন Grok-এর যে প্ল্যানগুলো আছে",
     suits: [
       "X-এ যাঁরা নিয়মিত লেখেন বা খবর অনুসরণ করেন",
       "চলতি ঘটনা নিয়ে দ্রুত উত্তর যাঁদের দরকার",
       "ছোট ভিডিও আর ছবি বানান এমন কনটেন্ট নির্মাতা",
     ],
     limits: [
-      "X-এর নতুন সাবস্ক্রিপশনে একবার গেলে পুরোনো SuperGrok-এ ফেরা যায় না, Grok-এর নিজের পাতায় এটা স্পষ্ট লেখা।",
-      "প্রতি সপ্তাহে ব্যবহারের সীমা থাকে, Grok আর Grok Build মিলিয়ে।",
+      "কেউ নতুন SuperGrok বিক্রি করতে চাইলে সাবধান থাকুন। Grok-এর নিজের পাতা অনুযায়ী নতুন প্ল্যান হিসেবে এখন শুধু The X Subscription কেনা যায়।",
+      "আগের SuperGrok চালু থাকলে ভেবে বদলান। নতুন সাবস্ক্রিপশনে একবার গেলে পুরোনোটায় ফেরা যায় না।",
+      "নতুন প্ল্যানে প্রতি সপ্তাহে ব্যবহারের সীমা থাকে, Grok আর Grok Build মিলিয়ে।",
       "শুধু লেখা বা পড়াশোনার কাজ হলে ChatGPT বা Claude মিলিয়ে দেখুন।",
     ],
+    steps: [
+      "এই পাতার বাটনে চাপুন। WhatsApp খুলবে, কোন Grok প্ল্যান চান তা লিখুন।",
+      ...ORDER_STEPS.slice(1),
+    ],
     faqs: [
-      { q: "বাংলাদেশে SuperGrok-এর দাম কত?", a: "আমাদের তালিকায় SuperGrok Lite মাসে {price:supergrok-lite-personal} আর SuperGrok মাসে {price:supergrok-personal}। Grok-এর প্ল্যান বদলে যাওয়ায় নতুন গ্রাহক পেমেন্টের আগে WhatsApp-এ জেনে নেবেন কোনটা চালু করা যাবে।" },
-      { q: "SuperGrok কি বন্ধ হয়ে গেছে?", a: "যাঁদের আগে থেকে SuperGrok আছে, তাঁদের প্ল্যান চলছে। তবে Grok-এর দামের পাতায় নতুন প্ল্যান হিসেবে এখন শুধু The X Subscription দেখানো হয়।" },
-      { q: "What replaced SuperGrok?", a: "The X Subscription, announced on 12 October 2026. Grok's announcement says the Premium plan includes the benefits of SuperGrok, Cursor Pro and X Premium+, at $30 a month before tax." },
+      { q: "বাংলাদেশে SuperGrok-এর দাম কত?", a: "নতুন গ্রাহকের জন্য SuperGrok আর SuperGrok Lite বন্ধ, তাই এগুলোর দাম আমরা আর দেখাই না। Plus বা Premium নিতে চাইলে আজকের দাম আর চালু করা যাবে কি না, WhatsApp-এ জেনে নিন।" },
+      { q: "SuperGrok কি বন্ধ হয়ে গেছে?", a: "নতুন গ্রাহকের জন্য বন্ধ। যাঁদের আগে থেকে SuperGrok আছে, তাঁদের প্ল্যান চলবে, যতক্ষণ না তাঁরা নিজেরা বদলান বা বাতিল করেন।" },
+      { q: "What replaced SuperGrok?", a: "The X Subscription, announced on 12 October 2026. Grok's announcement says the Premium plan includes the benefits of SuperGrok, Cursor Pro and X Premium+. Grok lists Plus at $8 and Premium at $30 a month before tax." },
       { q: "SuperGrok থেকে নতুন প্ল্যানে গেলে কি ফেরা যাবে?", a: "না। Grok-এর নিজের পাতায় লেখা, এই বদল স্থায়ী। তাই চালু SuperGrok থাকলে ভেবে তারপর বদলান।" },
       { q: "Can I get Grok for free?", a: "Yes. Grok has a free plan with limited chats. Try it first if you only need Grok now and then." },
       SAFETY_FAQ,
@@ -219,7 +227,7 @@ export const PLAN_GUIDES = {
     related: [
       ["/tools/chatgpt-plus-bangladesh", "ChatGPT Plus-এর দাম"],
       ["/tools/claude-pro-bangladesh", "Claude Pro-এর দাম"],
-      ["/tools/cursor-bangladesh", "কোডিংয়ের জন্য Cursor"],
+      ["/tools/perplexity-pro-bangladesh", "Perplexity Pro-এর দাম"],
     ],
     sources: [
       ["The X Subscription: pricing (Grok docs)", "https://docs.grok.com/x-subscription/pricing"],
