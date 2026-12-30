@@ -58,25 +58,31 @@ export function UseCaseCards({ useCases }: UseCaseCardsProps) {
               </div>
               <h3 {...langOf(uc.title)} className="font-bold text-gray-900 dark:text-gray-100 text-sm leading-tight">{uc.title}</h3>
               <div className="space-y-2 text-xs text-gray-600 dark:text-gray-400">
-                <div>
-                  <span className="font-semibold text-gray-400 dark:text-gray-500 uppercase text-[10px] tracking-wide">WHO</span>
-                  <p {...langOf(uc.who)} className="mt-0.5">{uc.who}</p>
-                </div>
+                {uc.who && (
+                  <div>
+                    <span className="font-semibold text-gray-400 dark:text-gray-500 uppercase text-[10px] tracking-wide">WHO</span>
+                    <p {...langOf(uc.who)} className="mt-0.5">{uc.who}</p>
+                  </div>
+                )}
                 <div>
                   <span className="font-semibold text-gray-400 dark:text-gray-500 uppercase text-[10px] tracking-wide">WHAT</span>
                   <p {...langOf(uc.what)} className="mt-0.5">{uc.what}</p>
                 </div>
-                <div>
-                  <span className="font-semibold text-gray-400 dark:text-gray-500 uppercase text-[10px] tracking-wide">TIME SAVED</span>
-                  <p className="mt-0.5 text-emerald-600 dark:text-emerald-400 font-medium">{uc.timeSaved}</p>
+                {uc.timeSaved && (
+                  <div>
+                    <span className="font-semibold text-gray-400 dark:text-gray-500 uppercase text-[10px] tracking-wide">TIME SAVED</span>
+                    <p className="mt-0.5 text-emerald-600 dark:text-emerald-400 font-medium">{uc.timeSaved}</p>
+                  </div>
+                )}
+              </div>
+              {uc.examplePrompt && (
+                <div className="mt-auto pt-2">
+                  <span className="font-semibold text-gray-400 dark:text-gray-500 uppercase text-[10px] tracking-wide">EXAMPLE PROMPT</span>
+                  <p {...langOf(uc.examplePrompt)} className="mt-1 font-mono text-xs bg-gray-100 dark:bg-gray-800 rounded-lg px-3 py-2 text-gray-700 dark:text-gray-300 leading-relaxed">
+                    {uc.examplePrompt}
+                  </p>
                 </div>
-              </div>
-              <div className="mt-auto pt-2">
-                <span className="font-semibold text-gray-400 dark:text-gray-500 uppercase text-[10px] tracking-wide">EXAMPLE PROMPT</span>
-                <p {...langOf(uc.examplePrompt)} className="mt-1 font-mono text-xs bg-gray-100 dark:bg-gray-800 rounded-lg px-3 py-2 text-gray-700 dark:text-gray-300 leading-relaxed">
-                  {uc.examplePrompt}
-                </p>
-              </div>
+              )}
             </div>
           </motion.div>
         );

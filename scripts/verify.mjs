@@ -162,6 +162,9 @@ if (products) {
     // A WhatsApp message is how an order actually reaches you.
     if (typeof p.whatsappMsg === "string" && p.whatsappMsg.trim().length < 5)
       problems.push(`${label}: "whatsappMsg" looks empty — orders would arrive blank`);
+    const quoted = String(p.whatsappMsg || "").match(/৳\s?([\d,]+)/);
+    if (quoted && (p.priceOnRequest || Number(quoted[1].replace(/,/g, "")) !== p.price))
+      problems.push(`${label}: order message quotes ${quoted[0]}, the page shows ${p.priceOnRequest ? "no price" : `৳${p.price}`}`);
   });
 
   if (problems.length === 0) ok(`all ${products.length} products have the fields the catalog renders`);
@@ -282,6 +285,14 @@ try {
 // Blog metadata is generated from blog-posts.ts. A new post added without
 // regenerating would ship with the generic "/blog/" prefix title instead of
 // its own — the same bug already fixed once for products and comparisons.
+try {
+  const { execFileSync } = await import("node:child_process");
+  execFileSync(process.execPath, [resolve(ROOT, "scripts/gen-tool-bodies.mjs"), "--check"], { stdio: "pipe" });
+  ok("tool-bodies.js is in sync with the catalog");
+} catch (e) {
+  fail("tool-bodies.js does not match the catalog", String(e.stderr || e.message).trim());
+}
+
 try {
   const { execFileSync } = await import("node:child_process");
   execFileSync(process.execPath, [resolve(ROOT, "scripts/gen-blog-routes.mjs"), "--check"], {
@@ -497,7 +508,7 @@ else fail("public brand acronym found — use \"AI Team Premium\"", acronymHits.
       // were real prices belonging to other products. ৳499 is Udio's price and
       // was also sitting next to ChatGPT Plus, so a catalog-wide membership test
       // waved it straight through.
-      const family = products.filter((p) => p.brand.toLowerCase() === brand && p.price > 0);
+      const family = products.filter((p) => p.brand.toLowerCase() === brand && p.price > 0 && !p.priceOnRequest);
       if (family.some((p) => p.price === n)) continue;
       drift.push(
         `line ${i + 1}: "${m[1].trim()}" quoted at ৳${n} — ${brand} sells at ` +
@@ -1112,6 +1123,15 @@ if (worker && existsSync(indexPath)) {
     const { FALLBACK_LINKS } = await import(pathToFileURL(resolve(ROOT, "lib/render-page.js")).href);
     const sm = readFileSync(resolve(ROOT, "client/public/sitemap.xml"), "utf-8");
     const offMap = FALLBACK_LINKS.map(([h]) => h).filter((h) => !sm.includes(`<loc>https://www.aiteampremium.com${h === "/" ? "/" : h}</loc>`));
+    // Every sitemap URL must be reachable by a plain link from the fallback
+    // bodies of the hub pages (Semrush flagged 187 orphaned sitemap pages).
+    const linked = new Set();
+    for (const hub of ["/", "/all-products", "/blog", "/compare"]) {
+      const r = await (await hit(hub)).text();
+      for (const m of r.matchAll(/href="(\/[^"]*)"/g)) linked.add(m[1]);
+    }
+    const orphans = [...sm.matchAll(/<loc>https:\/\/www\.aiteampremium\.com([^<]*)<\/loc>/g)].map((m) => m[1] || "/").filter((u) => !linked.has(u));
+    if (orphans.length) offMap.push(`orphaned sitemap pages: ${orphans.slice(0, 5).join(", ")}${orphans.length > 5 ? ` (+${orphans.length - 5})` : ""}`);
     const prod = await (await hit("/tools/canva-pro-bangladesh")).text();
     const gone = await (await hit("/no-such-page")).text();
     const bodyBad = [];
@@ -1193,6 +1213,59 @@ if (worker && existsSync(indexPath)) {
     .filter((f) => !ignore.some((pat) => (pat.endsWith("/") ? f.startsWith(pat) : f === pat)));
   if (leaks.length === 0) ok("no source/tooling files would be published as assets");
   else fail("source files would be published", leaks.slice(0, 10).join("\n"));
+}
+
+// The 320 legacy static guides under /blog/<category>/<slug>/ are served without
+// the Worker, so nothing else checks them. They were published double-encoded
+// (Bangla and ৳ unreadable) and quoted shared-seat prices the catalog dropped.
+{
+  const dir = resolve(ROOT, "client/public/blog");
+  const files = walkFiles(dir, /\.(html|js)$/);
+  const broken = [];
+  const stale = [];
+  const PRICE = /(?:ChatGPT|Claude|Gemini|Midjourney|Canva|Grammarly|Perplexity|ElevenLabs|Bundle)(?:(?!\$\d)[^<>"\n]){0,40}৳\s?\d/;
+  // The same old prices written without the taka sign ("499/month", "550/mo").
+  const BARE = /(?<![\d,.$৳–-])(?:499–1,500|1,499|1,999|1,500|1,200|2,499|499|500|550|999|400)\/mo/;
+  const CLAIM = /shared (?:premium )?seat|premium seat|30-day replacement|24-hour SLA|(?<!\d)5–15 min|AITP ৳/i;
+  for (const f of files) {
+    const t = readFileSync(f, "utf-8");
+    const name = relative(dir, f);
+    if (/à§|à¦|â€|ðŸ/.test(t)) broken.push(name);
+    const m = t.match(PRICE) || t.match(BARE) || t.match(CLAIM) || t.match(/\[\[srcs/);
+    if (m) stale.push(`${name}: ${m[0]}`);
+  }
+  if (broken.length === 0) ok(`${files.length} legacy guide files are readable UTF-8`);
+  else fail("legacy guides are double-encoded", broken.slice(0, 10).join("\n"));
+  if (stale.length === 0) ok("legacy guides quote no reseller price or shared-seat claim");
+  else fail("legacy guides carry an old offer", stale.slice(0, 20).join("\n"));
+
+  const redirects = readFileSync(resolve(ROOT, "client/public/_redirects"), "utf-8")
+    .split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#")).map((l) => l.split(/\s+/));
+  const badTargets = redirects.filter(([, to, code]) => !ROUTE_META[to] || code !== "301").map((r) => r.join(" "));
+  if (badTargets.length === 0) ok(`${redirects.length} legacy redirects point at real pages`);
+  else fail("legacy redirects point at missing pages", badTargets.join("\n"));
+
+  // Their links are typed by hand. 242 of them led to addresses that never existed.
+  const dead = new Set();
+  for (const f of files.filter((f) => f.endsWith(".html"))) {
+    for (const [, to] of readFileSync(f, "utf-8").matchAll(/href="(?:https:\/\/www\.aiteampremium\.com)?(\/[^"#?]*)/g)) {
+      const clean = to.replace(/\/$/, "") || "/";
+      const file = resolve(ROOT, "client/public", "." + to);
+      if (!ROUTE_META[clean] && !existsSync(resolve(file, "index.html")) && !/\.[a-z0-9]+$/i.test(to)) dead.add(to);
+      else if (/\.[a-z0-9]+$/i.test(to) && !existsSync(file)) dead.add(to);
+    }
+  }
+  if (dead.size === 0) ok("every internal link in the legacy guides resolves");
+  else fail("legacy guides link to missing pages", [...dead].slice(0, 20).join("\n"));
+}
+
+// PRICING_SECTIONS carries the message, not a link. The page once used it as the
+// href, so every "Order on WhatsApp" button on /pricing opened a 404 here.
+{
+  const src = readFileSync(resolve(ROOT, "client/src/pages/Pricing.tsx"), "utf-8");
+  if (/href=\{item\.waText\}/.test(src) || !src.includes("${waBase}${enc(item.waText)}"))
+    fail("/pricing order buttons do not open WhatsApp", "href must be the wa.me address plus the encoded waText");
+  else ok("/pricing order buttons open WhatsApp with the plan filled in");
 }
 
 // ---------------------------------------------------------------- summary

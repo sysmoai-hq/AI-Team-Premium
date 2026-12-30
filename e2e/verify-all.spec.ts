@@ -1,5 +1,5 @@
 // e2e/verify-all.spec.ts — governance-aware end-to-end coverage for legacy aliases and canonical catalog pages
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 
@@ -224,4 +224,97 @@ test.describe("Service commercial truth quarantine", () => {
     await expect(page).not.toHaveTitle(/Trusted AI Partner/i);
     await expect(page.locator("body")).toContainText("independent Bangladesh-focused", { ignoreCase: true });
   });
+});
+
+// ── Order links and layout, at phone and desktop width ───────────────────
+
+const SHOP_WHATSAPP = "/8801533262758";
+const VIEWPORTS = [
+  { label: "phone", width: 390, height: 844 },
+  { label: "desktop", width: 1280, height: 900 },
+];
+
+const LAYOUT_PATHS = [
+  "/",
+  "/pricing",
+  "/all-products",
+  "/blog",
+  "/tools/elevenlabs-bangladesh",
+  "/compare/chatgpt-vs-claude",
+  "/blog/students/ai-ielts-preparation/",
+  "/blog/beginner/ai-vs-ml-vs-dl-simple/",
+];
+
+/** Every order link on a listing page, with the price printed on its own card. */
+function readOrderLinks(page: Page, linkSelector: string, cardSelector: string) {
+  return page.locator(linkSelector).evaluateAll((links, card) => {
+    const amount = (text: string) => text.match(/৳\s?([\d,]+)/)?.[1].replace(/,/g, "") ?? null;
+    return links.map((link) => {
+      const url = new URL((link as HTMLAnchorElement).href);
+      return {
+        host: url.host,
+        path: url.pathname,
+        message: url.searchParams.get("text") ?? "",
+        quoted: amount(url.searchParams.get("text") ?? ""),
+        shown: amount(link.closest(card)?.textContent ?? ""),
+      };
+    });
+  }, cardSelector);
+}
+
+const ORDER_PAGES = [
+  { path: "/pricing", link: '[data-testid^="button-order-"]', card: ".rounded-2xl" },
+  { path: "/all-products", link: 'a[aria-label^="Order "][aria-label$=" on WhatsApp"]', card: ".rounded-xl" },
+];
+
+test.describe("Order links", () => {
+  for (const { path, link, card } of ORDER_PAGES) {
+    test(`every plan on ${path} opens the shop's WhatsApp and quotes the price on its card`, async ({ page }) => {
+      await page.goto(`${BASE}${path}`);
+      await page.waitForLoadState("networkidle");
+      const orders = await readOrderLinks(page, link, card);
+      expect(orders).toHaveLength(CATALOG_COUNT);
+      expect(orders.filter((o) => o.host !== "wa.me" || o.path !== SHOP_WHATSAPP || !o.message)).toEqual([]);
+      expect(orders.filter((o) => o.quoted !== null && o.quoted !== o.shown)).toEqual([]);
+      expect(orders.filter((o) => o.shown === null && o.quoted !== null)).toEqual([]);
+    });
+  }
+
+  test("clicking an order button on /pricing opens WhatsApp in a new tab", async ({ page, context }) => {
+    // Answered here, so no request reaches WhatsApp.
+    await context.route("https://wa.me/**", (route) => route.fulfill({ status: 200, body: "stub" }));
+    await page.goto(`${BASE}/pricing`);
+    await page.waitForLoadState("networkidle");
+    const [popup] = await Promise.all([
+      context.waitForEvent("page"),
+      page.locator('[data-testid^="button-order-"]').first().click(),
+    ]);
+    await popup.waitForURL(/^https:\/\/wa\.me\/8801533262758\?text=/);
+    await expect(page).toHaveURL(`${BASE}/pricing`);
+  });
+});
+
+test.describe("Layout at phone and desktop width", () => {
+  for (const { label, width, height } of VIEWPORTS) {
+    for (const path of LAYOUT_PATHS) {
+      test(`${path} fits a ${label} screen without script errors`, async ({ page }, testInfo) => {
+        const errors: string[] = [];
+        page.on("pageerror", (error) => errors.push(error.message));
+        await page.setViewportSize({ width, height });
+        await page.goto(`${BASE}${path}`);
+        await page.waitForLoadState("networkidle");
+        await expect(page.locator("h1").first()).toBeVisible();
+        // Kept in the uploaded test results, so a person can look at the page.
+        await page.screenshot({ path: testInfo.outputPath("top.jpg"), type: "jpeg", quality: 70 });
+        await page.evaluate(() => window.scrollTo(0, 1500));
+        await page.waitForTimeout(400);
+        await page.screenshot({ path: testInfo.outputPath("scrolled.jpg"), type: "jpeg", quality: 70 });
+        const overflow = await page.evaluate(
+          () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+        );
+        expect(overflow, "page scrolls sideways").toBeLessThanOrEqual(1);
+        expect(errors).toEqual([]);
+      });
+    }
+  }
 });

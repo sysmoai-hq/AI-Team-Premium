@@ -9,6 +9,10 @@ export const QUARANTINED_BLOG_SLUGS = new Set([
   "canva-pro-price-bangladesh-worth-it",
   "midjourney-vs-ideogram-vs-leonardo-ai-image-bangladesh",
   "buy-perplexity-pro-research-tool-bangladesh",
+  // Both guides exist to sell shared seats, which the providers' terms do not
+  // allow and the catalog no longer offers.
+  "shared-vs-personal-ai-subscription-which-to-buy",
+  "chatgpt-plus-personal-vs-shared-bangladesh",
 ]);
 
 export function isQuarantinedBlogPath(path) {

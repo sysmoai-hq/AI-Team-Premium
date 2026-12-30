@@ -25,7 +25,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
       { q: "Why can't I pay OpenAI directly from Bangladesh?", a: "OpenAI's checkout requires a Visa/Mastercard capable of recurring USD billing. Fewer than 5% of Bangladeshi bank cards support this reliably, and many get declined by 3D Secure verification even when the card technically works internationally." },
       { q: "Is a shared ChatGPT Plus seat safe?", a: "Yes, if you follow the device rule (one device at a time, no password changes). AI Team Premium adds a small number of users to a genuine OpenAI account and enforces these rules to keep every seat stable." },
-      { q: "How fast is delivery after bKash payment?", a: "Shared seats are typically delivered in 5–15 minutes after payment confirmation on WhatsApp. Personal seats (your own account, no sharing) take 2–4 hours." },
+      { q: "How fast is delivery after bKash payment?", a: "Personal seats (your own account, no sharing) take 2–4 hours." },
     ],
     sections: [
       {
@@ -38,10 +38,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "What ChatGPT Plus actually costs in BDT right now",
         body: [
-          "Shared Seat — ৳350/month. You get a login on a genuine ChatGPT Plus account shared with a small number of other users, restricted to one device at a time. This is the cheapest way to get GPT-4.5-class access, image generation, and file uploads.",
-          "Premium Shared — ৳999/month. Same shared-seat model but with fewer users per account, so response speed and availability during peak hours (evening, exam season) stay noticeably better.",
+          "You get a login on a genuine ChatGPT Plus account shared with a small number of other users, restricted to one device at a time. This is the cheapest way to get GPT-4.5-class access, image generation, and file uploads.",
+          "Same shared-seat model but with fewer users per account, so response speed and availability during peak hours (evening, exam season) stay noticeably better.",
           "Personal Seat — ৳2,990/month. Your own dedicated OpenAI account — you control the password, recovery email, and billing. No sharing, no device restriction.",
-          "ChatGPT Pro (o3 / extended reasoning) — from ৳4,990/month for Premium Shared. This is OpenAI's top tier, aimed at power users who need extended context and priority server access.",
+          "This is OpenAI's top tier, aimed at power users who need extended context and priority server access.",
           "Every tier above is the full price — nothing is added at checkout, so the figure you see is the figure you pay.",
         ],
       },
@@ -51,14 +51,14 @@ export const BLOG_POSTS: BlogPost[] = [
           "1. Message on WhatsApp (+880 1533-262758) and say which plan you want.",
           "2. AI Team Premium confirms the exact price and sends a personal bKash or Nagad number — never posted publicly, for your privacy and to avoid scam lookalikes.",
           "3. You send the payment and share the transaction ID.",
-          "4. Login details (or a workspace invite for Team plans) arrive on WhatsApp — 5–15 minutes for shared seats, 2–4 hours for personal seats.",
+          "4.",
           "No signup form, no card details typed anywhere, no OTP from a foreign bank. If you've ever sent bKash to a friend, you already know the entire payment step.",
         ],
       },
       {
-        heading: "What breaks a shared seat (and how to avoid it)",
+        heading: "This part is being updated.",
         body: [
-          "Shared seats are the most affordable option specifically because the account is professionally managed to a small set of rules: one device signed in at a time, no changing the password or recovery email, and no automation/scripted abuse against OpenAI's usage policy.",
+          "This part is being updated.",
           "Break one of these and the seat can get flagged — which is why every AI Team Premium order comes with a 30-day replacement warranty. If access stops working for any reason on our side, it's replaced within 24 hours at no extra cost.",
         ],
       },
@@ -67,13 +67,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "best-ai-tools-bangladeshi-university-students",
     title: "5 Best AI Tools for Bangladeshi University Students in 2026",
-    excerpt: "From assignment research to IELTS prep and thesis writing — a practical, budget-first breakdown of which AI subscriptions are actually worth ৳499/month for students in Bangladesh.",
+    excerpt: "A practical, budget-first look at which AI tools help Bangladeshi students with research, writing and exam preparation.",
     category: "For Students",
     publishedDate: "2026-06-10",
     readMinutes: 7,
     heroEmoji: "🎓",
     faqs: [
-      { q: "Is ChatGPT Plus worth it for a student on a tight budget?", a: "At ৳499/month shared, it's usually the single highest-value tool for students — it replaces the need for several separate paid apps (writing help, research summarizing, basic image generation) in one subscription." },
+      { q: "Is ChatGPT Plus worth it for a student on a tight budget?", a: "This part is being updated." },
       { q: "Will using AI for assignments get flagged as plagiarism?", a: "Use AI to understand and structure your work, not to submit unedited output. Ask it to explain concepts, outline arguments, or check your own writing — then write the final answer in your own words. Most universities in Bangladesh now explicitly allow AI as a study aid, not as a submission generator." },
       { q: "Can I share one subscription with a study group?", a: "Only shared-seat plans are designed for multiple users, and even then it's capped at a small group with a one-device-at-a-time rule. Personal/private tools like Grammarly are single-user by design." },
     ],
@@ -81,7 +81,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "1. ChatGPT Plus — the general-purpose workhorse",
         body: [
-          "Assignment structuring, explaining difficult textbook concepts in plain Bangla or English, summarizing long PDFs before an exam, and drafting cover letters for internships. At ৳499/month shared, it's the best starting point for almost any student.",
+          "Assignment structuring, explaining difficult textbook concepts in plain Bangla or English, summarizing long PDFs before an exam, and drafting cover letters for internships.",
         ],
       },
       {
@@ -111,7 +111,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Suggested student starting stack",
         body: [
-          "Most students in Bangladesh get the best value starting with just ChatGPT Plus Shared (৳350/mo) and adding Grammarly Premium once they're doing serious English writing. For anyone in a bundle-friendly household or shared flat, the AI Tools Vault (ChatGPT + Claude + Gemini for ৳1,990/mo) usually works out cheaper than buying two tools separately.",
+          "This part is being updated.",
         ],
       },
     ],
@@ -125,7 +125,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 8,
     heroEmoji: "⚖️",
     faqs: [
-      { q: "Do I need all three tools as a freelancer?", a: "No. Most freelancers do fine with one primary tool matched to their main service line, and only add a second when a specific client project needs it. The AI Tools Vault (৳1,990/mo for all three shared) makes trying all three affordable if you're unsure which fits your workflow." },
+      { q: "Do I need all three tools as a freelancer?", a: "No. Most freelancers do fine with one primary tool matched to their main service line, and only add a second when a specific client project needs it." },
       { q: "Which is best for writing client proposals?", a: "ChatGPT and Claude are both strong; Claude tends to produce less generic-sounding client-facing copy out of the box, while ChatGPT is faster for quick iteration on multiple proposal drafts." },
       { q: "Which is best for coding freelance work?", a: "ChatGPT Plus and GitHub Copilot cover most day-to-day coding work well. For reviewing or refactoring a large, unfamiliar codebase in one sitting, Claude's longer effective context tends to hold up better." },
     ],
@@ -157,10 +157,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Cost comparison for a Bangladeshi freelancer's budget",
         body: [
-          "ChatGPT Plus Shared: ৳350/month — the cheapest entry point with the broadest general use.",
-          "Claude Pro: ৳1,495/month — higher cost, but often earns itself back on a single well-written client proposal or long-document project.",
-          "Gemini Advanced: ৳899/month — strongest when work already lives in Google Docs/Sheets/Workspace, since it integrates directly.",
-          "AI Tools Vault (all three, shared): ৳1,990/month — cheaper than buying Claude and Gemini separately, and a practical way to keep all three available for whichever client project needs which tool.",
+          "This part is being updated.",
+          "Claude Pro: ৳2,990/month — higher cost, but often earns itself back on a single well-written client proposal or long-document project.",
+          "Google AI Pro (Gemini Advanced): ৳3,390/month — strongest when work already lives in Google Docs/Sheets/Workspace, since it integrates directly.",
+          "This part is being updated.",
         ],
       },
     ],
@@ -218,7 +218,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 7,
     heroEmoji: "💼",
     faqs: [
-      { q: "How much should a freelancer budget for AI tools monthly?", a: "A solid starting stack (ChatGPT Plus Shared ৳350 + Canva Pro ৳510) runs about ৳860/month — usually recovered from the time saved on a single project, let alone the extra gigs it enables you to take on." },
+      { q: "How much should a freelancer budget for AI tools monthly?", a: "Start with one tool: ChatGPT Go in your own account is ৳1,196/month. Add Canva Pro (৳2,190/month) only when design work pays for it." },
       { q: "Do clients mind if I use AI tools?", a: "Most clients care about outcomes, turnaround time, and quality — not the tools behind them. The exception is submitting obviously unedited AI output without review; always treat AI as a speed multiplier, not a replacement for your own judgment and final polish." },
       { q: "What's the single highest-ROI AI tool for a new freelancer?", a: "ChatGPT Plus, by a wide margin — it touches proposal writing, client communication drafts, quick research, and first-pass content or code across almost every freelance category." },
     ],
@@ -247,9 +247,9 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "A realistic monthly toolkit budget",
         body: [
-          "Starter: ChatGPT Plus Shared (৳350) + Grammarly Premium (৳470) ≈ ৳820/month.",
-          "Design-focused: add Canva Pro (৳510) for another ≈ ৳510/month.",
-          "Full stack for a serious full-time freelancer: AI Tools Vault (ChatGPT + Claude + Gemini, ৳1,990) + Canva Pro (৳510) + Grammarly (৳470) ≈ ৳2,970/month — usually less than the earnings from a single extra project the toolkit helps you land or deliver faster.",
+          "Starter: ChatGPT Go in your own account (৳1,196/month), plus the free version of Grammarly.",
+          "Design-focused: add Canva Pro in your own account (৳2,190/month).",
+          "Full-time freelancer: ChatGPT Plus (৳2,990/month), Canva Pro (৳2,190/month) and Grammarly Premium (৳2,090/month), each in your own account. Add them one at a time, as each one starts paying for itself.",
         ],
       },
     ],
@@ -308,7 +308,7 @@ export const BLOG_POSTS: BlogPost[] = [
     lang: "bn",
     faqs: [
       { q: "AI দিয়ে কি সত্যিই ঘরে বসে ইনকাম করা যায়?", a: "হ্যাঁ, তবে AI নিজে টাকা দেয় না — AI আপনার কাজের গতি বাড়ায়। যারা আগে থেকেই কোনো একটা স্কিল (লেখালেখি, ডিজাইন, ভিডিও এডিটিং, কোডিং) জানেন, তাদের আয় AI ব্যবহারে ২–৩ গুণ বাড়তে পারে। কোনো স্কিল ছাড়া শুধু AI দিয়ে আয় — এটা বাস্তব নয়।" },
-      { q: "শুরু করতে কত টাকা লাগবে?", a: "সর্বনিম্ন ৳৪৯৯/মাসে ChatGPT Plus Shared দিয়েই শুরু করা যায়। ডিজাইন কাজের জন্য Canva Pro যোগ করলে খরচ ১,১০০ টাকার মতো দাঁড়ায়। প্রথম মাসেই একটা কাজ পেলেই এই খরচ উঠে আসে।" },
+      { q: "শুরু করতে কত টাকা লাগবে?", a: "ChatGPT-র ফ্রি ভার্সন দিয়েই শুরু করা যায়। নিয়মিত কাজ শুরু হলে নিজের অ্যাকাউন্টে ChatGPT Go নিন, মাসে ৳১,১৯৬। ডিজাইনের কাজ এলে পরে Canva Pro যোগ করুন।" },
       { q: "কত দিনে প্রথম আয় আসতে পারে?", a: "বাস্তব হিসাব: Fiverr/Upwork-এ প্রোফাইল তৈরি করে নিয়মিত bid করলে সাধারণত ৩–৮ সপ্তাহে প্রথম অর্ডার আসে। যারা বলে '৭ দিনে ইনকাম' — সেটা বিশ্বাসযোগ্য নয়।" },
     ],
     sections: [
@@ -322,7 +322,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "১. কনটেন্ট রাইটিং ও ব্লগ আর্টিকেল",
         body: [
-          "কী লাগবে: ChatGPT Plus (৳৪৯৯/মাস) + Grammarly Premium।",
+          "কী লাগবে: ChatGPT Go (৳১,১৯৬/মাস), আর Grammarly-র ফ্রি ভার্সন।",
           "কীভাবে: ক্লায়েন্টের টপিক নিয়ে ChatGPT দিয়ে আউটলাইন ও ড্রাফট বানান, তারপর নিজে এডিট করে মানুষের মতো করে লিখুন, শেষে Grammarly দিয়ে পলিশ করুন। আগে যেখানে একটা ২০০০ শব্দের আর্টিকেলে ৫–৬ ঘণ্টা লাগত, এখন ১.৫–২ ঘণ্টায় হয়ে যায়।",
           "সতর্কতা: হুবহু AI আউটপুট জমা দেবেন না। ক্লায়েন্ট AI ডিটেক্টর ব্যবহার করে, আর ধরা পড়লে রিভিউ নষ্ট হয়। AI দিয়ে ড্রাফট, নিজে দিয়ে ফাইনাল — এই নিয়মটা মানুন।",
         ],
@@ -375,7 +375,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "বাস্তবসম্মত শুরু করার পরিকল্পনা",
         body: [
-          "প্রথম মাস: ৳৪৯৯-এ ChatGPT Plus নিন। প্রতিদিন ১ ঘণ্টা করে prompt লেখা প্র্যাকটিস করুন নিজের স্কিলের সাথে মিলিয়ে। কোনো আয়ের আশা করবেন না — এটা শেখার মাস।",
+          "প্রথম মাস: ChatGPT-র ফ্রি ভার্সন বা ChatGPT Go (৳১,১৯৬/মাস) নিন। প্রতিদিন ১ ঘণ্টা করে prompt লেখা প্র্যাকটিস করুন নিজের স্কিলের সাথে মিলিয়ে। কোনো আয়ের আশা করবেন না — এটা শেখার মাস।",
           "দ্বিতীয় মাস: Fiverr/Upwork প্রোফাইল বানান, অথবা লোকাল ২–৩টা ব্যবসার সাথে যোগাযোগ করুন। প্রথম কাজটা কম রেটেও নিন — রিভিউ দরকার।",
           "তৃতীয় মাস থেকে: রিভিউ থাকলে রেট বাড়ান। এই সময় থেকেই আয় স্থিতিশীল হতে শুরু করে।",
           "যদি একা শিখতে সমস্যা হয়, আমাদের লাইভ বাংলা AI কোচিং সেশন আছে (৳৭৯৯/ঘণ্টা থেকে) — যেখানে আপনার নির্দিষ্ট কাজের জন্য কাস্টম prompt pack ও ওয়ার্কফ্লো তৈরি করে দেওয়া হয়।",
@@ -428,8 +428,8 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "বাংলাদেশে ChatGPT Plus কিভাবে নেবেন",
         body: [
           "সমস্যা হলো OpenAI-এর সরাসরি পেমেন্টে ইন্টারন্যাশনাল কার্ড লাগে, যা বেশিরভাগ বাংলাদেশির নেই।",
-          "সমাধান: লোকাল প্রোভাইডারের মাধ্যমে bKash/Nagad দিয়ে পেমেন্ট করে অ্যাক্সেস নেওয়া। AI Team Premium-এ ChatGPT Plus Shared ৳৪৯৯/মাস থেকে শুরু, ডেলিভারি ৫–১৫ মিনিটে, সাথে ৩০ দিনের রিপ্লেসমেন্ট ওয়ারেন্টি।",
-          "শেয়ার্ড সিটের নিয়ম: একসাথে একটা ডিভাইসে ব্যবহার করতে হবে, পাসওয়ার্ড পরিবর্তন করা যাবে না। এই নিয়মগুলো মানলে কোনো সমস্যা হয় না।",
+          "সমাধান: লোকাল প্রোভাইডারের মাধ্যমে bKash/Nagad দিয়ে পেমেন্ট করে অ্যাক্সেস নেওয়া। AI Team Premium-এ নিজের অ্যাকাউন্টে ChatGPT Go মাসে ৳১,১৯৬ আর ChatGPT Plus মাসে ৳২,৯৯০। চালু হতে কত সময় লাগবে, টাকা দেওয়ার আগেই জানিয়ে দেওয়া হয়।",
+          "অ্যাকাউন্টটা আপনার নিজের: পাসওয়ার্ড, রিকভারি ইমেইল আর চ্যাট হিস্ট্রি আপনার কাছেই থাকে। অন্যের সাথে অ্যাকাউন্ট ভাগ করা OpenAI-এর নিয়মে নেই, তাই আমরা তা করতে বলি না।",
         ],
       },
     ],
@@ -534,21 +534,21 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "shared-vs-personal-ai-subscription-which-to-buy",
     title: "Shared vs Personal AI Subscriptions: Which Should You Actually Buy?",
-    excerpt: "Shared seats cost a fraction of personal accounts — but they come with real rules and real tradeoffs. A straight comparison so you buy the right one the first time.",
+    excerpt: "A straight comparison so you buy the right one the first time.",
     category: "Buying Guides",
     publishedDate: "2026-07-29",
     readMinutes: 6,
     heroEmoji: "🔑",
     faqs: [
-      { q: "Can other users see my conversations on a shared seat?", a: "No. Each user's chat history is tied to their own session and is not visible to other users on the account. What is shared is the subscription itself and its usage limits, not your conversation content." },
-      { q: "What actually voids a shared seat warranty?", a: "Changing the account password or recovery email, using multiple devices at the same time, and any usage that violates the AI platform's own terms of service. Follow those three rules and shared seats are stable." },
+      { q: "This part is being updated.", a: "No. Each user's chat history is tied to their own session and is not visible to other users on the account. What is shared is the subscription itself and its usage limits, not your conversation content." },
+      { q: "This part is being updated.", a: "Changing the account password or recovery email, using multiple devices at the same time, and any usage that violates the AI platform's own terms of service." },
       { q: "Can I upgrade from shared to personal later?", a: "Yes. Message on WhatsApp and the price difference is calculated for the remaining period — you don't have to wait for your current cycle to end." },
     ],
     sections: [
       {
         heading: "The actual difference",
         body: [
-          "A shared seat means you get a login to a genuine subscription that a small number of users share, under managed rules. It costs a fraction of the personal price.",
+          "It costs a fraction of the personal price.",
           "A personal seat means the account is yours — your password, your recovery email, your device freedom, no sharing. It costs substantially more.",
           "Both are genuine subscriptions with full feature access. The difference is ownership and freedom, not capability.",
         ],
@@ -559,7 +559,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "You're a student or just starting out and price is the deciding factor.",
           "You use the tool on one device — typically your laptop or phone, not both simultaneously.",
           "You're testing whether a tool actually fits your workflow before committing to a higher price.",
-          "You want several tools at once. Three shared seats often cost less than one personal seat, which is exactly why bundles like the AI Tools Vault exist.",
+          "You want several tools at once.",
         ],
       },
       {
@@ -568,7 +568,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "You work across multiple devices during the same session and can't work around a one-device rule.",
           "You're using it for client or business work where any interruption is unacceptable.",
           "You need to control the account's password and recovery email — for example, if it's tied to business processes.",
-          "You want to install integrations or connect the account to other services, which shared accounts generally can't support.",
+          "This part is being updated.",
         ],
       },
       {
@@ -592,7 +592,7 @@ export const BLOG_POSTS: BlogPost[] = [
     lang: "bn",
     faqs: [
       { q: "বিকাশ দিয়ে কি সরাসরি OpenAI-কে পেমেন্ট করা যায়?", a: "না। OpenAI শুধু ইন্টারন্যাশনাল ক্রেডিট/ডেবিট কার্ড নেয়, বিকাশ বা নগদ সরাসরি সাপোর্ট করে না। তাই বাংলাদেশ থেকে লোকাল প্রোভাইডারের মাধ্যমে নিতে হয়, যারা নিজেরা সাবস্ক্রিপশন কিনে টাকায় অ্যাক্সেস দেয়।" },
-      { q: "শেয়ার্ড অ্যাকাউন্টে আমার চ্যাট কি অন্যরা দেখতে পাবে?", a: "না। প্রতিটি ব্যবহারকারীর চ্যাট হিস্ট্রি তার নিজের সেশনের সাথে যুক্ত থাকে, অন্য কেউ দেখতে পায় না। শেয়ার হয় সাবস্ক্রিপশনটা, আপনার কথোপকথন নয়।" },
+      { q: "আমার চ্যাট কি অন্য কেউ দেখতে পাবে?", a: "প্ল্যানটা আপনার নিজের অ্যাকাউন্টে চালু হয়, তাই চ্যাট শুধু আপনার লগইনেই থাকে। পাসওয়ার্ড কাউকে দেবেন না।" },
       { q: "টাকা দেওয়ার পর যদি অ্যাকাউন্ট না পাই?", a: "এজন্যই বিশ্বস্ত প্রোভাইডার বেছে নেওয়া জরুরি। AI Team Premium-এ ৩০ দিনের রিপ্লেসমেন্ট ওয়ারেন্টি আছে এবং WhatsApp-এ সরাসরি যোগাযোগ করা যায়। কোনো প্রোভাইডার যদি অগ্রিম টাকা চায় কিন্তু কোনো লিখিত পলিসি বা যোগাযোগের মাধ্যম না দেয় — সেটা এড়িয়ে চলুন।" },
     ],
     sections: [
@@ -607,11 +607,11 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "ধাপে ধাপে কেনার প্রক্রিয়া",
         body: [
-          "ধাপ ১ — কোন প্ল্যান লাগবে ঠিক করুন। শিক্ষার্থী বা নতুন ব্যবহারকারী হলে ChatGPT Plus Shared (৳৪৯৯/মাস) দিয়ে শুরু করাই যথেষ্ট। বেশি ব্যস্ত সময়ে স্থিতিশীলতা চাইলে Premium Shared (৳৯৯৯/মাস)। নিজের আলাদা অ্যাকাউন্ট চাইলে Personal Seat।",
+          "ধাপ ১ — কোন প্ল্যান লাগবে ঠিক করুন। শিক্ষার্থী বা নতুন ব্যবহারকারী হলে ChatGPT Go (৳১,১৯৬/মাস) দিয়ে শুরু করা যায়। বেশি কাজ করলে ChatGPT Plus (৳২,৯৯০/মাস)। দুটোই আপনার নিজের অ্যাকাউন্টে।",
           "ধাপ ২ — WhatsApp-এ মেসেজ দিন (+৮৮০ ১৫৩৩-২৬২৭৫৮)। কোন প্ল্যান চান সেটা বলুন।",
           "ধাপ ৩ — দাম নিশ্চিত করার পর বিকাশ/নগদ নম্বর ব্যক্তিগতভাবে পাঠানো হবে। নিরাপত্তার জন্য এই নম্বর কখনো পাবলিকলি পোস্ট করা হয় না — এটা ভুয়া পেজ থেকে প্রতারণা ঠেকানোর জন্য।",
           "ধাপ ৪ — পেমেন্ট করে ট্রানজেকশন আইডি পাঠান।",
-          "ধাপ ৫ — শেয়ার্ড সিট হলে ৫–১৫ মিনিটে, পার্সোনাল সিট হলে ২–৪ ঘণ্টায় লগইন তথ্য WhatsApp-এ পেয়ে যাবেন।",
+          "ধাপ ৫ — প্ল্যান আপনার নিজের অ্যাকাউন্টে চালু হলে WhatsApp-এ জানিয়ে দেওয়া হয়। কত সময় লাগবে, টাকা দেওয়ার আগেই জেনে নিন।",
         ],
       },
       {
@@ -627,10 +627,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "কেনার পর যে নিয়মগুলো মানতে হবে",
         body: [
-          "শেয়ার্ড সিটে একসাথে একটা ডিভাইসে ব্যবহার করুন। দুই ডিভাইসে একসাথে লগইন করলে অ্যাকাউন্ট ফ্ল্যাগ হতে পারে।",
+          "অ্যাকাউন্টে দুই ধাপের নিরাপত্তা (2FA) চালু রাখুন, আর লগইন তথ্য কারও সাথে ভাগ করবেন না।",
           "পাসওয়ার্ড বা রিকভারি ইমেইল পরিবর্তন করবেন না — এটা করলে ওয়ারেন্টি বাতিল হয়ে যায়।",
           "OpenAI-এর ব্যবহার নীতিমালা লঙ্ঘন করে এমন কাজ (স্বয়ংক্রিয় স্ক্রিপ্ট দিয়ে অপব্যবহার, নিষিদ্ধ কনটেন্ট তৈরি) করবেন না।",
-          "এই তিনটি নিয়ম মানলে শেয়ার্ড সিট স্থিতিশীলভাবে চলে। কোনো সমস্যা হলে ২৪ ঘণ্টার মধ্যে বিনামূল্যে রিপ্লেস করা হয়।",
+          "কোনো সমস্যা হলে WhatsApp-এ জানান। কোন ক্ষেত্রে কী সহায়তা পাবেন, টাকা দেওয়ার আগেই জেনে নিন।",
         ],
       },
     ],
@@ -714,7 +714,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
       { q: "AI দিয়ে কি সত্যিই ইংরেজি বলা শেখা যায়?", a: "লেখা, গ্রামার ও শব্দভাণ্ডারে AI অসাধারণ কার্যকর। কথা বলার ক্ষেত্রে ChatGPT-র ভয়েস মোড দিয়ে অনুশীলন করা যায়, তবে বাস্তব মানুষের সাথে কথা বলার অভ্যাসও পাশাপাশি দরকার। AI দিয়ে আত্মবিশ্বাস তৈরি হয়, তারপর বাস্তবে প্রয়োগ সহজ হয়।" },
       { q: "IELTS প্রস্তুতিতে AI কতটা কাজে লাগে?", a: "Writing Task 1 ও 2-এ সবচেয়ে বেশি — আপনি লিখে দিলে AI ব্যান্ড-স্কোর অনুযায়ী মতামত দিতে পারে। Speaking-এ প্রশ্ন অনুশীলনে ভালো। তবে অফিসিয়াল স্কোরিং শুধু পরীক্ষকই দিতে পারেন, AI-এর অনুমান নির্দেশক মাত্র।" },
-      { q: "ফ্রি ভার্সন দিয়ে হবে, নাকি Plus লাগবে?", a: "শুরুতে ফ্রি ভার্সন দিয়েই অনুশীলন করা যায়। তবে দীর্ঘ কথোপকথন, ভয়েস মোড এবং ব্যস্ত সময়ে দ্রুত রেসপন্সের জন্য Plus (৳৪৯৯/মাস থেকে) স্পষ্ট সুবিধা দেয়।" },
+      { q: "ফ্রি ভার্সন দিয়ে হবে, নাকি Plus লাগবে?", a: "শুরুতে ফ্রি ভার্সন দিয়েই অনুশীলন করা যায়। তবে দীর্ঘ কথোপকথন, ভয়েস মোড এবং ব্যস্ত সময়ে দ্রুত রেসপন্সের জন্য Plus (৳২,৯৯০/মাস) সুবিধা দেয়।" },
     ],
     sections: [
       {
@@ -772,7 +772,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "🗺️",
     faqs: [
       { q: "Do I need to learn all of these tools before I start freelancing?", a: "No — start with one tool that matches the work you're already doing, get fast at it, then add the next one only once the first is actually part of your workflow. Buying five subscriptions in week one and using none of them well is the most common mistake." },
-      { q: "How long until an AI tool actually pays for itself?", a: "It depends entirely on how much you use it, so there's no fixed number — but as a rule of thumb, if a ৳499/month tool saves you even one hour on a project you'd have priced at ৳1,000+, it's already worth it. Track your own before/after time on two or three real tasks instead of guessing." },
+      { q: "How long until an AI tool actually pays for itself?", a: "It depends entirely on how much you use it, so there's no fixed number — but as a rule of thumb, if a ৳1,500/month tool saves you even one hour on a project you'd have priced at ৳1,000+, it's already worth it. Track your own before/after time on two or three real tasks instead of guessing." },
       { q: "Should I mention I use AI tools to clients?", a: "Most clients judge outcomes, turnaround time and communication — not the tools behind them. What matters is that the final work is reviewed and correct, not that it started as an AI draft." },
     ],
     sections: [
@@ -802,15 +802,15 @@ export const BLOG_POSTS: BlogPost[] = [
           "This is where it's worth expanding into adjacent income streams the earlier tools unlock — not before.",
           "Video and voice work: CapCut Pro (request pricing on WhatsApp) for editing plus ElevenLabs (from ৳748/mo) for voiceover — together these let a writer-freelancer take on short-form video gigs without hiring anyone.",
           "Presentation and pitch-deck work: Figma (from ৳2,064/mo) or Gamma, if client work is starting to include investor decks or product presentations.",
-          "Workspace and delivery organisation: Notion Business (from ৳800/mo), once you're running multiple concurrent clients and a spreadsheet stops being enough.",
+          "Workspace and delivery organisation: Notion Business (price on request), once you're running multiple concurrent clients and a spreadsheet stops being enough.",
         ],
       },
       {
         heading: "A realistic budget by stage",
         body: [
-          "Starting out: ChatGPT Plus Shared (৳350/mo). One tool, used properly, beats five tools used badly.",
-          "Established, 3+ regular clients: ChatGPT Plus Shared + Grammarly Premium Shared (৳470) + Canva Pro Shared (৳510) ≈ ৳1,330/month.",
-          "Full-time, diversifying income streams: add CapCut Pro (request pricing on WhatsApp) and either Claude Pro or GitHub Copilot depending on your niche ≈ ৳2,200–3,200/month — still less than most freelancers lose to a single missed deadline caused by working without these tools.",
+          "Starting out: ChatGPT Go in your own account (৳1,196/mo). One tool, used properly, beats five tools used badly.",
+          "Established, 3+ regular clients: ChatGPT Plus (৳2,990/mo), then Grammarly Premium (৳2,090/mo) or Canva Pro (৳2,190/mo), depending on whether you write or design.",
+          "Full-time, diversifying income streams: add CapCut Pro (request pricing on WhatsApp) and either Claude Pro or GitHub Copilot depending on your niche — check the current prices first. A working stack usually costs less than most freelancers lose to a single missed deadline caused by working without these tools.",
           "There's no guaranteed income figure any tool combination produces — how much you earn depends on your skill, your niche and how consistently you work. What these tools reliably do is remove hours of manual effort per project, which is time you can spend on more billable work or a better pitch.",
         ],
       },
@@ -915,7 +915,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "🎯",
     faqs: [
       { q: "Will an AI-written CV actually get past ATS systems?", a: "AI helps you structure a CV with the keywords and formatting ATS systems parse correctly, which meaningfully improves your odds versus a poorly formatted CV — but it doesn't guarantee an interview. The content still has to accurately represent your real experience; an ATS-optimised CV describing skills you don't have gets caught in the interview, not before it." },
-      { q: "Is LinkedIn Premium worth it for a job seeker, or just ChatGPT?", a: "ChatGPT is the higher-leverage starting tool — it's cheaper and touches every stage of the process. LinkedIn Premium (৳999/mo) adds InMail credits, applicant insights and who's-viewed-you data, which is genuinely useful once you're actively applying and want visibility into how your profile performs, but it's a month-2 addition, not a starting point." },
+      { q: "Is LinkedIn Premium worth it for a job seeker, or just ChatGPT?", a: "ChatGPT is the higher-leverage starting tool — it's cheaper and touches every stage of the process. LinkedIn Premium adds InMail credits, applicant insights and who's-viewed-you data, which is genuinely useful once you're actively applying and want visibility into how your profile performs, but it's a month-2 addition, not a starting point." },
       { q: "How many hours a day does this roadmap take?", a: "Roughly 45–60 minutes on weekdays if you're following it step by step — most of the actual work is applying and practising, with AI cutting the drafting and prep time down rather than adding a new task on top of the job search." },
     ],
     sections: [
@@ -954,8 +954,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "What this costs",
         body: [
-          "Minimum: ChatGPT Plus Shared (৳350/mo) — covers the CV, cover letters, interview prep and follow-up messages for the full 30 days and beyond.",
-          "With LinkedIn visibility tools once you're actively applying: add LinkedIn Premium (৳999/mo) ≈ ৳1,350/month total.",
+          "Minimum: ChatGPT Go in your own account (৳1,196/mo) — covers the CV, cover letters, interview prep and follow-up messages for the full 30 days and beyond.",
+          "With LinkedIn visibility tools once you're actively applying: add LinkedIn Premium, once your ChatGPT plan is already paying for itself.",
           "No tool guarantees a job offer — hiring depends on your actual skills, the market, and fit for the specific role. What this roadmap does is remove the friction that causes good candidates to apply less, prepare less, and follow up less than they should.",
         ],
       },
@@ -970,7 +970,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 7,
     heroEmoji: "🎨",
     faqs: [
-      { q: "Which is cheapest for Bangladeshi users?", a: "Ideogram Plus starts at ৳2,990/mo via AI Team Premium, Leonardo AI from ৳599/mo shared, and Midjourney Standard from ৳1,199/mo shared. Leonardo shared is the most affordable entry point, but Midjourney's image quality is generally considered the benchmark." },
+      { q: "Which is cheapest for Bangladeshi users?", a: "Leonardo shared is the most affordable entry point, but Midjourney's image quality is generally considered the benchmark." },
       { q: "Can I pay with bKash or Nagad?", a: "Yes — all three are available through AI Team Premium with bKash, Nagad, or Rocket payment. No international credit card needed." },
       { q: "Which is best for text in images?", a: "Ideogram is purpose-built for text rendering and consistently outperforms both Midjourney and Leonardo when you need readable text inside generated images — logos, posters, social media graphics with captions." },
     ],
@@ -981,17 +981,17 @@ export const BLOG_POSTS: BlogPost[] = [
         "Leonardo AI: the workflow tool. Strong on consistency and control — you can generate variations of the same character or scene, train custom models on your own style, and build production pipelines. Best for: game assets, consistent brand imagery, high-volume output.",
       ]},
       { heading: "Pricing in Bangladesh (BDT)", body: [
-        "Midjourney Standard Shared: ৳1,199/mo. Good for trying the platform at a low entry price, with sufficient generations for light use.",
+        "Good for trying the platform at a low entry price, with sufficient generations for light use.",
         "Midjourney Personal: ৳4,990/mo (Standard), ৳8,970/mo (Pro). Your own account, unlimited relaxed generations on Pro.",
         "Ideogram Plus Personal: ৳2,990/mo. Excellent value for a personal account with strong text rendering.",
-        "Leonardo AI Shared: ৳599/mo. The lowest entry point of the three — great for students and beginners.",
-        "All prices via AI Team Premium, payable with bKash/Nagad. 5-15 minute delivery for shared seats, 2-4 hours for personal accounts.",
+        "The lowest entry point of the three — great for students and beginners.",
+        "All prices via AI Team Premium, payable with bKash/Nagad.",
       ]},
       { heading: "Which one should you choose?", body: [
         "If you do client work where image quality is the primary differentiator — photo editing, concept art, luxury branding — Midjourney is the standard and clients often ask for it by name.",
         "If you create social media graphics, posters, logos, or any image where the text inside matters — Ideogram solves a problem the others still struggle with and saves you from manually adding text in a separate tool.",
         "If you need consistent output at volume — game assets, product variants, branded content where the style must stay identical across dozens of images — Leonardo's consistency tools make it the practical choice.",
-        "On a tight budget: start with Leonardo Shared at ৳599/mo. Once you're earning from the output, upgrade to Midjourney or add Ideogram for text-heavy work.",
+        "Once you're earning from the output, upgrade to Midjourney or add Ideogram for text-heavy work.",
       ]},
     ],
   },
@@ -1015,8 +1015,8 @@ export const BLOG_POSTS: BlogPost[] = [
         "Descript: worth mentioning for content creators who edit talking-head video — it transcribes your speech and lets you edit the video by editing the text. A different paradigm that saves enormous time on interview, podcast and educational content.",
       ]},
       { heading: "What each costs in BDT", body: [
-        "CapCut Pro Shared: currently request-price (under commercial review). Runway Standard Personal: ৳1,794/mo. Runway Pro Personal: ৳4,186/mo. Kling AI Shared: request-price. Descript Pro Personal: ৳2,090/mo.",
-        "For a freelancer starting out: a CapCut Pro or Runway Standard subscription plus ChatGPT Plus for scripting is a complete content-creation stack under ৳3,000/mo.",
+        "CapCut Pro: price on request. Runway Standard Personal: ৳1,794/mo. Runway Pro Personal: ৳4,186/mo. Kling AI: price on request. Descript Pro Personal: ৳2,090/mo.",
+        "For a freelancer starting out: a CapCut Pro or Runway Standard subscription plus ChatGPT Plus for scripting is a complete starter stack for content creation.",
       ]},
       { heading: "The ROI calculation for freelancers", body: [
         "A single video editing gig on Fiverr typically pays $15-50. At ৳1,794/mo for Runway Standard, you recover the subscription cost with one small project. The real value is in speed — AI tools cut editing time by 40-60% on repetitive tasks, which means more projects per month at the same quality.",
@@ -1049,8 +1049,8 @@ export const BLOG_POSTS: BlogPost[] = [
       ]},
       { heading: "Pricing for Bangladeshi users", body: [
         "Perplexity Pro Personal: ৳2,990/mo. Includes Pro Search with deeper research capabilities, file upload for analysis, and access to multiple AI models.",
-        "ChatGPT Plus Shared: ৳350/mo (most affordable entry). ChatGPT Plus Personal: ৳2,990/mo.",
-        "Most students can start with the combination that costs ৳3,340/mo (Perplexity Pro + ChatGPT Plus Shared) — full research capability plus writing assistance for roughly the cost of one restaurant meal.",
+        "ChatGPT Go Personal: ৳1,196/mo (lowest entry). ChatGPT Plus Personal: ৳2,990/mo.",
+        "Most students can start with one of them, not both. Pick Perplexity Pro if sources matter most, or ChatGPT Go (৳1,196/mo) if you mainly write.",
       ]},
     ],
   },
@@ -1072,14 +1072,14 @@ export const BLOG_POSTS: BlogPost[] = [
         "The key differentiator from ChatGPT Plus: Claude has a much larger context window (200K tokens), which means you can upload entire documents, codebases, or books and ask questions across the whole thing. For anyone working with long documents — legal contracts, research papers, code repositories — this alone justifies the subscription.",
       ]},
       { heading: "Claude Pro pricing in BDT", body: [
-        "Claude Pro Premium Shared: request-price (under commercial review — message on WhatsApp for current availability). Claude Pro Personal: ৳2,990/mo — your own account, full control. Claude Max 5x Personal: ৳14,950/mo — 5x the usage limits of Pro. Claude Max 20x Personal: ৳29,900/mo — 20x usage, for power users.",
+        "Claude Pro Personal: ৳2,990/mo — your own account, full control. Claude Max 5x Personal: ৳14,950/mo — 5x the usage limits of Pro. Claude Max 20x Personal: ৳29,900/mo — 20x usage, for power users.",
         "For most users, Claude Pro Personal at ৳2,990/mo is the sweet spot — full access to both Sonnet and Opus models with generous usage. All payable via bKash, Nagad, or Rocket.",
       ]},
       { heading: "Claude Pro vs ChatGPT Plus: a practical comparison", body: [
         "For coding: Claude wins on complex, multi-file projects where understanding the full codebase matters. ChatGPT wins on quick scripts, debugging isolated functions, and explaining concepts to beginners.",
         "For writing: Claude produces more natural, less 'AI-sounding' prose out of the box. ChatGPT is more flexible with tone and style when given explicit instructions. Both are excellent — your preference will be subjective.",
         "For analysis: Claude's large context window means you can upload a 100-page PDF and ask questions across all of it. ChatGPT's context is smaller. For document-heavy work, Claude has a clear advantage.",
-        "The practical answer: many professionals subscribe to both. At ৳350/mo for ChatGPT Plus Shared plus ৳2,990/mo for Claude Pro Personal, the combined cost is ৳3,340/mo — less than a single dinner out, for access to the two best AI models available.",
+        "The practical answer: start with the one that fits your main work. If you later need both, ChatGPT Go (৳1,196/mo) alongside Claude Pro (৳2,990/mo) keeps the total lower than two full plans.",
       ]},
     ],
   },
@@ -1102,12 +1102,12 @@ export const BLOG_POSTS: BlogPost[] = [
         "Both offer mobile apps, voice conversation, and image understanding. The choice depends more on your ecosystem and specific needs than on a clear winner in capability.",
       ]},
       { heading: "Pricing comparison in BDT", body: [
-        "ChatGPT Plus Shared: ৳350/mo (most affordable). ChatGPT Plus Personal: ৳2,990/mo.",
-        "Gemini Advanced Shared: request-price. Google AI Pro Personal: ৳3,390/mo.",
-        "ChatGPT has a clear advantage on entry price — the ৳350/mo shared seat is the cheapest way to access a frontier AI model in Bangladesh. Gemini Advanced's Google One storage inclusion (2TB normally costs $9.99/mo alone) adds meaningful value if you need cloud storage.",
+        "ChatGPT Go Personal: ৳1,196/mo (lowest entry). ChatGPT Plus Personal: ৳2,990/mo.",
+        "Google AI Pro Personal: ৳3,390/mo.",
+        "ChatGPT has the lower entry price here, with ChatGPT Go at ৳1,196/mo in your own account. Gemini Advanced's Google One storage inclusion (2TB normally costs $9.99/mo alone) adds meaningful value if you need cloud storage.",
       ]},
       { heading: "Which should you choose?", body: [
-        "Choose ChatGPT Plus if: you want the most versatile tool (writing, coding, images, analysis), the lowest entry price (shared seat at ৳350/mo), or you work across many different tasks and want one subscription that handles all of them.",
+        "Choose ChatGPT Plus if: you want the most versatile tool (writing, coding, images, analysis), a lower entry price (ChatGPT Go at ৳1,196/mo), or you work across many different tasks and want one subscription that handles all of them.",
         "Choose Gemini Advanced if: you're deep in the Google ecosystem (Gmail, Docs, Drive), you need cloud storage (2TB included), you value the Google integration for productivity, or you prefer Google's approach to AI safety and factual accuracy.",
         "Many users eventually subscribe to both, using ChatGPT for creative and analytical work and Gemini for Google-integrated productivity. Start with one, identify the gaps, and add the second if the value justifies it.",
       ]},
@@ -1123,7 +1123,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "✍️",
     faqs: [
       { q: "Can AI writing tools produce good Bangla content?", a: "Grammarly does not support Bangla. ChatGPT, Claude and Gemini all produce good-quality Bangla, though native speakers should always review and edit. For professional Bangla content, AI is best used as a drafting assistant — generate the structure and first draft in Bangla, then refine it yourself." },
-      { q: "Which tool do Bangladeshi freelance writers use most?", a: "ChatGPT Plus is the most commonly used — it handles English and Bangla, is affordable (৳350/mo shared), and is versatile enough for writing, research, and client communication. Grammarly is the standard for English-only professional writing and editing." },
+      { q: "Which tool do Bangladeshi freelance writers use most?", a: "ChatGPT Plus is the most commonly used — it handles English and Bangla, has a lower-cost plan (ChatGPT Go, ৳1,196/mo), and is versatile enough for writing, research, and client communication. Grammarly is the standard for English-only professional writing and editing." },
     ],
     sections: [
       { heading: "The lineup: 5 tools compared", body: [
@@ -1134,8 +1134,8 @@ export const BLOG_POSTS: BlogPost[] = [
         "5. QuillBot Premium: the paraphrasing and academic tool. Popular with students and researchers for paraphrasing, summarising, and ensuring originality. Also useful for content creators who need to rewrite and repurpose existing content.",
       ]},
       { heading: "What each costs in Bangladesh", body: [
-        "ChatGPT Plus Shared: ৳350/mo. Grammarly Premium Personal: ৳2,090/mo. Claude Pro Personal: ৳2,990/mo. Jasper AI Personal: ৳5,830/mo. QuillBot Premium Personal: ৳1,490/mo.",
-        "The budget content creator stack: ChatGPT Plus Shared (৳350) + Grammarly Premium (৳2,090) = ৳2,440/mo for drafting and quality-checking all your English content. Add QuillBot (৳1,490) if you do academic or research writing.",
+        "ChatGPT Go Personal: ৳1,196/mo. Grammarly Premium Personal: ৳2,090/mo. Claude Pro Personal: ৳2,990/mo. Jasper AI Personal: ৳5,830/mo. QuillBot Premium Personal: ৳1,490/mo.",
+        "The budget content creator stack: ChatGPT Go (৳1,196) for drafting and Grammarly Premium (৳2,090) for checking your English. Add QuillBot (৳1,490) if you do academic or research writing.",
       ]},
       { heading: "When to upgrade from free tools", body: [
         "Free ChatGPT and Claude are excellent — you can produce professional content without paying anything. Upgrade when: (a) you hit usage limits during important deadlines, (b) you need the latest model for complex writing tasks, (c) you're earning from your writing and the subscription pays for itself, or (d) you need features like file upload and custom instructions.",
@@ -1225,7 +1225,7 @@ export const BLOG_POSTS: BlogPost[] = [
       ]},
       { heading: "Pricing comparison", body: [
         "Notion AI Business Monthly: request-price (under review). Notion AI Business 6-month: request-price (under review). Notion AI Personal: request-price.",
-        "Microsoft 365 Copilot Business Seat: request-price (৳7,776 internal reference — confirm current pricing on WhatsApp).",
+        "Microsoft 365 Copilot Business Seat: price on request.",
         "At current pricing, Notion AI is generally more affordable than Microsoft 365 Copilot, but the value depends entirely on which ecosystem your team uses. If your team doesn't use Microsoft Office, Copilot's integration adds no value.",
       ]},
       { heading: "The practical recommendation", body: [
@@ -1246,18 +1246,18 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "📱",
     faqs: [
       { q: "Can AI really replace a social media manager?", a: "No — AI can draft content, generate images, suggest hashtags, and schedule posts, but strategy, brand voice, community engagement, and crisis response still need human judgment. AI makes a social media manager 3-5x more productive; it doesn't replace them." },
-      { q: "What's the minimum budget for an AI marketing stack?", a: "ChatGPT Plus Shared (৳350/mo) + Canva Pro Shared (৳510 request-price) = under ৳1,000/mo for AI-written captions and templates for graphics. Add your own strategic thinking, and you have a functional one-person marketing department." },
+      { q: "What's the minimum budget for an AI marketing stack?", a: "ChatGPT Go (৳1,196/mo) for captions, with the free version of Canva for graphics. Add your own strategic thinking, and you have a functional one-person marketing department." },
     ],
     sections: [
       { heading: "The complete AI marketing stack", body: [
-        "Content writing: ChatGPT Plus (৳350/mo shared) — captions, threads, video scripts, hashtag research, content calendars. The foundation of the entire stack.",
+        "Content writing: ChatGPT Go (৳1,196/mo) or Plus (৳2,990/mo) — captions, threads, video scripts, hashtag research, content calendars. The foundation of the entire stack.",
         "Visual design: Canva Pro + AI features — templates, Magic Write, background remover, brand kit. Midjourney or Ideogram for original AI-generated imagery when stock photos won't cut it.",
         "Video creation: CapCut Pro — auto-captions (crucial — most social video is watched on mute), templates, effects. Runway ML for advanced AI video effects.",
         "Scheduling and analytics: Meta Business Suite (free) for Facebook/Instagram scheduling. Later or Buffer for multi-platform scheduling with analytics.",
         "Community engagement: ChatGPT for drafting responses to comments and DMs. The human still reviews and personalises before sending.",
       ]},
       { heading: "What this stack costs in BDT", body: [
-        "Minimum viable stack (one person, all platforms): ChatGPT Plus Shared ৳350 + Canva Pro ৳510 + CapCut Pro (request-price). Total: under ৳1,500/mo.",
+        "Minimum viable stack (one person, all platforms): ChatGPT Go (৳1,196/mo), free Canva and free CapCut. Upgrade each one only when you hit its limits.",
         "Professional stack (agency or dedicated marketer): ChatGPT Plus Personal ৳2,990 + Canva Pro Personal ৳2,190 + Midjourney Personal ৳4,990 + Runway Personal ৳4,186. Total: ~৳14,356/mo.",
         "The professional stack replaces roughly ৳40,000-80,000/mo in outsourced content creation costs — a content writer, a junior designer, and a video editor. The ROI is immediate for any business already spending on content.",
       ]},
@@ -1279,7 +1279,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "chatgpt-plus-personal-vs-shared-bangladesh",
     title: "ChatGPT Plus Personal vs Shared in Bangladesh: Which Should You Buy?",
-    excerpt: "Shared seat at ৳350/mo vs personal account at ৳2,990/mo — what's actually different, who should buy which, and how to decide based on your work, not the price tag.",
+    excerpt: "This buying guide is under review. Current plans and prices are on the pricing page.",
     category: "Buying Guides",
     publishedDate: "2026-08-02",
     readMinutes: 5,
@@ -1290,14 +1290,14 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     sections: [
       { heading: "The real differences beyond price", body: [
-        "Shared (৳350/mo): you share a genuine ChatGPT Plus account with a small group. You get full GPT-4.5 access, image generation, file uploads, and web browsing. The trade-off: one device at a time, no password changes, and during peak evening hours, you might wait if others are active.",
+        "You get full GPT-4.5 access, image generation, file uploads, and web browsing. The trade-off: one device at a time, no password changes, and during peak evening hours, you might wait if others are active.",
         "Personal (৳2,990/mo): your own OpenAI account. You set the password, recovery email, and 2FA. No sharing, no device limits, no waiting. You can build and publish custom GPTs, use advanced voice mode, and access features as they roll out.",
-        "The practical difference for most users: ৳350/mo shared works perfectly for daily 1-2 hour usage during off-peak hours. If ChatGPT is central to your business — you use it 4+ hours daily, handle client work, or need guaranteed availability — the personal account pays for itself in reliability alone.",
+        "If ChatGPT is central to your business — you use it 4+ hours daily, handle client work, or need guaranteed availability — the personal account pays for itself in reliability alone.",
       ]},
       { heading: "Who should choose which", body: [
         "Shared is right for: students, casual users, part-time freelancers testing AI tools, anyone on a budget who wants GPT-4.5 access without the full commitment.",
         "Personal is right for: full-time freelancers, business owners, anyone handling confidential client data, heavy daily users, people who build custom GPTs, and anyone for whom ChatGPT downtime directly costs money.",
-        "If you're unsure, start with shared at ৳350. If you hit its limitations — you're waiting too often, you need custom GPTs, or data privacy becomes a concern — upgrade to personal. The shared seat is a no-risk way to discover whether ChatGPT is worth the full investment for your specific work.",
+        "If you hit its limitations — you're waiting too often, you need custom GPTs, or data privacy becomes a concern — upgrade to personal.",
       ]},
     ],
   },
@@ -1311,7 +1311,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "📈",
     faqs: [
       { q: "Do AI tools really increase freelancer income?", a: "The evidence is directional, not causal — freelancers who adopt AI tools tend to complete projects faster, handle more clients simultaneously, and bid on higher-value work. Whether AI causes higher earnings or higher-earning freelancers simply adopt AI first is debated, but the correlation is strong and consistent." },
-      { q: "How much do I need to invest in AI tools?", a: "A functional starting stack (ChatGPT Plus Shared + Canva Pro) costs ~৳860/mo. The return comes from speed: if AI saves you 5 hours per week and you bill at $10/hour, the ROI is 20x the subscription cost." },
+      { q: "How much do I need to invest in AI tools?", a: "You can start with free versions. The first paid step is usually ChatGPT Go at ৳1,196/mo in your own account. The return comes from time saved, so check it against your own hours before adding more tools." },
     ],
     sections: [
       { heading: "The data we can actually measure", body: [
@@ -1350,10 +1350,10 @@ export const BLOG_POSTS: BlogPost[] = [
         "Grok (xAI): the most opinionated. Built by Elon Musk's xAI with a mandate to be 'maximally truth-seeking' and less constrained than other AIs. Strong on real-time information via X integration. The newest of the three and evolving rapidly. Appeals to users who find ChatGPT and Claude too cautious.",
       ]},
       { heading: "Pricing comparison in Bangladesh", body: [
-        "ChatGPT Plus Shared: ৳350/mo. ChatGPT Plus Personal: ৳2,990/mo.",
-        "Claude Pro Personal: ৳2,990/mo. Claude Pro Shared: request-price.",
+        "ChatGPT Go Personal: ৳1,196/mo. ChatGPT Plus Personal: ৳2,990/mo.",
+        "Claude Pro Personal: ৳2,990/mo.",
         "SuperGrok Lite Personal: ৳1,495/mo. SuperGrok Personal: ৳4,990/mo.",
-        "Most users start with ChatGPT Plus Shared at ৳350 — the lowest entry price to any frontier AI model. As needs become clearer, they add Claude for document-heavy work or Grok for real-time awareness.",
+        "Many users start with ChatGPT Go at ৳1,196/mo. As needs become clearer, they add Claude for document-heavy work or Grok for real-time awareness.",
       ]},
     ],
   },
@@ -1379,7 +1379,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "Tier 1 (start here): Zapier or Make — visual automation builders. Learn one deeply before moving on. Free tiers available for practice.",
         "Tier 2 (add when you have clients): ChatGPT/Claude — for AI-powered steps inside automations (reading messages, generating responses, classifying data).",
         "Tier 3 (scale with these): n8n (self-hosted, cheaper at scale), Airtable (automation-friendly database), Google Sheets + Apps Script (free, surprisingly powerful).",
-        "Your first investment: a ChatGPT Plus subscription (৳350/mo shared) for learning and building, plus free Zapier/Make accounts for practice. Total startup cost: under ৳500.",
+        "Your first investment: ChatGPT Go (৳1,196/mo) for learning and building, plus free Zapier/Make accounts for practice.",
       ]},
       { heading: "How to find your first clients", body: [
         "1. Start local: walk into 5 businesses near you and ask what repetitive task they hate doing. Listen more than you pitch. Most business owners will tell you exactly what to automate.",
@@ -1433,22 +1433,22 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "🛒",
     faqs: [
       { q: "Can AI write my product descriptions in Bangla?", a: "Yes — ChatGPT and Claude both handle Bangla product descriptions well. Give them the product features, target audience, and tone, and they'll draft descriptions optimised for both SEO and customer conversion. Always review and adjust for your specific product and brand voice." },
-      { q: "Is AI automation affordable for small Daraz sellers?", a: "Absolutely. ChatGPT Plus Shared at ৳350/mo handles product descriptions, customer message templates, and ad copy. That's one-tenth the cost of hiring a content writer and available 24/7." },
+      { q: "Is AI automation affordable for small Daraz sellers?", a: "It can be. ChatGPT Go at ৳1,196/mo can draft product descriptions, customer message templates and ad copy. You still check every draft before it goes live." },
     ],
     sections: [
       { heading: "Five ways AI is transforming Bangladeshi e-commerce", body: [
-        "1. Product descriptions at scale: a seller with 200 products used to spend weeks writing descriptions. ChatGPT generates all 200 in hours, each unique and SEO-optimised, with Bangla versions for local customers. Cost: ৳350/mo vs ৳20,000+ for a content writer.",
+        "1. Product descriptions at scale: a seller with 200 products used to spend weeks writing descriptions. ChatGPT generates all 200 in hours, each unique and SEO-optimised, with Bangla versions for local customers. Plan for time to check each one.",
         "2. Customer service automation: the most common Daraz and Facebook Shop questions ('Is this in stock?', 'What size?', 'When will it arrive?') are answered automatically via AI-powered WhatsApp. Human agents only handle complex queries. Time saved: 20-30 hours/week.",
         "3. Ad creative generation: ChatGPT writes Facebook ad copy variants, Canva AI generates product images for different ad formats. A/B testing becomes practical when creative generation takes minutes instead of hours.",
         "4. Competitor and market analysis: Perplexity AI researches competitor pricing, trending products, and customer sentiment in minutes. Replaces hours of manual browsing and spreadsheet work.",
         "5. Inventory and order management automation: Zapier/Make workflows connect orders from multiple platforms, update inventory counts, and send automated customer updates. One seller reduced order processing time from 15 minutes to 30 seconds per order.",
       ]},
       { heading: "The productivity stack for e-commerce sellers", body: [
-        "Content & copy: ChatGPT Plus (৳350/mo shared) — product descriptions, ad copy, customer message templates, email campaigns. Also handles English↔Bangla translation.",
-        "Images & design: Canva Pro (৳510 shared) — product photos, banner ads, social media graphics, brand kit. Midjourney or Ideogram for original lifestyle imagery.",
+        "Content & copy: ChatGPT Go (৳1,196/mo) or Plus (৳2,990/mo) — product descriptions, ad copy, customer message templates, email campaigns. Also handles English↔Bangla translation.",
+        "Images & design: Canva Pro (৳2,190/mo) — product photos, banner ads, social media graphics, brand kit. Midjourney or Ideogram for original lifestyle imagery.",
         "Customer communication: WhatsApp Business (free) + AI-powered auto-responder. Customers get instant answers; you get your time back.",
         "Operations & automation: Zapier or Make — connect your store, payment confirmations, shipping updates, and customer notifications into one automated workflow.",
-        "Total investment for a functional stack: under ৳1,500/mo. The time savings alone justify the cost within the first week.",
+        "A functional stack can start with ChatGPT Go at ৳1,196/mo in your own account. Add a second tool only when the first one is saving you time.",
       ]},
       { heading: "Platform-specific tips", body: [
         "Daraz: use ChatGPT to optimise product titles for Daraz's search algorithm (include key specs, brand, category in the title). Generate keyword-rich bullet points. Daraz's algorithm rewards complete, detailed listings with better visibility.",
@@ -1561,25 +1561,25 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 8,
     heroEmoji: "📊",
     faqs: [
-      { q: "What's the minimum I need to spend on AI marketing tools?", a: "A functional starting stack: ChatGPT Plus Shared (৳350/mo) for content + Canva Pro (৳510/mo shared) for visuals + Google tools (free) for analytics = under ৳1,000/mo. Add specialised tools as you prove ROI on each." },
-      { q: "Which AI tool gives the fastest ROI for marketers?", a: "ChatGPT Plus — it accelerates content creation, ad copy, email sequences, social media captions, and competitive research. At ৳350/mo shared, one extra client or one faster campaign pays for it instantly." },
+      { q: "What's the minimum I need to spend on AI marketing tools?", a: "ChatGPT Go (৳1,196/mo) for content, free Canva for visuals and free Google tools for analytics. Add paid tools as each one proves its return." },
+      { q: "Which AI tool gives the fastest ROI for marketers?", a: "ChatGPT Plus — it accelerates content creation, ad copy, email sequences, social media captions, and competitive research. ChatGPT Go starts at ৳1,196/mo in your own account." },
     ],
     sections: [
       { heading: "The complete stack by marketing function", body: [
-        "Content & copywriting: ChatGPT Plus (৳350/mo shared) — blog posts, ad copy, email sequences, social captions, video scripts. Claude Pro (৳2,990/mo) for long-form content and document analysis.",
+        "Content & copywriting: ChatGPT Go (৳1,196/mo) or Plus (৳2,990/mo) — blog posts, ad copy, email sequences, social captions, video scripts. Claude Pro (৳2,990/mo) for long-form content and document analysis.",
         "SEO & keyword research: Semrush/Ahrefs (from ৳20,176/mo) or Ubersuggest (from ~৳1,500/mo) for keyword research. Surfer SEO (request-price) for content optimisation. Google Search Console (free) for performance monitoring.",
-        "Social media: Canva Pro (৳510 shared) for graphics. CapCut Pro for video. ChatGPT for caption generation. Meta Business Suite (free) for scheduling and analytics.",
+        "Social media: Canva Pro (৳2,190/mo) for graphics. CapCut Pro for video. ChatGPT for caption generation. Meta Business Suite (free) for scheduling and analytics.",
         "Email marketing: ChatGPT for email copy and sequences. Mailchimp (free tier available) or Brevo (free tier) for sending and automation.",
         "Advertising: ChatGPT for ad copy variants and A/B test ideas. Canva for ad creative. Google Ads and Meta Ads platforms (free to use, pay for ads).",
         "Analytics: Google Analytics 4 (free), Google Looker Studio (free) for dashboards, ChatGPT for interpreting data and generating reports.",
       ]},
       { heading: "Three stack tiers for different budgets", body: [
-        "Starter stack (৳860-1,000/mo): ChatGPT Plus Shared + Canva Pro Shared + free Google tools. Handles content, basic graphics, and analytics for one marketer. Enough to run digital marketing for a small business or start freelancing.",
+        "Starter stack: ChatGPT Go (৳1,196/mo), free Canva and free Google tools. Handles content, basic graphics, and analytics for one marketer. Enough to run digital marketing for a small business or start freelancing.",
         "Professional stack (৳8,000-15,000/mo): ChatGPT Plus Personal + Canva Pro Personal + Semrush/Ahrefs + CapCut Pro. Full content, SEO, social, and ad creative capability. Enough to run marketing for multiple clients as an agency.",
         "Enterprise stack (৳30,000+/mo): full suite including Claude Pro, Midjourney, Runway, Surfer SEO, advanced email marketing, and automation tools. For agencies managing 10+ clients or in-house teams at growing companies.",
       ]},
       { heading: "How to phase your investment", body: [
-        "Month 1: ChatGPT Plus Shared + Canva Pro Shared. Master content creation and basic design. Start offering services or improving your own marketing.",
+        "Month 1: ChatGPT Go and free Canva. Master content creation and basic design. Start offering services or improving your own marketing.",
         "Month 3: Add an SEO tool once you have clients who need keyword research and competitive analysis. The SEO tool should pay for itself through new client work.",
         "Month 6: Add video (CapCut Pro) and email marketing tools. By now your client base should support the additional investment.",
         "Month 12: Evaluate your full stack. Which tools are actually producing ROI? Cut the ones that aren't. Add specialised tools (Surfer SEO, advanced analytics) only where the data proves they're worth it.",
@@ -1608,7 +1608,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "AI-Enabled Virtual Assistant (৳15,000-40,000/month freelance): provide VA services to international clients using AI to multiply your output. Bangladeshi VAs who use AI are winning higher-paying clients than those who don't.",
       ]},
       { heading: "Your 90-day employability plan", body: [
-        "Days 1-7: Pick ONE AI tool (ChatGPT Plus, ৳350/mo shared). Learn it thoroughly — not just basic prompts, but how to use it for real work output. Create 5 sample projects: a blog post, a social media campaign plan, a customer email sequence, a research summary, a data analysis.",
+        "Days 1-7: Pick ONE AI tool (for example ChatGPT Go, ৳1,196/mo). Learn it thoroughly — not just basic prompts, but how to use it for real work output. Create 5 sample projects: a blog post, a social media campaign plan, a customer email sequence, a research summary, a data analysis.",
         "Days 8-30: Build a portfolio. Put your 5 projects on a simple portfolio site (Notion page or Google Sites works fine). Add context: what was the goal, how did you use AI, what was the outcome. This portfolio is more valuable than your CV.",
         "Days 31-60: Start freelancing or apply for internships. Target companies that mention 'AI,' 'digital,' or 'tech-enabled' in their job posts. Your portfolio plus AI proficiency is your differentiator against hundreds of other fresh graduates.",
         "Days 61-90: Get your first paid work. Freelance platforms (Fiverr, Upwork), local job boards, LinkedIn outreach. Focus on delivering quality and getting testimonials. One good testimonial is worth more than any certification.",
@@ -1685,11 +1685,11 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "🎧",
     faqs: [
       { q: "Can AI handle Bangla customer queries?", a: "Yes — ChatGPT and Claude both understand and respond in Bangla with good accuracy. For customer service, use AI as a first-response filter (answer FAQs, collect information) with human escalation for complex or emotional situations. Never let AI handle complaints or refunds unsupervised." },
-      { q: "How much does an AI customer service system cost?", a: "A basic system (WhatsApp + ChatGPT Plus Shared + simple automation) costs under ৳1,000/mo and handles ~70% of common queries automatically. A professional system with multiple channels and custom training costs ৳5,000-15,000/mo." },
+      { q: "How much does an AI customer service system cost?", a: "A basic system needs WhatsApp, an AI plan from ৳1,196/mo and a simple automation. How many questions it answers depends on your own FAQ. A professional system with multiple channels and custom training costs ৳5,000-15,000/mo." },
     ],
     sections: [
       { heading: "The customer service stack", body: [
-        "Tier 1 — AI auto-responder: ChatGPT connected to WhatsApp Business. Reads incoming messages, identifies the question type, sends a pre-written answer from your FAQ bank. Forwards anything it can't answer to a human. Cost: ৳350/mo (ChatGPT Plus Shared).",
+        "Tier 1 — AI auto-responder: ChatGPT connected to WhatsApp Business. Reads incoming messages, identifies the question type, sends a pre-written answer from your FAQ bank. Forwards anything it can't answer to a human. Cost depends on message volume; ask before you commit.",
         "Tier 2 — Multi-channel system: covers WhatsApp, Facebook Messenger, and email. Routes queries by topic (sales, support, billing) to the right person or AI. Tracks response times and customer satisfaction. Cost: ৳5,000-15,000/mo setup + ৳2,000-5,000/mo maintenance.",
         "Tier 3 — Custom-trained AI: trained on your specific products, policies, and past customer conversations. Handles 85%+ of queries without human intervention. Integrates with your order system to check real-time status. Cost: ৳25,000-50,000 setup + ৳5,000-10,000/mo.",
       ]},
@@ -1744,7 +1744,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "💰",
     faqs: [
       { q: "How much can a student realistically earn with AI?", a: "Part-time (10-15 hours/week): ৳5,000-15,000/month doing content writing, basic design, or virtual assistance. Full-time focus (20-30 hours/week): ৳15,000-50,000/month. Top performers doing specialised work (automation, professional design, high-end content): ৳50,000-150,000/month. These are real ranges from actual Bangladeshi freelancers, not aspirational estimates." },
-      { q: "Do I need to invest money to start?", a: "A ChatGPT Plus Shared subscription at ৳350/month is your only essential investment. Everything else — Canva (free tier), Google tools (free), social media (free) — you can start with free versions and upgrade when you're earning." },
+      { q: "Do I need to invest money to start?", a: "No. You can start with ChatGPT Free, and move to ChatGPT Go (৳1,196/month) once you use it daily. Everything else — Canva (free tier), Google tools (free), social media (free) — you can start with free versions and upgrade when you're earning." },
     ],
     sections: [
       { heading: "7 real ways students are earning", body: [
@@ -1757,7 +1757,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "7. AI automation services for local businesses (৳5,000-30,000/project): find a business doing something manually → automate it → charge for the setup. The most scalable option because each automation is a product you can sell to multiple businesses.",
       ]},
       { heading: "The 30-day launch plan", body: [
-        "Week 1: pick ONE path from the 7 above. Not two — one. Set up your Fiverr/Upwork profile or approach 5 local businesses. Create 3 sample work pieces using AI tools. Your only cost: ChatGPT Plus Shared (৳350).",
+        "Week 1: pick ONE path from the 7 above. Not two — one. Set up your Fiverr/Upwork profile or approach 5 local businesses. Create 3 sample work pieces using AI tools. Free versions are enough for this week.",
         "Week 2: get your first client or order. Price low for the first one — your goal is a completed project and a review/testimonial, not maximum income. Deliver quality work. Ask for feedback.",
         "Week 3: get your second client. Apply what you learned from the first one — better communication, faster delivery, clearer expectations. Raise your price slightly. Start building a repeatable process.",
         "Week 4: evaluate. Which path is working? Which do you enjoy? Double down on what's producing results. Add a second AI tool if justified (Canva Pro for designers, Midjourney for visual work).",
@@ -1809,7 +1809,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "🎨",
     faqs: [
       { q: "Can Canva really replace Photoshop?", a: "For social media graphics, presentations, simple photo editing, and template-based design — yes, Canva is often faster and more convenient. For professional photo manipulation, complex compositing, print-ready design, and pixel-level control — no, Photoshop remains the professional standard." },
-      { q: "Which is better value for Bangladeshi freelancers?", a: "Canva Pro at ~৳510/mo (shared) vs Adobe CC at ~৳10,464/mo (personal). For most Bangladeshi freelancers starting out, Canva provides 80% of the capability at 5% of the price. Upgrade to Adobe CC when client work demands it." },
+      { q: "Which is better value for Bangladeshi freelancers?", a: "Canva Pro at ৳2,190/mo in your own account vs Adobe CC, which is priced on request. For most freelancers starting out, Canva covers the everyday work at a much lower price. Upgrade to Adobe CC when client work demands it." },
     ],
     sections: [
       { heading: "Canva AI: fast, accessible, surprisingly capable", body: [
@@ -1826,8 +1826,8 @@ export const BLOG_POSTS: BlogPost[] = [
         "Best for: professional designers, photographers, anyone doing client work where quality expectations are high and pixel-level control matters.",
       ]},
       { heading: "The practical recommendation", body: [
-        "Start with Canva Pro (৳510/mo shared). Learn design fundamentals — layout, typography, colour theory, visual hierarchy. Canva teaches you what good design looks like without the tool complexity getting in the way.",
-        "When you hit Canva's limits — a client needs complex photo manipulation, a print-ready file with specific colour profiles, or pixel-level compositing — add Adobe Creative Cloud (Photoshop + Illustrator, ৳10,464/mo personal). By then, you'll have paying clients to justify the cost.",
+        "Start with free Canva, then Canva Pro (৳2,190/mo). Learn design fundamentals — layout, typography, colour theory, visual hierarchy. Canva teaches you what good design looks like without the tool complexity getting in the way.",
+        "When you hit Canva's limits — a client needs complex photo manipulation, a print-ready file with specific colour profiles, or pixel-level compositing — add Adobe Creative Cloud (Photoshop + Illustrator, price on request). By then, you'll have paying clients to justify the cost.",
         "Many professional Bangladeshi designers use both: Canva for quick social media work and client drafts, Adobe CC for final deliverables and complex projects. The tools complement each other — Canva for speed, Adobe for precision.",
       ]},
     ],
@@ -1846,11 +1846,11 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     sections: [
       { heading: "The real estate AI tool stack", body: [
-        "Property descriptions: ChatGPT Plus (৳350/mo shared) — write compelling Bangla and English descriptions, generate neighbourhood highlights, create comparison tables. One agent can write 20 property descriptions in the time it previously took to write 2.",
-        "Virtual staging: Midjourney or Photoshop AI — furnish empty rooms digitally. Cost: ৳1,199-10,464/mo depending on tool. ROI: one virtually staged listing that sells faster justifies months of subscription.",
+        "Property descriptions: ChatGPT Go (৳1,196/mo) — write compelling Bangla and English descriptions, generate neighbourhood highlights, create comparison tables. One agent can write 20 property descriptions in the time it previously took to write 2.",
+        "Virtual staging: Midjourney or Photoshop AI — furnish empty rooms digitally. Cost: Midjourney Standard is ৳4,990/mo in your own account; Adobe is priced on request. ROI: one virtually staged listing that sells faster justifies months of subscription.",
         "Client communication: ChatGPT-powered WhatsApp auto-responder — answer common buyer questions (price, location, size, amenities) instantly 24/7. Forward serious inquiries to the agent. Setup cost: ৳5,000-15,000 one-time.",
         "Market analysis: Perplexity Pro (৳2,990/mo) — research area prices, upcoming developments, infrastructure projects, and market trends. Generate client-ready market reports in minutes.",
-        "Social media content: Canva Pro (৳510/mo shared) + ChatGPT — create property showcase posts, market update infographics, and agent branding content. Consistent social presence without a dedicated marketing person.",
+        "Social media content: Canva Pro (৳2,190/mo) + ChatGPT — create property showcase posts, market update infographics, and agent branding content. Consistent social presence without a dedicated marketing person.",
       ]},
       { heading: "Before and after: a real workflow comparison", body: [
         "Before AI: agent photographs property → writes description manually (30 min) → posts on 2 portals (15 min) → responds to inquiries manually throughout the day (1-2 hours) → follows up manually (30 min). Total: 2-3 hours per listing.",
@@ -1974,14 +1974,14 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "buy-chatgpt-pro-bangladesh-bkash-guide",
     title: "ChatGPT Pro in Bangladesh (2026): Price, Features & How to Buy with bKash",
-    excerpt: "ChatGPT Pro unlocks GPT-5 and o3 reasoning models for advanced research and coding. Here's the BDT price, how shared vs personal Pro works, and how to pay with bKash or Nagad in Bangladesh.",
+    excerpt: "ChatGPT Pro unlocks GPT-5 and o3 reasoning models for advanced research and coding. Here's the BDT price for your own account, and how to pay with bKash or Nagad in Bangladesh.",
     category: "Buying Guides",
     publishedDate: "2026-08-02",
     readMinutes: 5,
     heroEmoji: "🚀",
     faqs: [
       { q: "Is ChatGPT Pro worth the upgrade from Plus?", a: "For most users, ChatGPT Plus (GPT-4.5) handles daily work well. Pro is for power users who need extended reasoning for research, complex coding, multi-step analysis, and large-context tasks. If you don't hit Plus limits regularly, Pro won't transform your workflow." },
-      { q: "How much does ChatGPT Pro cost in Bangladesh?", a: "ChatGPT Pro Premium Shared is available through AI Team Premium — contact WhatsApp for current pricing. Pro Personal (your own account) starts from ৳29,900/mo. Official OpenAI price: $200/mo." },
+      { q: "How much does ChatGPT Pro cost in Bangladesh?", a: "ChatGPT Pro in your own account is ৳29,900/mo. Official OpenAI price: $200/mo." },
     ],
     sections: [
       { heading: "What ChatGPT Pro actually unlocks", body: [
@@ -1989,7 +1989,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "The key difference: Pro models can reason for extended periods before answering. Where Plus gives you a quick answer, Pro can spend minutes working through a problem — producing more thorough, accurate results for complex tasks. For most daily work, this is overkill. For research, advanced coding, and analysis, it's transformative.",
       ]},
       { heading: "ChatGPT Pro pricing in Bangladesh", body: [
-        "Pro Premium Shared: contact WhatsApp for current pricing. Pro Personal (your own account, full control): from ৳29,900/mo. Official OpenAI Pro price: $200/month.",
+        "Pro Personal (your own account, full control): from ৳29,900/mo. Official OpenAI Pro price: $200/month.",
         "At this price point, Pro is an investment — not an impulse purchase. It makes sense if: (a) you're doing research or analytical work where accuracy matters more than speed, (b) you're writing or debugging complex codebases, (c) you're a freelancer or business where the extended reasoning directly improves your output quality, or (d) you've consistently hit ChatGPT Plus usage limits.",
         "For comparison: ChatGPT Plus Personal at ৳2,990/mo handles 90% of daily AI needs. Pro is for the remaining 10% — when the thinking quality matters more than the price.",
       ]},
@@ -2004,7 +2004,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 6,
     heroEmoji: "🆓",
     faqs: [
-      { q: "Can I use ChatGPT for free in Bangladesh?", a: "Yes — ChatGPT Free gives you access to GPT-4.5-mini with some limitations. It's genuinely useful for casual use: basic questions, simple writing, learning. The free tier has usage caps and doesn't include image generation, file upload, or web browsing. For professional daily use, ChatGPT Plus (৳350/mo shared) removes these limits." },
+      { q: "Can I use ChatGPT for free in Bangladesh?", a: "Yes — ChatGPT Free gives you access to GPT-4.5-mini with some limitations. It's genuinely useful for casual use: basic questions, simple writing, learning. The free tier has usage caps and doesn't include image generation, file upload, or web browsing. For daily use, ChatGPT Go (৳1,196/mo) and Plus (৳2,990/mo) raise those limits." },
       { q: "Which free AI is best for coding?", a: "GitHub Copilot Free (for verified students) is the best free coding AI. Claude Free (claude.ai) is excellent for code explanation and review. ChatGPT Free handles basic coding questions well. None match the paid versions for complex projects." },
     ],
     sections: [
@@ -2019,7 +2019,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { heading: "When to upgrade from free to paid", body: [
         "Upgrade when: (a) you hit usage limits during important work, (b) you need latest models for complex tasks, (c) the free version's responses aren't detailed enough for professional output, (d) you need features like file upload, image generation, or custom GPTs.",
         "Don't upgrade when: (a) you're just exploring what AI can do, (b) your usage is casual (a few questions per day), (c) your tasks are simple (translation, basic writing, quick answers), (d) you're a student who qualifies for free Copilot and uses ChatGPT Free for everything else.",
-        "The upgrade sweet spot: ChatGPT Plus Shared at ৳350/mo. It's the cheapest entry to GPT-4.5-class AI with full features, and the price is low enough that you'll know within one month whether it's worth it for your specific work.",
+        "The first upgrade to consider: ChatGPT Go at ৳1,196/mo in your own account. Use it for one month, then decide whether it is worth it for your work.",
       ]},
     ],
   },
@@ -2033,12 +2033,12 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "📞",
     faqs: [
       { q: "Can AI handle Bangla customer questions?", a: "Yes. ChatGPT and Gemini both understand and respond in Bangla well enough for customer support. The key is to give the AI a clear FAQ database in Bangla and test responses before going live. AI handles 70-80% of common questions successfully; complex or emotional situations still need human escalation." },
-      { q: "How much does AI customer support cost?", a: "A basic system (ChatGPT Plus Shared at ৳350/mo + a simple WhatsApp integration) handles FAQ-level support for under ৳1,000/mo. A professional multi-channel system with custom training: ৳5,000-15,000 setup + ৳2,000-5,000/mo maintenance." },
+      { q: "How much does AI customer support cost?", a: "A basic system uses an AI plan from ৳1,196/mo and a simple WhatsApp integration for FAQ-level support. A professional multi-channel system with custom training: ৳5,000-15,000 setup + ৳2,000-5,000/mo maintenance." },
     ],
     sections: [
       { heading: "Example 1: Dhaka clothing store — WhatsApp FAQ automation", body: [
         "A Dhaka-based clothing retailer was receiving 40-60 WhatsApp messages daily asking the same five questions: 'Price of X?', 'Is Y in stock?', 'Delivery time?', 'bKash number?', 'Size guide?'. Manually responding took 2-3 hours daily.",
-        "Solution: AI-powered WhatsApp auto-responder connected to their product sheet. Customer sends message → ChatGPT identifies the question → auto-replies with the correct answer → forwards complex queries to the owner. Setup cost: ৳8,000. Monthly: ৳350 (ChatGPT Plus Shared). Time saved: 15-20 hours/week.",
+        "Solution: AI-powered WhatsApp auto-responder connected to their product sheet. Customer sends message → ChatGPT identifies the question → auto-replies with the correct answer → forwards complex queries to the owner. Setup cost: ৳8,000. Monthly cost depends on message volume. Time saved: 15-20 hours/week.",
         "Result: customers get instant answers 24/7. Owner handles ~5 complex queries daily instead of 40-60 repetitive ones. The business didn't need to hire a customer support person.",
       ]},
       { heading: "Example 2: Chittagong restaurant — order confirmation automation", body: [
@@ -2073,7 +2073,7 @@ export const BLOG_POSTS: BlogPost[] = [
       ]},
       { heading: "Real prompt examples that work", body: [
         "For Fiverr proposal: 'You are a professional freelancer on Fiverr. I need a proposal for a logo design project. Client wants a modern minimalist logo for a tech startup. My experience: 3 years, 50+ projects, 4.9 rating. Write a 3-paragraph proposal that's professional but friendly, mentions my relevant experience, and includes a specific question about their brand colors.'",
-        "For Bangla social media post: 'Write a Facebook post in Bangla promoting our ChatGPT Plus shared subscription at ৳350/month. Target audience: Bangladeshi university students. Tone: friendly and helpful, not salesy. Include: why students need ChatGPT, how bKash payment works, and a call to message on WhatsApp.'",
+        "For Bangla social media post: 'Write a Facebook post in Bangla promoting ChatGPT Go in the customer's own account at ৳1,196/month. Target audience: Bangladeshi university students. Tone: friendly and helpful, not salesy. Include: why students need ChatGPT, how bKash payment works, and a call to message on WhatsApp.'",
         "For research summary: 'Summarize this research paper in 300 words for a non-technical audience. Focus on: what was studied, key findings, and practical implications. Avoid jargon. If you mention a statistic, note which page it comes from.'",
       ]},
       { heading: "Common prompt mistakes and how to fix them", body: [
@@ -2093,14 +2093,14 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 6,
     heroEmoji: "🏪",
     faqs: [
-      { q: "Which AI tool gives the fastest ROI for a small business?", a: "ChatGPT Plus Shared at ৳350/mo. It handles content writing, customer messages, product descriptions, market research, and basic data analysis — effectively a ₤100/day assistant for the price of a lunch. Most small business owners recover the cost in saved time within the first week." },
+      { q: "Which AI tool gives the fastest ROI for a small business?", a: "ChatGPT is usually the first one, because it helps with writing, customer messages, product descriptions and simple analysis. ChatGPT Go starts at ৳1,196/mo in your own account." },
       { q: "Do I need technical skills to use these tools?", a: "No. All five tools below work through chat interfaces or simple apps. If you can use WhatsApp, you can use any of them. The learning curve is measured in hours, not weeks." },
     ],
     sections: [
       { heading: "5 tools ranked by business impact", body: [
-        "1. ChatGPT Plus (৳350/mo shared): your AI employee. Write social media posts, respond to customer inquiries, draft emails, create product descriptions in English and Bangla, analyze competitor strategies. For most small businesses, this single tool replaces hiring a part-time content writer.",
-        "2. Canva Pro (৳510/mo shared): your design department. Create professional social media graphics, product showcase images, promotional banners, menus, price lists — all from templates, no design experience needed. The AI features (Magic Write, background remover) make it dramatically faster than the free version.",
-        "3. Notion AI (800 BDT/mo): your organized brain. Track orders, manage inventory lists, document processes, create a customer database. When a team member asks 'where's the supplier list?' — it's in Notion, searchable, and AI can find it in seconds.",
+        "1. ChatGPT Go (৳1,196/mo) or Plus (৳2,990/mo): your writing assistant. Write social media posts, respond to customer inquiries, draft emails, create product descriptions in English and Bangla, analyze competitor strategies. For most small businesses, this single tool replaces hiring a part-time content writer.",
+        "2. Canva Pro (৳2,190/mo): your design department. Create professional social media graphics, product showcase images, promotional banners, menus, price lists — all from templates, no design experience needed. The AI features (Magic Write, background remover) make it dramatically faster than the free version.",
+        "3. Notion AI (price on request): your organized brain. Track orders, manage inventory lists, document processes, create a customer database. When a team member asks 'where's the supplier list?' — it's in Notion, searchable, and AI can find it in seconds.",
         "4. Perplexity Pro (৳2,990/mo): your research assistant. Research competitors, find market trends, check what similar businesses charge, gather information for proposals. Better than Googling because it gives you answers with source links, not a list of websites to read yourself.",
         "5. CapCut Pro (request pricing): your video team. Create product showcase videos, promotional reels, and customer testimonial edits. Auto-captions in Bangla dramatically increase engagement on social platforms where most people watch on mute.",
       ]},
@@ -2108,7 +2108,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "Morning (10 min): ask ChatGPT 'What should I post on social media today?' Get 3 post ideas with captions in under 60 seconds. Pick one, edit lightly, post.",
         "Midday (10 min): ask ChatGPT to draft replies to any pending customer messages. Review, personalize, send. A task that used to take 30-60 minutes now takes 10.",
         "Evening (10 min): use Perplexity to check one competitor or market trend. Spend 5 minutes reading. This daily habit compounds into genuine market knowledge without the time investment of serious research.",
-        "This routine takes 30 minutes daily and covers content creation, customer service, and market awareness — the three things most small business owners never have enough time for. The total tool cost: under ৳1,500/mo.",
+        "This routine takes 30 minutes daily and covers content creation, customer service, and market awareness — the three things most small business owners never have enough time for. You can start it with ChatGPT Go at ৳1,196/mo.",
       ]},
     ],
   },
@@ -2157,12 +2157,12 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     sections: [
       { heading: "Days 1-7: Foundation — learn one AI tool deeply", body: [
-        "Pick ChatGPT Plus (৳350/mo shared). This will be your primary tool for the next 60 days. Not five tools — one. Mastery of one tool beats superficial knowledge of ten.",
+        "Pick ChatGPT Go (৳1,196/mo). This will be your primary tool for the next 60 days. Not five tools — one. Mastery of one tool beats superficial knowledge of ten.",
         "Daily practice: spend 30 minutes doing real tasks with ChatGPT. Write a blog post. Draft a business email. Research a topic. Create a content calendar. Translate something between Bangla and English. Analyze some data. The goal is not perfect output — it's getting comfortable with what AI can and can't do.",
         "By day 7, you should be able to: write a good prompt, evaluate whether an AI output is useful, iterate to improve bad outputs, and identify which types of tasks ChatGPT handles well vs poorly.",
       ]},
       { heading: "Days 8-30: Add specialized tools by need", body: [
-        "Week 2: if you create visual content, add Canva Pro (৳510/mo shared). Learn to combine ChatGPT-written captions with Canva-designed graphics. Create 10 social media posts combining both tools.",
+        "Week 2: if you create visual content, add free Canva, or Canva Pro (৳2,190/mo). Learn to combine ChatGPT-written captions with Canva-designed graphics. Create 10 social media posts combining both tools.",
         "Week 3: if you do professional writing, add Grammarly Premium (৳2,090/mo). Learn the workflow: ChatGPT drafts → you edit → Grammarly polishes. This three-step process produces professional-quality English content faster than any single tool alone.",
         "Week 4: choose one more tool based on your work: Claude Pro for long documents, Midjourney for visual work, Perplexity for research, or GitHub Copilot for coding. The decision should be driven by what you actually do, not what's trending.",
       ]},
@@ -2182,7 +2182,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 5,
     heroEmoji: "🤝",
     faqs: [
-      { q: "Can NGOs use AI tools for free?", a: "Yes. ChatGPT Free, Claude Free, Google Gemini Free, and Canva Free all provide genuine value at no cost. For professional NGO work, upgrading to ChatGPT Plus Shared (৳350/mo) gives substantially better output for report writing, proposal drafting, and donor communications." },
+      { q: "Can NGOs use AI tools for free?", a: "Yes. ChatGPT Free, Claude Free, Google Gemini Free, and Canva Free all provide genuine value at no cost. For professional NGO work, upgrading to ChatGPT Go (৳1,196/mo) gives higher limits for report writing, proposal drafting, and donor communications." },
       { q: "Is it ethical for NGOs to use AI?", a: "Yes, with clear guidelines: (1) always disclose AI use in reports and proposals when significant portions are AI-drafted, (2) never use AI for sensitive beneficiary data, (3) always have a human review AI-generated content, (4) AI should assist human judgment, not replace it. Transparency builds trust with donors and communities." },
     ],
     sections: [
@@ -2193,8 +2193,8 @@ export const BLOG_POSTS: BlogPost[] = [
         "Training material development: AI generates training outlines, facilitator guides, and participant handouts in both English and Bangla. Staff customize for their specific community context.",
       ]},
       { heading: "Budget-friendly AI stack for NGOs", body: [
-        "Minimum viable: ChatGPT Plus Shared (৳350/mo) + free Canva + free Google tools. Handles report writing and basic design for under ৳500/mo.",
-        "Growing organization: ChatGPT Plus Personal (৳2,990/mo) + Canva Pro Shared (৳510/mo) + Perplexity Pro (৳2,990/mo) for research. Total ~৳6,500/mo for a full content + research + design capability.",
+        "Minimum viable: ChatGPT Go (৳1,196/mo), free Canva and free Google tools, for report writing and basic design.",
+        "Growing organization: ChatGPT Plus Personal (৳2,990/mo) + Canva Pro (৳2,190/mo) + Perplexity Pro (৳2,990/mo) for research, each in the organisation's own account.",
         "The ROI for an NGO: if AI saves a program officer 5 hours/week on report writing (a conservative estimate for organizations that produce frequent donor reports), at a typical NGO salary, the tool cost is recovered within 2-3 days of saved time per month.",
       ]},
     ],
@@ -2209,7 +2209,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "💼",
     faqs: [
       { q: "Which is best for business proposals and professional writing?", a: "Claude produces the most natural, professional-sounding business writing out of the box. ChatGPT is more flexible when given detailed instructions. Gemini is good but slightly less polished. Grok is the weakest for formal business writing. For most business users, ChatGPT Plus is the best all-rounder." },
-      { q: "Can I use one subscription for my entire team?", a: "Shared seats exist but come with limitations (one device at a time, no password changes). For team use, ChatGPT Team (from ৳4,990/mo personal) or Claude Team (৳4,990/mo personal) provide dedicated seats with admin controls. Contact WhatsApp for team setup options." },
+      { q: "Can I use one subscription for my entire team?", a: "No. Personal plans are for one person, and providers do not allow account sharing. For team use, ChatGPT Team (from ৳4,990/mo personal) or Claude Team (৳4,990/mo personal) provide dedicated seats with admin controls. Contact WhatsApp for team setup options." },
     ],
     sections: [
       { heading: "Business use case comparison", body: [
@@ -2220,7 +2220,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "Creative marketing copy: ChatGPT (best) > Claude > Gemini > Grok. ChatGPT's flexibility with tone and style makes it the best for marketing copy across different formats.",
       ]},
       { heading: "The business recommendation", body: [
-        "If you can only have ONE: ChatGPT Plus. It's the most versatile — handles writing, analysis, research, and creative work equally well. At ৳350/mo shared or ৳2,990/mo personal, it's the obvious starting point for any Bangladeshi business.",
+        "If you can only have ONE: ChatGPT Plus. It's the most versatile — handles writing, analysis, research, and creative work equally well. ChatGPT Go (৳1,196/mo) or Plus (৳2,990/mo) in your own account is a sensible starting point.",
         "If you do a lot of formal writing (proposals, reports): add Claude Pro. The writing quality difference is noticeable for professional documents. Total with ChatGPT: ৳2,990 + ৳2,990 = ৳5,980/mo.",
         "If your team uses Google Workspace: Gemini Advanced integrates directly with Gmail, Docs, and Sheets. The productivity gain from not switching apps may justify the subscription even if the AI itself is slightly less capable than ChatGPT for some tasks.",
         "For Grok: specialized use case for real-time social media monitoring and trend analysis. Most businesses don't need it. If you're in social media marketing or PR, its X/Twitter access is unique.",
@@ -2237,11 +2237,11 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "📋",
     faqs: [
       { q: "How do I pay for AI subscriptions from Bangladesh?", a: "AI Team Premium handles all payments. You pay in BDT via bKash, Nagad, Rocket, or Bank Transfer. We handle the international payment, account setup, and ongoing support. No international credit card needed." },
-      { q: "Which AI subscription should I start with?", a: "ChatGPT Plus Shared at ৳350/mo. It's the most versatile and affordable entry point. Use it for a month, identify what tasks it doesn't handle well for your specific work, then add a second tool based on that gap — not based on what's popular." },
+      { q: "Which AI subscription should I start with?", a: "ChatGPT Go at ৳1,196/mo in your own account. Use it for a month, identify what tasks it doesn't handle well for your specific work, then add a second tool based on that gap — not based on what's popular." },
     ],
     sections: [
       { heading: "AI Chat & Assistants", body: [
-        "ChatGPT Plus: from ৳350/mo shared, ৳2,990/mo personal. The most versatile AI. Writing, coding, analysis, images, research — all in one.",
+        "ChatGPT Go: ৳1,196/mo. ChatGPT Plus: ৳2,990/mo. The most versatile AI. Writing, coding, analysis, images, research — all in one.",
         "ChatGPT Pro: contact WhatsApp. GPT-5 + o3 reasoning. For power users and researchers.",
         "ChatGPT Team: from ৳4,990/mo personal. Team workspace with admin controls.",
         "Claude Pro: ৳2,990/mo personal. Best for long-form writing and document analysis. 200K context window.",
@@ -2255,18 +2255,18 @@ export const BLOG_POSTS: BlogPost[] = [
       { heading: "Image, Video & Design", body: [
         "Midjourney: from ৳4,990/mo personal (Standard). Industry standard for AI image generation.",
         "Ideogram: ৳2,990/mo personal. Best for text-in-image generation.",
-        "Leonardo AI: ৳599/mo. Affordable AI image generation.",
+        "Leonardo AI: price on request. Affordable AI image generation.",
         "Canva Pro: from ৳2,190/mo personal. Design + AI Magic Studio.",
-        "Adobe Creative Cloud: ৳10,464/mo personal. Professional creative suite with Firefly AI.",
+        "Adobe Creative Cloud: price on request. Professional creative suite with Firefly AI.",
         "Runway ML: from ৳1,794/mo personal. AI video generation and editing.",
         "Kling AI: contact WhatsApp. AI video with strong motion consistency.",
-        "Freepik Premium: ৳450/mo. Design resources + AI tools.",
+        "Freepik Premium: price on request. Design resources + AI tools.",
       ]},
       { heading: "Writing, Productivity & Business", body: [
         "Grammarly Premium: ৳2,090/mo personal. Professional English writing assistant.",
         "Jasper AI: ৳5,830/mo personal. Marketing-focused AI writing.",
         "QuillBot Premium: ৳1,490/mo personal. Paraphrasing and academic writing.",
-        "Notion AI: 800 BDT/mo (managed workspace). AI-powered workspace and notes.",
+        "Notion AI: price on request. AI-powered workspace and notes.",
         "Microsoft 365 Copilot: contact WhatsApp. AI across Office suite.",
         "GitHub Copilot: from ৳1,495/mo personal. AI code assistance. Free for students.",
         "Cursor Pro: from ৳2,990/mo personal. AI-first code editor.",
@@ -2277,9 +2277,9 @@ export const BLOG_POSTS: BlogPost[] = [
       ]},
       { heading: "How to choose: a practical framework", body: [
         "Step 1: identify your primary work. Writing? Coding? Design? Research? Pick the AI that's strongest for that specific task.",
-        "Step 2: start with the cheapest tier. ChatGPT Plus Shared at ৳350/mo is the starting point for most users. Test whether AI genuinely improves your work before upgrading.",
+        "Step 2: start with the cheapest tier. ChatGPT Go at ৳1,196/mo is a common starting point. Test whether AI genuinely improves your work before upgrading.",
         "Step 3: add tools only when you hit a specific limitation. 'I need better images' → add Midjourney. 'I need source citations' → add Perplexity. 'I need professional design templates' → add Canva.",
-        "Step 4: upgrade tiers only when usage justifies it. Upgrade from shared to personal when you need guaranteed availability, privacy, or custom features. Don't upgrade preemptively.",
+        "Step 4: upgrade tiers only when usage justifies it. Move from ChatGPT Go to Plus when you keep reaching the limits. Don't upgrade preemptively.",
         "The most common mistake: subscribing to 5+ AI tools immediately. You'll use none of them well and cancel most within 2 months. One tool, used well, beats five tools used superficially.",
       ]},
     ],
@@ -2383,20 +2383,20 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 6,
     heroEmoji: "🎨",
     faqs: [
-      { q: "Which AI design tool gives the fastest ROI?", a: "Canva Pro at ~510 BDT/mo shared. For social media graphics, presentations, and quick client work, Canva's templates plus AI features handle 80% of what clients ask for. Midjourney adds value once you're charging for original illustrations or concept art." },
+      { q: "Which AI design tool gives the fastest ROI?", a: "Canva Pro at ৳2,190/mo. For social media graphics, presentations, and quick client work, Canva's templates plus AI features handle 80% of what clients ask for. Midjourney adds value once you're charging for original illustrations or concept art." },
       { q: "Can AI replace my design skills?", a: "No. AI generates options — you select, refine, and present them professionally. A designer who uses AI is faster and more productive. A non-designer with AI still produces amateur work. AI is a productivity multiplier, not a skill replacement." },
     ],
     sections: [
       { heading: "The designer's tool stack ranked", body: [
-        "Tier 1 — Canva Pro: for 80% of client work. Social media graphics, presentations, banners, simple branding. AI features inside Canva (Magic Write, Background Remover, text-to-image) mean you rarely leave the app. Price: 510 BDT/mo shared.",
+        "Tier 1 — Canva Pro: for 80% of client work. Social media graphics, presentations, banners, simple branding. AI features inside Canva (Magic Write, Background Remover, text-to-image) mean you rarely leave the app. Price: ৳2,190/mo in your own account.",
         "Tier 2 — Midjourney: for original artwork and concept generation. When a client needs an illustration, concept art, or visual that doesn't exist as a stock photo. Price: from 4,990 BDT/mo personal.",
         "Tier 3 — Ideogram: for text-in-image work. Logos with text, poster titles, quote graphics — the one thing every other AI image generator does poorly. Price: 2,990 BDT/mo personal.",
-        "Tier 4 — Adobe CC + Firefly: for professional print and pixel-level work. When the client needs CMYK, specific color profiles, or complex compositing. Price: 10,464 BDT/mo personal.",
+        "Tier 4 — Adobe CC + Firefly: for professional print and pixel-level work. When the client needs CMYK, specific color profiles, or complex compositing. Price on request.",
         "Start with Canva Pro. Add Midjourney when you get your first client who needs original illustration. Add Ideogram when you do text-heavy design. Add Adobe CC only when client work demands professional print specifications.",
       ]},
       { heading: "Real earnings impact", body: [
         "A Bangladeshi freelance designer charging $15-30 per project on Fiverr. Without AI: 1-2 projects per day. With AI (Canva + Midjourney): 3-5 projects per day. Same skill, same quality — just 2-3x faster delivery.",
-        "The AI subscription cost (Canva Pro 510 + Midjourney 4,990 = 5,500 BDT/mo) is recovered in 2-3 extra projects. The rest is pure productivity gain.",
+        "The AI subscription cost (Canva Pro ৳2,190 + Midjourney ৳4,990 = ৳7,180/mo) is recovered in a few extra projects. The rest is pure productivity gain.",
         "Designers who use AI tools aren't necessarily more talented — they're faster. And on freelance platforms, speed + quality = more projects = more reviews = higher rates.",
       ]},
     ],
@@ -2422,7 +2422,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "Step 5 — Salary negotiation: after an offer, prompt: 'I've been offered [X] BDT for [ROLE]. Based on Bangladesh market rates for this role and experience level, is this competitive? What's a reasonable counter-offer and how should I phrase it?' AI won't negotiate for you, but it gives you data and language to negotiate confidently.",
       ]},
       { heading: "What this costs", body: [
-        "ChatGPT Plus Shared: 350 BDT/mo — covers CV, cover letters, and interview prep. Add Perplexity Pro (2,990 BDT/mo) for company research if you're actively interviewing. Total: 350-3,340 BDT/mo.",
+        "ChatGPT Go: ৳1,196/mo — covers CV, cover letters, and interview prep. Add Perplexity Pro (৳2,990/mo) for company research if you're actively interviewing.",
         "Compare to: a professional CV writer (5,000-15,000 BDT one-time), interview coaching (2,000-5,000 BDT/session), salary negotiation advice (varies). AI doesn't replace professional career services, but it makes you dramatically better prepared for a fraction of the cost.",
       ]},
     ],
@@ -2469,7 +2469,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { heading: "Pricing in Bangladesh", body: [
         "Perplexity Pro Personal: 2,990 BDT/mo — your own account with Pro Search, file upload, and unlimited queries.",
         "Perplexity Pro Shared: contact WhatsApp for current pricing and availability.",
-        "Perplexity is available through AI Team Premium. Pay via bKash, Nagad, Rocket, or Bank Transfer. 5-15 min delivery for shared, 2-4 hours for personal accounts.",
+        "Perplexity is available through AI Team Premium. Pay via bKash, Nagad, Rocket, or Bank Transfer. We confirm the delivery time before you pay.",
       ]},
     ],
   },
@@ -2512,11 +2512,11 @@ export const BLOG_POSTS: BlogPost[] = [
     heroEmoji: "✍️",
     faqs: [
       { q: "Can AI replace content writers?", a: "No. AI drafts content — writers research, fact-check, add voice, optimize structure, and make it worth reading. AI makes a good writer 3x faster. It doesn't make a non-writer into a writer. The demand is shifting toward writers who can use AI well — they're dramatically more productive than writers who can't." },
-      { q: "What's the minimum AI budget for a freelance writer?", a: "ChatGPT Plus Shared at 350 BDT/mo + Grammarly Premium at 2,090 BDT/mo = 2,440 BDT/mo. ChatGPT handles drafting and research; Grammarly handles polishing. This 2-tool stack covers 90% of professional content writing needs." },
+      { q: "What's the minimum AI budget for a freelance writer?", a: "ChatGPT Go at ৳1,196/mo for drafting and research. Add Grammarly Premium at ৳2,090/mo when clients pay for polished English." },
     ],
     sections: [
       { heading: "The 5-tool content writing stack", body: [
-        "1. ChatGPT Plus (350 BDT/mo shared): your drafting engine. Blog posts, social media captions, email sequences, product descriptions — ChatGPT produces first drafts in minutes. You research, fact-check, add voice, and optimize.",
+        "1. ChatGPT Go (৳1,196/mo) or Plus (৳2,990/mo): your drafting engine. Blog posts, social media captions, email sequences, product descriptions — ChatGPT produces first drafts in minutes. You research, fact-check, add voice, and optimize.",
         "2. Grammarly Premium (2,090 BDT/mo): your quality gate. Catches grammar errors, improves clarity, adjusts tone, checks plagiarism. Even native English speakers benefit — it catches things the eye skips. For non-native English writers, it's non-negotiable.",
         "3. Perplexity Pro (2,990 BDT/mo): your research assistant. Finds authoritative sources, verifies facts, and provides citations. The difference between 'I think this is true' and 'here's the source that proves it.'",
         "4. Surfer SEO (request pricing): your ranking tool. Analyzes top-ranking content for your target keyword, tells you what terms to include, and scores your content against competitors. Optional until you're writing for SEO traffic.",
@@ -2555,7 +2555,107 @@ export const BLOG_POSTS: BlogPost[] = [
         "For pure Bangla content (blogs, articles, formal writing): Gemini Advanced. More natural phrasing, better cultural context, fewer awkward constructions.",
         "For mixed Banglish content (social media, casual communication): ChatGPT. Handles code-switching better than any other AI.",
         "For translation: both are good. Use whichever you already subscribe to. The quality difference isn't large enough to justify an additional subscription just for translation.",
-        "Most Bangladeshi content creators subscribe to ChatGPT Plus (350 BDT/mo shared) as their primary tool and use it for both Bangla and English. The Bangla quality is good enough for drafting, and the versatility for other tasks (writing, research, analysis) makes it the better all-round investment.",
+        "Most Bangladeshi content creators use ChatGPT (Go from ৳1,196/mo) as their primary tool and use it for both Bangla and English. The Bangla quality is good enough for drafting, and the versatility for other tasks (writing, research, analysis) makes it the better all-round investment.",
+      ]},
+    ],
+  },
+  {
+    slug: "how-to-use-chatgpt-effectively-beginner-guide-bangladesh",
+    title: "How to Use ChatGPT Effectively: A Beginner's Guide for Students and Freelancers in Bangladesh",
+    excerpt: "Seven practical habits for getting useful answers from ChatGPT: clear prompts, step-by-step tasks, learning support, client messages, Bangla prompts, fact-checking and follow-ups, with prompts you can copy.",
+    category: "How-To Guides",
+    publishedDate: "2026-10-26",
+    readMinutes: 6,
+    heroEmoji: "💡",
+    faqs: [
+      { q: "Can beginners use ChatGPT without technical knowledge?", a: "Yes. Start with everyday questions and simple instructions. Learning to give context and ask follow-up questions matters more than knowing how to program." },
+      { q: "Can Bangladeshi students use ChatGPT for assignments?", a: "Yes, as a learning and drafting assistant where your institution's rules allow it. Verify information, acknowledge AI help when required, and submit work that reflects your own understanding." },
+      { q: "Is ChatGPT useful for beginner freelancers?", a: "It can help with proposals, brainstorming, outlines, communication and task planning. You remain responsible for the accuracy, originality and quality of what you deliver." },
+      { q: "Can ChatGPT understand Bangla prompts?", a: "Yes. You can write in Bangla, English or a mix of both. Review important responses, because translations and language-specific explanations can contain errors." },
+      { q: "How can I get more accurate answers from ChatGPT?", a: "Give specific instructions, relevant context and examples, ask for clarification when needed, check factual claims against reliable sources, and review the final output before using it." },
+    ],
+    sections: [
+      { heading: "1. Write clear and specific prompts", body: [
+        "A prompt is the instruction you give ChatGPT. A vague instruction usually gets a general answer, while a specific one tells the AI what you expect. Instead of \"Write about marketing\", state your topic, audience, purpose and preferred format.",
+        "Example prompt: \"Act as a digital marketing tutor. Explain social media marketing to a Bangladeshi university student using simple English, practical examples from local businesses, and five key learning points.\"",
+        "Good prompts usually include your goal, relevant background, the tone you want and the output format.",
+      ]},
+      { heading: "2. Break complex tasks into smaller steps", body: [
+        "Large tasks work better when you split them up. Instead of asking for a full research report at once, start with an outline, then develop one section at a time, review the arguments, and polish the final draft.",
+        "Example prompt: \"I need to prepare a university presentation about artificial intelligence in Bangladesh. First suggest a clear outline. After I approve it, help me develop each section with explanations and examples.\"",
+        "Freelancers can use the same approach for website planning, content calendars and client projects. It gives you more control and makes mistakes easier to spot.",
+      ]},
+      { heading: "3. Use ChatGPT as a learning assistant", body: [
+        "Students can use ChatGPT to understand unfamiliar concepts, practise English, prepare for exams and explore subjects. Rather than copying an answer, ask the AI to explain how something works.",
+        "Example prompt: \"Act as my accounting tutor. Explain the difference between assets and liabilities using everyday examples from small businesses in Bangladesh. Then ask me three practice questions and evaluate my answers.\"",
+        "ChatGPT should support independent learning, not replace it. Follow your institution's academic integrity rules and check important facts against textbooks or other reliable sources.",
+      ]},
+      { heading: "4. Improve proposals and client communication", body: [
+        "Freelancers regularly write proposals, answer inquiries, summarise requirements and keep clients updated. ChatGPT can help structure these messages while you keep your own voice.",
+        "Example prompt: \"I am a beginner freelance graphic designer from Bangladesh. Help me write a professional proposal for a client who needs social media designs. Keep it concise and friendly, focused on the client's requirements. Do not invent experience or portfolio achievements.\"",
+        "Review every proposal before sending. Add your real skills, realistic delivery commitments and relevant work samples. A message written for one client is usually more useful than the same AI-generated text sent to many.",
+      ]},
+      { heading: "5. Use ChatGPT in Bangla and English", body: [
+        "You do not have to write every prompt in English. ChatGPT can respond in Bangla, explain English terms and help you practise bilingual conversations, which is useful for students, small business owners and freelancers improving their professional English.",
+        "Bangla prompt example: \"তুমি আমার ইংরেজি শেখার শিক্ষক হিসেবে কাজ করো। আমি একজন বাংলাদেশি ফ্রিল্যান্সার। ক্লায়েন্টের সাথে ইংরেজিতে কথা বলার জন্য প্রতিদিনের দরকারি ১০টি বাক্য শেখাও। প্রতিটির বাংলা অর্থ ও ব্যবহারের উদাহরণ দাও। এরপর আমাকে অনুশীলন করাও।\"",
+        "You can also ask for a translation that keeps the original meaning and a professional tone. Always review translations yourself, especially for contracts or technical details.",
+      ]},
+      { heading: "6. Verify information and protect your privacy", body: [
+        "ChatGPT can produce incorrect facts, outdated information or references that do not exist, and a confident answer is not necessarily an accurate one. This matters for academic reports, business decisions and client work.",
+        "Example prompt: \"Review this article draft. Identify factual claims that need verification, flag information that may be outdated, and suggest what kinds of authoritative sources I should check. Do not invent citations.\"",
+        "Check important claims against trustworthy sources before you publish or submit. Avoid sharing passwords, private customer information, confidential business documents or sensitive personal details unless you have to.",
+      ]},
+      { heading: "7. Improve results with follow-up prompts", body: [
+        "The first response does not have to be the final one. Ask follow-up questions to improve clarity, change the tone, add examples or correct mistakes.",
+        "Example prompt: \"Rewrite your previous answer in simpler English. Remove repeated sentences, add a practical example from Bangladesh, and organise the explanation into short paragraphs. Keep the original meaning.\"",
+        "A reliable workflow is to generate a first draft, review it, ask for targeted revisions, and finish with a human check. Using ChatGPT well comes down to this habit of clear instructions and careful refinement.",
+      ]},
+    ],
+  },
+  {
+    slug: "chatgpt-alternatives-students-freelancers-bangladesh",
+    title: "ChatGPT Alternatives for Students and Freelancers in Bangladesh: How to Choose",
+    excerpt: "Claude, Gemini, Perplexity, Grok and Microsoft Copilot compared by the kind of work each is generally used for, plus a simple way to test them on your own tasks.",
+    category: "Comparisons",
+    publishedDate: "2026-11-10",
+    readMinutes: 6,
+    heroEmoji: "🧭",
+    faqs: [
+      { q: "What is a suitable ChatGPT alternative for students in Bangladesh?", a: "Claude, Gemini, Perplexity, Grok and Microsoft Copilot can all support learning. The right choice depends on whether you need explanations, writing help, research or productivity support." },
+      { q: "Which ChatGPT alternative is useful for freelancers?", a: "Freelancers can consider Claude for writing, Perplexity for research, Gemini for planning, Grok for brainstorming and Copilot for office-style work. Suitability depends on your own tasks." },
+      { q: "Can these AI assistants understand Bangla?", a: "They may support Bangla, but quality differs by tool, task and the complexity of the language. Test each one with your own Bangla prompts." },
+      { q: "Can I use more than one AI assistant?", a: "Yes. Many people use different assistants for research, drafting, reviewing and planning. Verify important outputs and avoid sharing confidential client information without permission." },
+      { q: "Are all ChatGPT alternatives available in Bangladesh?", a: "Availability, features, integrations and subscription conditions can differ by provider, plan and region. Check each provider's official site for current access information." },
+    ],
+    sections: [
+      { heading: "Why look beyond ChatGPT?", body: [
+        "ChatGPT is widely used for writing, studying, research, coding and everyday tasks, but it is not the only option. Different assistants approach the same work differently, so one may fit a particular task or habit better than another.",
+        "This guide covers five alternatives and how to choose between them. Features, availability and access conditions vary by plan and region, so check each provider's current information before you decide.",
+      ]},
+      { heading: "Claude: writing, analysis and detailed explanations", body: [
+        "Claude, developed by Anthropic, is commonly used for writing, reviewing documents, brainstorming and explaining complex topics. Students use it to organise notes, simplify concepts and outline essays. Freelancers use it for proposals, website copy, emails and project plans.",
+        "It may suit people who like detailed written explanations and editing a draft over several rounds. Verify important facts independently.",
+      ]},
+      { heading: "Google Gemini: learning and everyday productivity", body: [
+        "Google Gemini is Google's AI assistant, used for learning, brainstorming, writing and planning. Students can use it to explore subjects and prepare revision material. Freelancers can use it to outline articles, draft messages and organise their day.",
+        "It may appeal to people who already work with Google services. Which integrations are available depends on the plan and region.",
+      ]},
+      { heading: "Perplexity: research and finding information", body: [
+        "Perplexity is an AI answer and research service. A typical session starts with a question and a search for sources rather than a creative writing task. Students can use it to explore a subject and find material worth reading. Freelancers can use it for industry research and competitor discovery.",
+        "It can be a practical alternative when finding information is the main goal. Check summaries and cited sources against the originals before using them in academic or client work.",
+      ]},
+      { heading: "Grok: conversational brainstorming", body: [
+        "Grok, from xAI, is an assistant built around conversational exploration of ideas. Students can use it to talk through concepts and test their understanding. Freelancers can use it to brainstorm content directions and promotional messages.",
+        "It may suit people who like an exploratory style. As with any AI, answers can be wrong, so check factual claims.",
+      ]},
+      { heading: "Microsoft Copilot: office and document work", body: [
+        "Microsoft Copilot is a family of AI features tied to Microsoft's software and services. It can help with drafting, planning and understanding information, and may be relevant for people who work with documents, presentations and business email.",
+        "Copilot experiences differ between subscriptions, apps and regions, so never assume a specific integration is available to you.",
+      ]},
+      { heading: "How to choose", body: [
+        "Start from your task rather than from popularity. Think about what you do most (writing, research, planning, brainstorming or office work), which language you work in, which tools you already use, how reliable the answers must be, and what you are comfortable sharing.",
+        "The simplest method is to give the same realistic assignment to two or three assistants and compare clarity, accuracy, ease of use and how much editing the result needs. For Bangla work, test with your own Bangla prompts.",
+        "There is no single right answer. Different tools can serve different stages of the same project. To see these tools side by side, visit our comparison page at /compare.",
       ]},
     ],
   },

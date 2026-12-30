@@ -1,6 +1,5 @@
 import { Layout } from "@/components/layout/Layout";
 import { PRICING_SECTIONS, PRICING_SUMMARY } from "@shared/pricing-table.js";
-import { BUNDLE_PRICES } from "@shared/bundle-prices.js";
 import catalogForPricing from "../data/products-catalog.json";
 
 // ChatGPT is named directly in the copy below, so its entry price is read from
@@ -25,10 +24,10 @@ const PRICING_FAQS = [
   // Was "ChatGPT Plus Shared costs ৳499/month — the cheapest plan available":
   // wrong price, and wrong claim. ৳350 is ChatGPT's entry tier, not the catalog
   // floor, which is ৳190. Both figures are derived now.
-  { q: "What is the cheapest AI subscription price in Bangladesh from AI Team Premium?", a: `Plans start at ৳${PRICING_SUMMARY.priceFrom.toLocaleString("en-US")}/month, and ChatGPT Plus Shared is ৳${CHATGPT_FROM.toLocaleString("en-US")}/month. Pay in BDT via bKash, Nagad, Rocket or Bank Transfer, and get access within 5–15 minutes.`},
-  { q: "How do I order and what payment methods are accepted?", a: "Message on WhatsApp (+880 1533-262758), pick a plan from the pricing list, pay via bKash, Nagad, Rocket or Bank Transfer, and receive access within 5–15 minutes (shared plans) or up to 6 hours (bundles)." },
+  { q: "What is the cheapest AI subscription price in Bangladesh from AI Team Premium?", a: `Plans start at ৳${PRICING_SUMMARY.priceFrom.toLocaleString("en-US")}/month. ChatGPT plans in your own account start at ৳${CHATGPT_FROM.toLocaleString("en-US")}/month. Pay in BDT via bKash, Nagad, Rocket or Bank Transfer. We confirm the delivery time before you pay.`},
+  { q: "How do I order and what payment methods are accepted?", a: "Message on WhatsApp (+880 1533-262758), pick a plan from the pricing list, pay via bKash, Nagad, Rocket or Bank Transfer, and we confirm the delivery time for your plan before you pay." },
   { q: "Does AI Team Premium accept bKash and Nagad for all plans?", a: `Yes. Every AI subscription and service from AI Team Premium — from ৳${PRICING_SUMMARY.priceFrom.toLocaleString("en-US")}/mo up to AI Ops Sprint at ৳9,900 — is payable in BDT via bKash, Nagad, Rocket or Bank Transfer. No international credit card required.` },
-  { q: "What is included in the AI Tools Vault bundle?", a: `The AI Tools Vault (৳${BUNDLE_PRICES.vault.toLocaleString("en-US")}/month) includes shared access to ChatGPT Plus, Claude Pro, and Gemini Advanced — three top AI tools in one plan, with priority setup and a single WhatsApp support channel.` },
+  { q: "What is included in the AI Tools Vault bundle?", a: "The AI Tools Vault covers ChatGPT Plus, Claude Pro and Gemini Advanced in one plan. We are not publishing a price for it while we review how access is delivered. Ask us on WhatsApp for what is available today." },
 ];
 
 // The pricing table is generated from the catalog by `npm run gen:pricing`.
@@ -101,7 +100,7 @@ export default function Pricing() {
           <div className="rounded-2xl p-5 md:p-6" style={{ background: BRAND.white, border: "1px solid rgba(37,99,235,0.08)" }}>
             <p style={{ color: BRAND.navy, fontSize: "0.95rem", lineHeight: 1.7 }}>
               <strong>AI Team Premium</strong> offers {PRICING_SUMMARY.rows} AI subscription plans in Bangladesh starting at{" "}
-              <strong>৳{PRICING_SUMMARY.priceFrom.toLocaleString("en-US")}/month</strong>, with AI Ops Sprint 1:1 implementation at <strong>৳9,900</strong>. All prices are in BDT, payable via <strong>bKash, Nagad, Rocket or Bank Transfer</strong>. Shared plans deliver in 5–15 minutes. No international credit card required.
+              <strong>৳{PRICING_SUMMARY.priceFrom.toLocaleString("en-US")}/month</strong>, with AI Ops Sprint 1:1 implementation at <strong>৳9,900</strong>. All prices are in BDT, payable via <strong>bKash, Nagad, Rocket or Bank Transfer</strong>. We confirm the delivery time before you pay. No international credit card required.
             </p>
           </div>
         </div>
@@ -133,7 +132,7 @@ export default function Pricing() {
                   <div className="mt-4 flex flex-col gap-2">
                     <div className="flex gap-2">
                       <a
-                        href={item.waText}
+                        href={`${waBase}${enc(item.waText)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={() => trackWhatsAppClick(item.name, undefined, item.price, "pricing-card")}

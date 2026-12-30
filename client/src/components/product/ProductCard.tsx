@@ -25,9 +25,11 @@ export interface ProductCardItem {
 }
 
 export function productWhatsappHref(product: ProductCardItem) {
-  const message =
-    (product.whatsappMsg || `Hi! I want ${product.name} (৳${product.price}/mo)`) +
-    " — please share payment details.";
+  const base =
+    product.whatsappMsg ||
+    `Hi! I want ${product.name}${product.priceOnRequest ? "" : ` (৳${product.price}/mo)`}`;
+  // Some catalog messages already end with this request; don't say it twice.
+  const message = /please (share|quote)/i.test(base) ? base : `${base} — please share payment details.`;
   // The whole message must be encoded. Appending text after the encoded portion
   // corrupts the query string and WhatsApp drops or mangles the message.
   return `${config.whatsappUrl}?text=${encodeURIComponent(message)}`;

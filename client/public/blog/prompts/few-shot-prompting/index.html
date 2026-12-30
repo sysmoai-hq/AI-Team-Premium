@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Few-Shot Prompting: Teach AI With Examples | AI Team Premium</title>
-<meta name="description" content="Few-shot prompting explained â€” how giving AI two or three examples produces far better output than describing what you want.">
+<meta name="description" content="Few-shot prompting explained — how giving AI two or three examples produces far better output than describing what you want.">
 <meta name="keywords" content="few-shot prompting, ai examples, prompt examples, teach ai">
 <meta name="author" content="AI Team Premium">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -14,21 +14,21 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="bn_BD">
 <meta property="og:title" content="Few-Shot Prompting: Teach AI With Examples">
-<meta property="og:description" content="Few-shot prompting explained â€” how giving AI two or three examples produces far better output than describing what you want.">
+<meta property="og:description" content="Few-shot prompting explained — how giving AI two or three examples produces far better output than describing what you want.">
 <meta property="og:url" content="https://www.aiteampremium.com/blog/prompts/few-shot-prompting/">
 <meta property="article:published_time" content="2026-07-30">
 <meta property="article:section" content="Prompt Engineering">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Few-Shot Prompting: Teach AI With Examples">
-<meta name="twitter:description" content="Few-shot prompting explained â€” how giving AI two or three examples produces far better output than describing what you want.">
+<meta name="twitter:description" content="Few-shot prompting explained — how giving AI two or three examples produces far better output than describing what you want.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/blog/post.css">
 <style>:root{--accent:#7c3aed;--tint:#f5f3ff}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Few-Shot Prompting: Teach AI With Examples", "description": "Few-shot prompting explained â€” how giving AI two or three examples produces far better output than describing what you want.", "inLanguage": ["en", "bn"], "keywords": "few-shot prompting, ai examples, prompt examples, teach ai", "author": {"@type": "Organization", "name": "AI Team Premium", "url": "https://www.aiteampremium.com"}, "publisher": {"@type": "Organization", "name": "AI Team Premium", "url": "https://www.aiteampremium.com"}, "datePublished": "2026-07-30", "dateModified": "2026-07-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.aiteampremium.com/blog/prompts/few-shot-prompting/"}, "articleSection": "Prompt Engineering"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aiteampremium.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.aiteampremium.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Prompt Engineering", "item": "https://www.aiteampremium.com/blog/prompts/"}, {"@type": "ListItem", "position": 4, "name": "Few-Shot Prompting: Teach AI With Examples", "item": "https://www.aiteampremium.com/blog/prompts/few-shot-prompting/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many examples should I give?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three for most tasks. Five for complex or highly stylised output."}}, {"@type": "Question", "name": "Does this use more tokens?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, slightly. The quality improvement almost always justifies it."}}, {"@type": "Question", "name": "Can I combine few-shot with chain-of-thought?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it is powerful â€” show examples that include the reasoning steps."}}, {"@type": "Question", "name": "Does it work for Bengali?", "acceptedAnswer": {"@type": "Answer", "text": "Exceptionally well. Bengali register is much easier to demonstrate than describe."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Few-Shot Prompting: Teach AI With Examples", "description": "Few-shot prompting explained — how giving AI two or three examples produces far better output than describing what you want.", "inLanguage": ["en", "bn"], "keywords": "few-shot prompting, ai examples, prompt examples, teach ai", "author": {"@type": "Organization", "name": "AI Team Premium", "url": "https://www.aiteampremium.com"}, "publisher": {"@type": "Organization", "name": "AI Team Premium", "url": "https://www.aiteampremium.com"}, "datePublished": "2026-07-30", "dateModified": "2026-07-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.aiteampremium.com/blog/prompts/few-shot-prompting/"}, "articleSection": "Prompt Engineering"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aiteampremium.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.aiteampremium.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Prompt Engineering", "item": "https://www.aiteampremium.com/blog"}, {"@type": "ListItem", "position": 4, "name": "Few-Shot Prompting: Teach AI With Examples", "item": "https://www.aiteampremium.com/blog/prompts/few-shot-prompting/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many examples should I give?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three for most tasks. Five for complex or highly stylised output."}}, {"@type": "Question", "name": "Does this use more tokens?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, slightly. The quality improvement almost always justifies it."}}, {"@type": "Question", "name": "Can I combine few-shot with chain-of-thought?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it is powerful — show examples that include the reasoning steps."}}, {"@type": "Question", "name": "Does it work for Bengali?", "acceptedAnswer": {"@type": "Answer", "text": "Exceptionally well. Bengali register is much easier to demonstrate than describe."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -37,9 +37,9 @@
     <div class="nav-links">
       <a href="https://www.aiteampremium.com/">Home</a>
       <a href="https://www.aiteampremium.com/blog/" class="active">Blog</a>
-      <a href="https://www.aiteampremium.com/pricing/">Pricing</a>
-      <a href="https://www.aiteampremium.com/tools/">AI Tools</a>
-      <a href="https://wa.me/+8801533262758" class="btn-whatsapp">Order on WhatsApp</a>
+      <a href="https://www.aiteampremium.com/pricing">Pricing</a>
+      <a href="https://www.aiteampremium.com/all-products">AI Tools</a>
+      <a href="https://wa.me/8801533262758" class="btn-whatsapp">Order on WhatsApp</a>
     </div>
   </nav>
 </header>
@@ -51,26 +51,21 @@
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href="https://www.aiteampremium.com/">Home</a> <span>/</span>
         <a href="https://www.aiteampremium.com/blog/">Blog</a> <span>/</span>
-        <a href="https://www.aiteampremium.com/blog/prompts/">Prompt Engineering</a>
+        <a href="https://www.aiteampremium.com/blog">Prompt Engineering</a>
       </nav>
 
       <header class="post-head">
-        <div class="tags"><span class="cat">ðŸŽ¯ Prompt Engineering</span></div>
-        <h1>Few-Shot Prompting: Teach AI With Examples<span class="bn">à¦«à¦¿à¦‰-à¦¶à¦Ÿ à¦ªà§à¦°à¦®à§à¦ªà¦Ÿà¦¿à¦‚</span></h1>
+        <div class="tags"><span class="cat">🎯 Prompt Engineering</span></div>
+        <h1>Few-Shot Prompting: Teach AI With Examples<span class="bn">ফিউ-শট প্রম্পটিং</span></h1>
         <div class="meta">
-          <span>ðŸ“… Updated 2026-07-30</span>
-          <span>ðŸ“– 9 min read</span>
-          <span>âœï¸ AI Team Premium</span>
+          <span>📅 Updated 2026-07-30</span>
+          <span>📖 9 min read</span>
+          <span>✍️ AI Team Premium</span>
         </div>
       </header>
 
       <p>Describing the output you want is slow and imprecise. <strong>Showing</strong> two examples is fast and exact.</p>
-      <p>That is few-shot prompting â€” and it is the fastest way to lock in a consistent style.</p>
-
-      <div class="cta-inline">
-        <p><strong>ChatGPT Plus â€” à§³499/month.</strong> ChatGPT Plus at Bangladesh's best price. 5-minute delivery, bKash/Nagad accepted.</p>
-        <a href="https://wa.me/+8801533262758" class="btn-cta-inline">Get ChatGPT Plus â†’</a>
-      </div>
+      <p>That is few-shot prompting — and it is the fastest way to lock in a consistent style.</p>
 
       <nav class="toc" aria-label="Table of contents">
         <h2>On this page</h2>
@@ -84,36 +79,32 @@
       </nav>
 
       <h2 id="s1">How it works</h2>
-      <p>Give the model a few inputâ†’output pairs, then a new input. It infers the pattern.</p>
+      <p>Give the model a few input→output pairs, then a new input. It infers the pattern.</p>
       <ul>
-        <li><strong>Zero-shot</strong> â€” no examples. Fine for simple tasks.</li>
-        <li><strong>One-shot</strong> â€” one example. Establishes basic format.</li>
-        <li><strong>Few-shot</strong> â€” two to five examples. Locks in style, tone and structure reliably.</li>
+        <li><strong>Zero-shot</strong> — no examples. Fine for simple tasks.</li>
+        <li><strong>One-shot</strong> — one example. Establishes basic format.</li>
+        <li><strong>Few-shot</strong> — two to five examples. Locks in style, tone and structure reliably.</li>
       </ul>
       <h2 id="s2">A worked example</h2>
       <p>Suppose you want product descriptions in a very specific voice:</p>
       <ul>
         <li><strong>Prompt:</strong> "Write product descriptions in exactly this style.</li>
-        <li>*Input:* Cotton kurta, blue, à§³1,200 â†’ *Output:* Breathable cotton, Dhaka-summer approved. Deep blue that hides everything. à§³1,200.</li>
-        <li>*Input:* Leather wallet, brown, à§³2,500 â†’ *Output:* Full-grain leather that ages well. Six card slots, no bulk. à§³2,500.</li>
-        <li>Now write one for: Silk scarf, red, à§³900"</li>
+        <li>*Input:* Cotton kurta, blue, ৳1,200 → *Output:* Breathable cotton, Dhaka-summer approved. Deep blue that hides everything. ৳1,200.</li>
+        <li>*Input:* Leather wallet, brown, ৳2,500 → *Output:* Full-grain leather that ages well. Six card slots, no bulk. ৳2,500.</li>
+        <li>Now write one for: Silk scarf, red, ৳900"</li>
       </ul>
-      <div class="callout ok"><strong>âœ… Why this beats description.</strong> Try describing that voice in words â€” punchy, fragmented, no fluff, ends with price. It takes a paragraph and the model still drifts. Two examples nail it instantly.</div>
-      <div class="cta-inline">
-        <p><strong>ChatGPT Plus â€” à§³499/month.</strong> ChatGPT Plus at Bangladesh's best price. 5-minute delivery, bKash/Nagad accepted.</p>
-        <a href="https://wa.me/+8801533262758" class="btn-cta-inline">Get ChatGPT Plus â†’</a>
-      </div>
+      <div class="callout ok"><strong>✅ Why this beats description.</strong> Try describing that voice in words — punchy, fragmented, no fluff, ends with price. It takes a paragraph and the model still drifts. Two examples nail it instantly.</div>
       <h2 id="s3">Best use cases</h2>
-      <div class="table-wrap"><table><thead><tr><th>Task</th><th>Why few-shot helps</th></tr></thead><tbody><tr><td>Consistent brand voice</td><td>Locks tone across dozens of outputs</td></tr><tr><td>Data formatting</td><td>Model copies your exact structure</td></tr><tr><td>Bengali register</td><td>Examples fix à¦šà¦²à¦¿à¦¤ vs à¦¸à¦¾à¦§à§ better than instructions</td></tr><tr><td>Classification</td><td>Shows the boundary between categories</td></tr><tr><td>Translation style</td><td>Demonstrates literal vs natural preference</td></tr></tbody></table></div>
+      <div class="table-wrap"><table><thead><tr><th>Task</th><th>Why few-shot helps</th></tr></thead><tbody><tr><td>Consistent brand voice</td><td>Locks tone across dozens of outputs</td></tr><tr><td>Data formatting</td><td>Model copies your exact structure</td></tr><tr><td>Bengali register</td><td>Examples fix চলিত vs সাধু better than instructions</td></tr><tr><td>Classification</td><td>Shows the boundary between categories</td></tr><tr><td>Translation style</td><td>Demonstrates literal vs natural preference</td></tr></tbody></table></div>
       <h2 id="s4">Practical tips</h2>
       <ul>
-        <li>Two to three examples is usually the sweet spot â€” more adds cost without much gain</li>
+        <li>Two to three examples is usually the sweet spot — more adds cost without much gain</li>
         <li>Make examples <strong>diverse</strong> so the model learns the pattern, not the topic</li>
         <li>Keep formatting identical across examples</li>
         <li>For Bengali, examples are more effective than any written instruction</li>
       </ul>
 
-      <h2 id="faq">Frequently Asked Questions <span class="bn">à¦¸à¦šà¦°à¦¾à¦šà¦° à¦œà¦¿à¦œà§à¦žà¦¾à¦¸à¦¿à¦¤ à¦ªà§à¦°à¦¶à§à¦¨</span></h2>
+      <h2 id="faq">Frequently Asked Questions <span class="bn">সচরাচর জিজ্ঞাসিত প্রশ্ন</span></h2>
       <div class="faq">
         <div class="faq-item">
           <button class="faq-q" type="button"><span>How many examples should I give?</span><i>+</i></button>
@@ -125,7 +116,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button"><span>Can I combine few-shot with chain-of-thought?</span><i>+</i></button>
-          <div class="faq-a"><p>Yes, and it is powerful â€” show examples that include the reasoning steps.</p></div>
+          <div class="faq-a"><p>Yes, and it is powerful — show examples that include the reasoning steps.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button"><span>Does it work for Bengali?</span><i>+</i></button>
@@ -134,33 +125,21 @@
       </div>
 
       <div class="cta-bottom">
-        <h3>Ready to get started?</h3>
-        <p class="offer-line"><strong>ChatGPT Plus</strong> â€” <span class="price">à§³499/month</span></p>
-        <p>ChatGPT Plus at Bangladesh's best price. 5-minute delivery, bKash/Nagad accepted.</p>
+        <h3>Want this tool on your own account?</h3>
+        <p>See the current plans and prices in taka, or ask us on WhatsApp before you decide.</p>
         <div class="cta-options">
-          <a href="https://wa.me/+8801533262758" class="btn-primary">Order on WhatsApp â†’</a>
-          <a href="https://www.aiteampremium.com/pricing/" class="btn-secondary">View All Plans</a>
+          <a href="https://www.aiteampremium.com/all-products" class="btn-primary">See current plans</a>
+          <a href="https://wa.me/8801533262758" class="btn-secondary">Ask on WhatsApp</a>
         </div>
-        <div class="trust-badges"><span>âœ… 5â€“15 min delivery</span><span>âœ… bKash / Nagad accepted</span><span>âœ… 30-day replacement guarantee</span><span>âœ… Bangla + English support</span></div>
       </div>
 
       <section class="related">
         <h3>Continue reading</h3>
         <div class="rel-grid">
-          <a class="rel-card" href="https://www.aiteampremium.com/blog/prompts/chain-of-thought-prompting/"><h4>Chain-of-Thought Prompting</h4><span>Read guide â†’</span></a>
-          <a class="rel-card" href="https://www.aiteampremium.com/blog/prompts/role-prompting/"><h4>Role Prompting</h4><span>Read guide â†’</span></a>
-          <a class="rel-card" href="https://www.aiteampremium.com/blog/prompts/prompts-bengali-language/"><h4>Prompts for Bengali Language</h4><span>Read guide â†’</span></a>
+          <a class="rel-card" href="https://www.aiteampremium.com/blog/prompts/chain-of-thought-prompting/"><h4>Chain-of-Thought Prompting</h4><span>Read guide →</span></a>
+          <a class="rel-card" href="https://www.aiteampremium.com/blog/prompts/role-prompting/"><h4>Role Prompting</h4><span>Read guide →</span></a>
+          <a class="rel-card" href="https://www.aiteampremium.com/blog/prompts/prompts-bengali-language/"><h4>Prompts for Bengali Language</h4><span>Read guide →</span></a>
         </div>
-      </section>
-
-      <section class="newsletter">
-        <h3>Get free AI resources every week</h3>
-        <p>Join thousands of Bangladeshis getting prompt packs, tool reviews and exclusive offers.</p>
-        <form class="nl-form" action="#" method="post">
-          <input type="email" name="email" placeholder="Your email address" required>
-          <button type="submit">Subscribe Free â†’</button>
-        </form>
-        <p class="small">Free 500-prompt pack on signup. No spam â€” unsubscribe anytime.</p>
       </section>
 
     </div>
@@ -170,14 +149,14 @@
 <footer class="site-footer">
   <div class="container">
     <div class="foot-grid">
-      <div><h4>AI Team Premium</h4><p>Bangladesh's trusted AI subscription provider since 2024. Premium AI tools, local payment, real support.</p></div>
-      <div><h4>Explore</h4><a href="https://www.aiteampremium.com/">Home</a><a href="https://www.aiteampremium.com/blog/">Blog</a><a href="https://www.aiteampremium.com/pricing/">Pricing</a><a href="https://www.aiteampremium.com/tools/">AI Tools</a></div>
-      <div><h4>Popular Plans</h4><a href="https://www.aiteampremium.com/tools/chatgpt/">ChatGPT Plus â€” à§³499</a><a href="https://www.aiteampremium.com/tools/claude/">Claude Pro â€” à§³1,200</a><a href="https://www.aiteampremium.com/tools/midjourney/">Midjourney â€” à§³1,500</a><a href="https://www.aiteampremium.com/pricing/">AI Bundle â€” à§³1,499</a></div>
-      <div><h4>Contact</h4><a href="https://wa.me/+8801533262758">WhatsApp Support</a><a href="mailto:help@aiteampremium.com">Email Us</a><a href="https://www.aiteampremium.com/faq/">FAQ</a></div>
+      <div><h4>AI Team Premium</h4><p>Premium AI tools for Bangladesh, with prices in taka and support on WhatsApp.</p></div>
+      <div><h4>Explore</h4><a href="https://www.aiteampremium.com/">Home</a><a href="https://www.aiteampremium.com/blog/">Blog</a><a href="https://www.aiteampremium.com/pricing">Pricing</a><a href="https://www.aiteampremium.com/all-products">AI Tools</a></div>
+      <div><h4>Plans</h4><a href="https://www.aiteampremium.com/all-products">All products</a><a href="https://www.aiteampremium.com/pricing">Prices in BDT</a><a href="https://www.aiteampremium.com/access-types">Access types</a></div>
+      <div><h4>Contact</h4><a href="https://wa.me/8801533262758">WhatsApp Support</a><a href="mailto:help@aiteampremium.com">Email Us</a><a href="https://www.aiteampremium.com/pricing">FAQ</a></div>
     </div>
     <div class="foot-bottom">
-      <p>Â© 2026 AI Team Premium. All rights reserved.</p>
-      <p>Pay with bKash Â· Nagad Â· Bank Transfer</p>
+      <p>© 2026 AI Team Premium. All rights reserved.</p>
+      <p>Pay with bKash · Nagad · Bank Transfer</p>
     </div>
   </div>
 </footer>
@@ -186,7 +165,7 @@
 document.querySelectorAll('.faq-q').forEach(function(b){
   b.addEventListener('click',function(){
     var it=b.parentElement; it.classList.toggle('open');
-    b.querySelector('i').textContent=it.classList.contains('open')?'âˆ’':'+';
+    b.querySelector('i').textContent=it.classList.contains('open')?'−':'+';
   });
 });
 </script>
